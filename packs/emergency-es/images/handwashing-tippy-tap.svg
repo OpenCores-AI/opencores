@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 315" width="560" height="315" role="img" aria-labelledby="t d">
+<title id="t">Lavamanos tippy tap</title>
+<desc id="d">Un bidón cuelga de un marco; una cuerda larga desde su tapa está atada a un palo largo que queda separado del suelo; un agujero pequeño cerca del borde superior deja salir el agua; el jabón cuelga al lado.</desc>
+<style>
+.i{stroke:#3a3a3a;fill:none;stroke-width:2}
+.f{fill:#3a3a3a}
+.t{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:14px}
+.s{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:11px}
+.h{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:17px;font-weight:bold}
+.b{fill:#8a8a8a;fill-opacity:.12;stroke:#3a3a3a;stroke-width:2}
+.w{stroke:#b00020;fill:none;stroke-width:2}
+.wt{fill:#b00020;font-family:Helvetica,Arial,sans-serif;font-size:12px;font-weight:bold}
+</style>
+<rect x="0" y="0" width="560" height="315" fill="#f7f7f5" rx="8"/>
+<text class="h" x="20" y="30" text-anchor="start">Lavamanos tippy tap (CDC)</text><line class="i" x1="60" y1="60" x2="60" y2="300"/><line class="i" x1="260" y1="60" x2="260" y2="300"/><line class="i" x1="40" y1="70" x2="280" y2="70"/><rect class="b" x="110" y="100" width="70" height="90" rx="10"/><line class="i" x1="145" y1="70" x2="145" y2="100"/><circle class="f" cx="112" cy="115" r="3"/><text class="s" x="100" y="128" text-anchor="end">agujero</text><line class="i" x1="145" y1="190" x2="145" y2="275"/><line class="i" x1="120" y1="285" x2="200" y2="275"/><text class="s" x="90" y="300" text-anchor="start">palo largo, separado del suelo por la cuerda</text><text class="s" x="150" y="235" text-anchor="start">cuerda</text><line class="i" x1="230" y1="70" x2="230" y2="120"/><rect class="b" x="215" y="120" width="30" height="18" rx="4"/><text class="s" x="250" y="134" text-anchor="start">jabón</text><text class="s" x="300" y="100" text-anchor="start">1. Agujero a un dedo del borde superior,</text><text class="s" x="300" y="116" text-anchor="start">del lado opuesto a la manija.</text><text class="s" x="300" y="140" text-anchor="start">2. Cuerda larga de la tapa a un palo largo.</text><text class="s" x="300" y="164" text-anchor="start">3. Llenar con agua tratada.</text><text class="s" x="300" y="188" text-anchor="start">4. Colgarlo para que la cuerda sostenga</text><text class="s" x="300" y="204" text-anchor="start">el palo sobre el suelo; jabón al lado.</text><text class="s" x="300" y="228" text-anchor="start">5. Usar jabón siempre.</text>
+</svg>

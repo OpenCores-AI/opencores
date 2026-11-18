@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 440" width="680" height="440" role="img" aria-labelledby="t d">
+<title id="t">Sistema solar pequeño de 12 V y orden de conexión</title>
+<desc id="d">El panel solar alimenta un regulador de carga, que carga una batería de 12 V. La batería alimenta cargas de 12 V CC y un inversor para aparatos de CA. Un fusible principal va en el cable positivo de la batería, cerca de la batería, y otro fusible entre el panel y el regulador. Orden de conexión de la guía del Servicio Forestal de Estados Unidos: 1 regulador a la batería, 2 panel al regulador, 3 inversor o cargas a la batería. Desconectar en orden inverso: cargas, panel, batería al final.</desc>
+<style>
+.i{stroke:#3a3a3a;fill:none;stroke-width:2}
+.t{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:14px}
+.s{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:11px}
+.h{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:17px;font-weight:bold}
+.b{fill:#8a8a8a;fill-opacity:.12;stroke:#3a3a3a;stroke-width:2}
+.w{stroke:#b00020;fill:#ffffff;stroke-width:2}
+.wt{fill:#b00020;font-family:Helvetica,Arial,sans-serif;font-size:12px;font-weight:bold}
+.n{fill:#1f4e8c}
+.nt{fill:#ffffff;font-family:Helvetica,Arial,sans-serif;font-size:13px;font-weight:bold}
+</style>
+<rect x="0" y="0" width="680" height="440" fill="#f7f7f5" rx="8"/>
+<text class="h" x="20" y="30">Sistema solar pequeño de 12 V: partes, fusibles y orden de conexión</text>
+<!-- boxes -->
+<rect class="b" x="20" y="60" width="150" height="60" rx="6"/>
+<text class="t" x="95" y="88" text-anchor="middle">Panel solar</text>
+<text class="s" x="95" y="106" text-anchor="middle">salida CC; evitar sombra</text>
+<rect class="b" x="270" y="60" width="170" height="60" rx="6"/>
+<text class="t" x="355" y="88" text-anchor="middle">Regulador de carga</text>
+<text class="s" x="355" y="106" text-anchor="middle">igual V y tipo que la batería</text>
+<rect class="b" x="270" y="230" width="170" height="60" rx="6"/>
+<text class="t" x="355" y="258" text-anchor="middle">Batería de 12 V</text>
+<text class="s" x="355" y="276" text-anchor="middle">ventilada, lejos de chispas</text>
+<rect class="b" x="530" y="150" width="140" height="60" rx="6"/>
+<text class="t" x="600" y="178" text-anchor="middle">Cargas de 12 V CC</text>
+<text class="s" x="600" y="196" text-anchor="middle">radio, luces, USB</text>
+<rect class="b" x="530" y="290" width="140" height="60" rx="6"/>
+<text class="t" x="600" y="318" text-anchor="middle">Inversor</text>
+<text class="s" x="600" y="336" text-anchor="middle">CC a CA; misma V</text>
+<!-- panel to controller: line with fuse box drawn on the line, label above -->
+<line class="i" x1="170" y1="90" x2="270" y2="90"/>
+<polyline class="i" points="261.9,93.9 270,90 261.9,86.1"/>
+<rect class="w" x="205" y="84" width="24" height="12"/>
+<text class="wt" x="217" y="76" text-anchor="middle">fusible</text>
+<circle class="n" cx="217" cy="122" r="11"/>
+<text class="nt" x="217" y="127" text-anchor="middle">2</text>
+<!-- controller to battery (vertical) -->
+<line class="i" x1="355" y1="120" x2="355" y2="230"/>
+<polyline class="i" points="351.1,221.9 355,230 358.9,221.9"/>
+<circle class="n" cx="330" cy="175" r="11"/>
+<text class="nt" x="330" y="180" text-anchor="middle">1</text>
+<!-- battery + to main fuse then bus to loads and inverter -->
+<line class="i" x1="440" y1="260" x2="500" y2="260"/>
+<rect class="w" x="450" y="254" width="24" height="12"/>
+<text class="wt" x="462" y="212" text-anchor="middle">fusible</text>
+<text class="wt" x="462" y="226" text-anchor="middle">principal</text>
+<line class="i" x1="500" y1="180" x2="500" y2="320"/>
+<line class="i" x1="500" y1="180" x2="530" y2="180"/>
+<polyline class="i" points="521.9,183.9 530,180 521.9,176.1"/>
+<line class="i" x1="500" y1="320" x2="530" y2="320"/>
+<polyline class="i" points="521.9,323.9 530,320 521.9,316.1"/>
+<circle class="n" cx="515" cy="250" r="11"/>
+<text class="nt" x="515" y="255" text-anchor="middle">3</text>
+<!-- notes -->
+<text class="s" x="20" y="380">Conectar (Servicio Forestal de EE. UU.): 1 PRIMERO regulador a batería, 2 panel a regulador, 3 inversor o cargas.</text>
+<text class="s" x="20" y="396">Desconectar (guía de Sri Lanka): cargas, panel, inversor, seccionador de batería al final. + con +, − con −.</text>
+<text class="wt" x="20" y="418">Nunca conectar un inversor o generador a un tomacorriente ni a la instalación de la casa.</text>
+</svg>

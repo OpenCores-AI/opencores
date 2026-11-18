@@ -1,0 +1,542 @@
+#!/usr/bin/env bash
+# OpenCores command line: starts and stops the model server and the app.
+set -eu
+
+# Resolve the repository root, following the symlink in ~/.local/bin.
+SOURCE="$0"
+while [ -L "$SOURCE" ]; do
+  DIR="$(cd -P "$(dirname "$SOURCE")" && pwd)"
+  SOURCE="$(readlink "$SOURCE")"
+  case "$SOURCE" in
+    /*) ;;
+    *) SOURCE="$DIR/$SOURCE" ;;
+  esac
+done
+ROOT="$(cd -P "$(dirname "$SOURCE")/.." && pwd)"
+
+OC_HOME="${OPENCORES_HOME:-$HOME/.opencores}"
+APP_PORT="${OPENCORES_PORT:-8790}"
+MODEL_PORT="${OPENCORES_MODEL_PORT:-8791}"
+APP_URL="http://127.0.0.1:$APP_PORT"
+APP_PID="$OC_HOME/app.pid"
+MODEL_PID="$OC_HOME/llama.pid"
+APP_LOG="$OC_HOME/app.log"
+MODEL_LOG="$OC_HOME/llama.log"
+
+mkdir -p "$OC_HOME"
+# The private Node.js the installer adds when the system has none or an old one.
+if [ -x "$OC_HOME/node/bin/node" ]; then
+  PATH="$OC_HOME/node/bin:$PATH"
+  export PATH
+fi
+
+cfg() { node "$ROOT/scripts/config.mjs" "$@"; }
+# A user-facing message in the chosen language (lib/i18n/locales, keys cli.*): msg <key> [value ...]
+msg() { node "$ROOT/scripts/msg.mjs" "$@"; }
+
+is_running() {
+  [ -f "$1" ] || return 1
+  pid="$(cat "$1" 2>/dev/null || true)"
+  [ -n "$pid" ] && kill -0 "$pid" 2>/dev/null
+}
+
+# Kills a process and everything it started (npm -> sh -> next).
+kill_tree() {
+  for child in $(pgrep -P "$1" 2>/dev/null || true); do
+    kill_tree "$child"
+  done
+  kill "$1" 2>/dev/null || true
+}
+
+stop_one() {
+  name="$1"
+  pidfile="$2"
+  if is_running "$pidfile"; then
+    kill_tree "$(cat "$pidfile")"
+    msg cli.stopped "$name"
+  else
+    msg cli.notRunning "$name"
+  fi
+  rm -f "$pidfile"
+}
+
+find_llama() {
+  if command -v llama-server >/dev/null 2>&1; then
+    command -v llama-server
+  elif [ -x "$OC_HOME/bin/llama-server" ]; then
+    echo "$OC_HOME/bin/llama-server"
+  fi
+}
+
+wait_for() {
+  url="$1"
+  tries="$2"
+  i=0
+  while [ "$i" -lt "$tries" ]; do
+    if curl -s -o /dev/null --max-time 2 "$url"; then return 0; fi
+    i=$((i + 1))
+    sleep 1
+  done
+  return 1
+}
+
+start_model() {
+  if is_running "$MODEL_PID"; then
+    msg cli.modelAlready
+    return 0
+  fi
+  model="$(cfg get modelPath 2>/dev/null || true)"
+  if [ -z "$model" ] || [ ! -f "$model" ]; then
+    msg cli.modelNone
+    echo "  modelPath: $OC_HOME/config.json -> $(cfg get modelBaseUrl)"
+    return 0
+  fi
+  llama="$(find_llama)"
+  if [ -z "$llama" ]; then
+    msg cli.modelMissing >&2
+    return 1
+  fi
+  ctx="$(cfg get contextSize 2>/dev/null || echo 16384)"
+  # Maths reasoning "long" needs a larger context on machines with 16 GiB or more (scripts/models.mjs serveContext).
+  ctx="$(node "$ROOT/scripts/models.mjs" ctx "$ctx" "$(cfg get mathsReasoning 2>/dev/null || true)" 2>/dev/null || echo "$ctx")"
+  name="$(cfg get modelName 2>/dev/null || echo core)"
+  # Prebuilt Linux releases keep their shared libraries next to the binary.
+  LD_LIBRARY_PATH="$(dirname "$llama")${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+  export LD_LIBRARY_PATH
+  # The adapter learned on this computer, when one is in use (learn/: `serve-args` prints
+  # "--lora '<file>'" after checking the file's hash, or nothing for the original model).
+  set --
+  lora="$(cd "$ROOT" && OPENCORES_HOME="$OC_HOME" "${OPENCORES_PYTHON:-python3}" -m learn serve-args 2>/dev/null || true)"
+  if [ -n "$lora" ]; then eval "set -- $lora"; fi
+  # Below 16 GiB of memory: cap the prompt cache and the context checkpoints, two slots sharing
+  # one unified context (scripts/models.mjs serveArgs explains the values). Nothing at 16 GiB+.
+  mem_args="$(node "$ROOT/scripts/models.mjs" serve-args "$llama" 2>/dev/null | tr '\n' ' ' || true)"
+  # shellcheck disable=SC2086
+  nohup "$llama" -m "$model" --host 127.0.0.1 --port "$MODEL_PORT" --jinja -c "$ctx" --alias "$name" \
+    $mem_args "$@" ${OPENCORES_LLAMA_ARGS:-} >"$MODEL_LOG" 2>&1 &
+  echo $! >"$MODEL_PID"
+  msg cli.modelStarting "http://127.0.0.1:$MODEL_PORT"
+}
+
+start_app() {
+  if is_running "$APP_PID"; then
+    msg cli.appAlready "$APP_URL"
+    return 0
+  fi
+  if [ ! -d "$ROOT/.next" ]; then
+    msg cli.appNotBuilt "$ROOT" >&2
+    return 1
+  fi
+  (
+    cd "$ROOT"
+    OPENCORES_PORT="$APP_PORT" nohup npm run start >"$APP_LOG" 2>&1 &
+    echo $! >"$APP_PID"
+  )
+  if wait_for "$APP_URL/api/lock" 30; then
+    msg cli.appRunning "$APP_URL"
+  else
+    msg cli.appSlow >&2
+    return 1
+  fi
+}
+
+# --- hive daemon (managed by hive/) ---
+# Lines from hive/NOTES.md ("Install, start, stop"). The daemon reads the same config.json.
+HIVE_PID="$OC_HOME/hive.pid"
+HIVE_LOG="$OC_HOME/logs/hive.log"
+HIVE_PORT="$(cfg get hive.controlPort 2>/dev/null || echo 8792)"
+HIVE_API="http://127.0.0.1:$HIVE_PORT"
+
+hive_running() { [ -f "$HIVE_PID" ] && kill -0 "$(cat "$HIVE_PID")" 2>/dev/null; }
+
+start_hive() {
+  if hive_running; then return 0; fi
+  if [ ! -d "$ROOT/hive/node_modules" ]; then (cd "$ROOT/hive" && npm ci --omit=dev >/dev/null 2>&1) || true; fi
+  mkdir -p "$OC_HOME/logs"
+  OPENCORES_HOME="$OC_HOME" nohup node "$ROOT/hive/src/daemon.mjs" >>"$HIVE_LOG" 2>&1 &
+  for _ in 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20; do
+    if curl -fsS -m 2 "$HIVE_API/status" >/dev/null 2>&1; then return 0; fi
+    sleep 0.5
+  done
+  msg cli.hiveFailed "$HIVE_LOG" >&2
+  return 1
+}
+
+stop_hive() {
+  if ! hive_running; then
+    rm -f "$HIVE_PID"
+    return 0
+  fi
+  kill "$(cat "$HIVE_PID")" 2>/dev/null || true
+  for _ in 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20; do
+    hive_running || break
+    sleep 0.5
+  done
+  if hive_running; then kill -9 "$(cat "$HIVE_PID")" 2>/dev/null || true; fi
+  rm -f "$HIVE_PID"
+  msg cli.stopped "$(msg cli.nameHive)"
+}
+
+status_hive() {
+  if hive_running; then
+    info="$(curl -fsS -m 3 "$HIVE_API/status" 2>/dev/null | node -e 'let s="";process.stdin.on("data",c=>s+=c).on("end",()=>{try{const j=JSON.parse(s);console.log(`${j.enabled?"on":"off"}, ${j.peers} peers${j.name?", "+j.name:""}`)}catch{console.log("?")}})')"
+    msg cli.statusRunning "$(msg cli.nameHive)" "pid $(cat "$HIVE_PID"), $info"
+  else
+    msg cli.statusStopped "$(msg cli.nameHive)"
+  fi
+}
+
+# POST to the daemon when it runs; quiet otherwise (it also re-reads config.json every 5 s).
+hive_post() { curl -fsS -m 5 -X POST -H 'content-type: application/json' -d "$2" "$HIVE_API$1" >/dev/null 2>&1 || true; }
+# --- end hive daemon ---
+
+hive() {
+  case "${1:-status}" in
+    on)
+      cfg set hive.enabled true
+      hive_post /enabled '{"enabled":true}'
+      msg cli.hiveOn
+      ;;
+    off)
+      cfg set hive.enabled false
+      hive_post /enabled '{"enabled":false}'
+      msg cli.hiveOff
+      ;;
+    status)
+      if [ "$(cfg get hive.enabled)" = "true" ]; then msg cli.hiveOn; else msg cli.hiveOff; fi
+      ;;
+    *)
+      echo "Usage: opencores hive on|off|status" >&2
+      return 2
+      ;;
+  esac
+}
+
+telemetry() {
+  case "${1:-status}" in
+    on | off)
+      on=true
+      [ "$1" = off ] && on=false
+      cfg set telemetry.enabled "$on"
+      hive_post /telemetry "{\"enabled\":$on}"
+      ;;
+    status) ;;
+    *)
+      echo "Usage: opencores telemetry on|off|status" >&2
+      return 2
+      ;;
+  esac
+  if [ "$(cfg get telemetry.enabled)" = "true" ]; then msg cli.telemetryOn; else msg cli.telemetryOff; fi
+}
+
+set_name() {
+  name="${1:-}"
+  if [ -n "$name" ] && ! printf '%s' "$name" | grep -Eq '^[[:alnum:] ._-]{3,24}$'; then
+    msg cli.nameInvalid >&2
+    return 2
+  fi
+  cfg set hive.name "$name"
+  hive_post /profile "$(node -e 'console.log(JSON.stringify({name:process.argv[1]}))' "$name")"
+  msg cli.nameSet "${name:--}"
+}
+
+lowpower() {
+  case "${1:-status}" in
+    on | off) state="$(OPENCORES_HOME="$OC_HOME" node "$ROOT/scripts/lowpower.mjs" "$1")" ;;
+    status) state="$(OPENCORES_HOME="$OC_HOME" node "$ROOT/scripts/lowpower.mjs")" ;;
+    *)
+      echo "Usage: opencores lowpower on|off|status" >&2
+      return 2
+      ;;
+  esac
+  if [ "$state" = on ]; then msg cli.lowpowerOn; else msg cli.lowpowerOff; fi
+}
+
+# --- update -------------------------------------------------------------------
+# `opencores update`, and "Update now" in the app (which runs `opencores update --background`).
+# Installs a release only when the hive daemon holds a release manifest signed by the
+# maintainer, and only if the release tag points at exactly the signed commit (hive/NOTES.md,
+# "Updates"). Progress goes to $OC_HOME/update-status.json, which the app shows.
+UPDATE_STATUS="$OC_HOME/update-status.json"
+UPDATE_LOG="$OC_HOME/logs/update.log"
+update_state() {
+  node -e '
+    const fs = require("fs");
+    const [file, state, step, version, error] = process.argv.slice(1);
+    let o = {};
+    try { o = JSON.parse(fs.readFileSync(file, "utf8")); } catch {}
+    if (state === "running" && step === "starting") o = { startedAt: Date.now() };
+    Object.assign(o, { state, step: step || undefined, version: version || o.version, error: error || undefined });
+    if (state !== "running") o.finishedAt = Date.now();
+    fs.writeFileSync(file, JSON.stringify(o));
+  ' "$UPDATE_STATUS" "$@"
+}
+update_fail() {
+  update_state failed "" "" "$1"
+  msg cli.updateFailed "$1" >&2
+  return 1
+}
+
+update() {
+  if [ "${1:-}" = "--background" ]; then
+    # Detach completely: the update restarts the app that started it.
+    mkdir -p "$OC_HOME/logs"
+    (OPENCORES_HOME="$OC_HOME" nohup "$ROOT/bin/opencores" update >>"$UPDATE_LOG" 2>&1 &)
+    return 0
+  fi
+  update_state running starting
+  if ! info="$(curl -fsS -m 10 "$HIVE_API/update" 2>/dev/null)"; then
+    update_fail "$(msg cli.updateNeedsHive)"
+    return 1
+  fi
+  fields="$(printf '%s' "$info" | node -e 'let s="";process.stdin.on("data",c=>s+=c).on("end",()=>{const u=JSON.parse(s),m=u.manifest||{};console.log(u.signed&&u.updateAvailable?"yes":"no",m.tag||"-",m.commit||"-",m.repo||"-",m.version||u.latest||"-")})')"
+  # shellcheck disable=SC2086
+  set -- $fields
+  SIGNED="$1" TAG="$2" COMMIT="$3" REPO="$4" VERSION="$5"
+  if [ "$SIGNED" != yes ]; then
+    update_state idle
+    msg cli.updateNone
+    return 0
+  fi
+  cd "$ROOT" || return 1
+  if [ -n "$(git status --porcelain --untracked-files=no 2>/dev/null)" ]; then
+    update_fail "$(msg cli.updateDirty)"
+    return 1
+  fi
+  update_state running fetching "$VERSION"
+  msg cli.updateFetching "$VERSION"
+  git fetch --tags "$REPO" "refs/tags/$TAG:refs/tags/$TAG" || { update_fail "git fetch $REPO $TAG"; return 1; }
+  update_state running verifying "$VERSION"
+  # The tag must point at exactly the commit the maintainer signed.
+  if [ "$(git rev-parse "refs/tags/$TAG^{commit}")" != "$COMMIT" ]; then
+    update_fail "$(msg cli.updateMismatch)"
+    return 1
+  fi
+  git checkout --detach "$TAG" || { update_fail "git checkout $TAG"; return 1; }
+  update_state running installing "$VERSION"
+  msg cli.updateInstalling
+  if ! { npm ci && npm run build && (cd hive && npm ci --omit=dev); }; then
+    update_fail "npm ci / npm run build"
+    return 1
+  fi
+  update_state running restarting "$VERSION"
+  stop_one "$(msg cli.nameApp)" "$APP_PID" >/dev/null
+  stop_hive >/dev/null
+  start_hive || true
+  start_app >/dev/null || { update_fail "$(msg cli.appSlow)"; return 1; }
+  update_state done "" "$VERSION"
+  msg cli.updateDone "$VERSION"
+}
+
+status() {
+  if is_running "$APP_PID"; then msg cli.statusRunning "$(msg cli.nameApp)" "$APP_URL, pid $(cat "$APP_PID")"; else msg cli.statusStopped "$(msg cli.nameApp)"; fi
+  if is_running "$MODEL_PID"; then
+    msg cli.statusRunning "$(msg cli.nameModel)" "http://127.0.0.1:$MODEL_PORT, pid $(cat "$MODEL_PID")"
+  else
+    msg cli.statusStopped "$(msg cli.nameModel)"
+  fi
+  # --- hive daemon (managed by hive/) ---
+  status_hive
+  # --- end hive daemon ---
+  msg cli.data "$OC_HOME"
+  hive status
+}
+
+open_browser() {
+  case "$(uname -s)" in
+    Darwin) open "$APP_URL" ;;
+    *)
+      if command -v xdg-open >/dev/null 2>&1; then
+        xdg-open "$APP_URL" >/dev/null 2>&1 &
+      else
+        msg cli.openHint "$APP_URL"
+      fi
+      ;;
+  esac
+}
+
+# The Terms of Use, the Usage Policy and the disclaimer (TERMS.md, USAGE_POLICY.md,
+# DISCLAIMER.md; .es.md for Spanish). Their "Version:" lines are what the app asks the user
+# to accept; `opencores terms accept` records them in config.json for headless use.
+legal_file() {
+  file="$ROOT/$1.md"
+  case "${OPENCORES_LANG:-$(cfg get lang 2>/dev/null || echo en)}" in
+    es*) if [ -f "$ROOT/$1.es.md" ]; then file="$ROOT/$1.es.md"; fi ;;
+  esac
+  printf '%s' "$file"
+}
+legal_version() { sed -n 's/^Version:[[:space:]]*//p' "$ROOT/$1.md" | head -n 1; }
+
+accept_terms() {
+  msg disclaimer.short
+  msg disclaimer.responsibility
+  msg disclaimer.emergency
+  echo ""
+  terms="$(legal_version TERMS)"
+  policy="$(legal_version USAGE_POLICY)"
+  disc="$(legal_version DISCLAIMER)"
+  cfg set legal.terms "$terms"
+  cfg set legal.usagePolicy "$policy"
+  cfg set legal.disclaimer "$disc"
+  cfg set legal.acceptedAt "$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+  msg cli.disclaimerAccepted "TERMS $terms, USAGE_POLICY $policy, DISCLAIMER $disc"
+}
+
+terms() {
+  case "${1:-}" in
+    accept) accept_terms ;;
+    *)
+      for doc in TERMS USAGE_POLICY DISCLAIMER; do
+        cat "$(legal_file "$doc")"
+        echo ""
+      done
+      ;;
+  esac
+}
+
+disclaimer() {
+  case "${1:-}" in
+    --full | full) cat "$(legal_file DISCLAIMER)" ;;
+    accept) accept_terms ;;
+    *)
+      msg disclaimer.short
+      msg disclaimer.emergency
+      echo ""
+      msg cli.disclaimerFull "$(legal_file DISCLAIMER)"
+      ;;
+  esac
+}
+
+logs() {
+  for f in "$MODEL_LOG" "$HIVE_LOG" "$APP_LOG"; do
+    if [ -f "$f" ]; then
+      echo "==> $f"
+      tail -n "${1:-40}" "$f"
+    fi
+  done
+}
+
+# --- learning (learn/) ----------------------------------------------------------
+learn_cmd() { OPENCORES_HOME="$OC_HOME" node "$ROOT/scripts/learn.mjs" "$@"; }
+
+# The hand-over hooks of the learning engine: it stops the model server to train or test a new
+# version on small machines, and starts it again (with the new adapter) afterwards.
+# Downloads the recommended file when the configured one is an earlier default (the 4-bit
+# Q4_K_M), then uses it. Only on request: the app only offers it. The old file is kept, so going
+# back is setting modelPath in config.json to it again.
+model_upgrade() {
+  current="$(cfg get modelPath 2>/dev/null || true)"
+  up="$(node "$ROOT/scripts/models.mjs" upgrade "$current")"
+  if [ -z "$up" ]; then
+    msg cli.modelUpToDate "$(basename "${current:-?}")"
+    return 0
+  fi
+  repo="$(printf '%s' "$up" | cut -f1)"
+  file="$(printf '%s' "$up" | cut -f2)"
+  url="$(node "$ROOT/scripts/models.mjs" url "$repo" "$file")"
+  dest="$OC_HOME/models/$file"
+  mkdir -p "$OC_HOME/models"
+  if [ ! -f "$dest" ]; then
+    msg cli.modelDownloading "$file" "$url"
+    if ! curl -fL --retry 3 -C - -o "$dest.part" "$url"; then
+      rm -f "$dest.part"
+      msg cli.modelDownloadFailed "$url" >&2
+      return 1
+    fi
+    mv "$dest.part" "$dest"
+  fi
+  cfg set modelPath "$dest"
+  msg cli.modelUpgraded "$file" "$(basename "$current")"
+  if is_running "$MODEL_PID"; then
+    stop_one "$(msg cli.nameModel)" "$MODEL_PID" >/dev/null
+    start_model
+  fi
+}
+
+model() {
+  case "${1:-}" in
+    upgrade) model_upgrade ;;
+    stop) stop_one "$(msg cli.nameModel)" "$MODEL_PID" ;;
+    start) start_model ;;
+    reload)
+      stop_one "$(msg cli.nameModel)" "$MODEL_PID" >/dev/null
+      start_model
+      ;;
+    *)
+      echo "Usage: opencores model stop|start|reload|upgrade" >&2
+      return 2
+      ;;
+  esac
+}
+
+usage() {
+  msg cli.usage
+  echo ""
+  for line in \
+    "start|cli.cmdStart" \
+    "stop|cli.cmdStop" \
+    "status|cli.cmdStatus" \
+    "open|cli.cmdOpen" \
+    "hive on|off|status|cli.cmdHive" \
+    "telemetry on|off|status|cli.cmdTelemetry" \
+    "name <tag>|cli.cmdName" \
+    "lowpower on|off|status|cli.cmdLowpower" \
+    "learn status|on|off|run|...|cli.cmdLearn" \
+    "model start|stop|reload|upgrade|cli.cmdModel" \
+    "update|cli.cmdUpdate" \
+    "key|cli.cmdKey" \
+    "connect [tool]|cli.cmdConnect" \
+    "terms [accept]|cli.cmdTerms" \
+    "disclaimer [--full]|cli.cmdDisclaimer" \
+    "logs [lines]|cli.cmdLogs"; do
+    printf '  %-26s %s\n' "${line%|*}" "$(msg "${line##*|}")"
+  done
+}
+
+case "${1:-}" in
+  start)
+    cfg init
+    start_model || msg cli.withoutModel
+    # --- hive daemon (managed by hive/) ---
+    # The daemon runs when the hive or the statistics are on (it also sends the heartbeat).
+    if [ "$(cfg get hive.enabled)" = "true" ] || [ "$(cfg get telemetry.enabled)" = "true" ]; then start_hive || true; fi
+    # --- end hive daemon ---
+    start_app
+    ;;
+  stop)
+    # A learning run in progress saves its place and stops first.
+    (cd "$ROOT" && OPENCORES_HOME="$OC_HOME" "${OPENCORES_PYTHON:-python3}" -m learn --json stop >/dev/null 2>&1) || true
+    stop_one "$(msg cli.nameApp)" "$APP_PID"
+    # --- hive daemon (managed by hive/) ---
+    stop_hive
+    # --- end hive daemon ---
+    stop_one "$(msg cli.nameModel)" "$MODEL_PID"
+    ;;
+  status) status ;;
+  open) open_browser ;;
+  hive) hive "${2:-status}" ;;
+  telemetry) telemetry "${2:-status}" ;;
+  name) set_name "${2-}" ;;
+  lowpower) lowpower "${2:-status}" ;;
+  learn)
+    shift
+    learn_cmd "$@"
+    ;;
+  model) model "${2:-}" ;;
+  update) update "${2:-}" ;;
+  key) cfg get apiKey ;;
+  connect)
+    cfg init # makes sure there is an API key to hand out
+    shift
+    OPENCORES_HOME="$OC_HOME" OPENCORES_PORT="$APP_PORT" node "$ROOT/scripts/connect.mjs" "$@"
+    ;;
+  terms) terms "${2:-}" ;;
+  disclaimer) disclaimer "${2:-}" ;;
+  logs) logs "${2:-40}" ;;
+  "" | help | -h | --help) usage ;;
+  *)
+    msg cli.unknown "$1" >&2
+    usage >&2
+    exit 2
+    ;;
+esac

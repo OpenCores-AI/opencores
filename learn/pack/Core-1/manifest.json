@@ -1,0 +1,41 @@
+{
+ "format": "opencores-learn-pack/1",
+ "generated": {
+  "heldback_items": 300,
+  "instruction": {
+   "generator": "instruction",
+   "items": 400
+  },
+  "math": {
+   "generator": "math",
+   "items": 400
+  }
+ },
+ "health": {
+  "file": "health.jsonl",
+  "min_pass": 7,
+  "sha256": "d198129774592121b184961bbe85bb226cc961851299663e60ddab345657ac10"
+ },
+ "heldback": {
+  "file": "heldback.jsonl",
+  "sha256": "9fdb060b3f8d6a065d2169b8cdef61c5af50ea05d04ca0962404cb34fcf36702"
+ },
+ "hf_config_dir": "hf-config",
+ "model": "Core-1",
+ "replay": {
+  "file": "replay.jsonl",
+  "sha256": "cfaa2abfc727e786dd869a343369d0599dfbfb8a7494bcf603ddc8c32a8739d9"
+ },
+ "size_b": 9.0,
+ "suite": {
+  "areas": [
+   "coding",
+   "instruction",
+   "math",
+   "test_writing"
+  ],
+  "file": "suite.jsonl",
+  "min_items_per_area": 100,
+  "sha256": "6f373af70302af93f74743f3ae38d023767172a51ab63bfff38aeeef737287d6"
+ }
+}

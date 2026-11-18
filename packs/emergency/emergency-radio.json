@@ -1,0 +1,342 @@
+{
+ "_about": {
+  "description": "Emergency radio and public-alert facts by ISO 3166-1 alpha-2 country code, for the OpenCores emergency pack. See practical-emergency-radio-receiving-alerts.md and practical-emergency-radio-two-way.md.",
+  "retrieved": "2026-11-15",
+  "note": "Only officially sourced facts are listed. nationalBroadcasters lists frequencies published by the broadcaster itself on an official page read on 2026-11-15; transmitters cover only part of each country and frequencies change: confirm local stations and frequencies locally and write them down. Government of Canada pages are kept only under 'furtherReading' because their terms allow non-commercial reproduction only."
+ },
+ "US": {
+  "alertSystem": "Emergency Alert System (EAS) on broadcast TV and radio, satellite and cable; Wireless Emergency Alerts (WEA) to phones; both distributed through FEMA's IPAWS; no sign-up needed.",
+  "nationalBroadcasters": [],
+  "weatherRadio": "NOAA Weather Radio All Hazards: seven VHF frequencies from 162.400 MHz to 162.550 MHz (not receivable on an ordinary AM/FM radio); 1050 Hz tone alarm before most warnings; SAME area coding.",
+  "licenceFree": "Family Radio Service (FRS): 22 channels, max 0.5 W on channels 8-14 and 2.0 W on channels 1-7 and 15-22. CB: no individual licence, 4 W AM/FM, 12 W PEP SSB; CB channel 9 (27.065 MHz) only for emergencies or traveller assistance. GMRS needs an individual licence. Marine VHF channel 16 (156.800 MHz) is the distress, safety and calling channel; no FCC ship station licence is needed in US waters for boats not required to carry radio equipment.",
+  "regulator": "Federal Communications Commission (FCC); amateur licences by examination (47 CFR Part 97).",
+  "sources": [
+   "https://www.weather.gov/nwr/nwr_receivers",
+   "https://www.ready.gov/alerts",
+   "https://www.fema.gov/emergency-managers/practitioners/integrated-public-alert-warning-system/public",
+   "https://www.ecfr.gov/api/versioner/v1/full/2026-10-01/title-47.xml?section=95.305",
+   "https://www.ecfr.gov/api/versioner/v1/full/2026-10-01/title-47.xml?part=95&subpart=B",
+   "https://www.ecfr.gov/api/versioner/v1/full/2026-10-01/title-47.xml?part=95&subpart=D",
+   "https://www.ecfr.gov/api/versioner/v1/full/2026-10-01/title-47.xml?part=95&subpart=E",
+   "https://www.ecfr.gov/api/versioner/v1/full/2026-10-01/title-47.xml?section=80.373",
+   "https://www.navcen.uscg.gov/radio-information-for-boaters",
+   "https://www.ecfr.gov/api/versioner/v1/full/2026-10-01/title-47.xml?part=97&subpart=A"
+  ],
+  "note": "Confirm local stations and frequencies locally."
+ },
+ "GB": {
+  "alertSystem": "Emergency Alerts: broadcast by mobile phone masts to compatible phones and tablets in range; no mobile data, wifi or phone number needed; the service never sends emails or asks for personal details.",
+  "nationalBroadcasters": [],
+  "weatherRadio": null,
+  "licenceFree": null,
+  "regulator": null,
+  "advice": "Keep an FM radio (battery or wind-up) and write down the frequencies of the national or local stations you use for news.",
+  "sources": [
+   "https://www.gov.uk/alerts",
+   "https://www.gov.uk/alerts/how-alerts-work",
+   "https://beready.campaign.gov.uk/be-ready-for-emergencies/"
+  ],
+  "note": "Confirm local stations and frequencies locally."
+ },
+ "CL": {
+  "alertSystem": "Sistema de Alerta de Emergencia (SAE): text alert to phones with the compatibility seal in a geographic area, for tsunami, volcanic eruptions and wildfires threatening homes; not affected by network congestion; tested regularly by SENAPRED.",
+  "nationalBroadcasters": [],
+  "weatherRadio": null,
+  "licenceFree": null,
+  "regulator": "Subsecretaría de Telecomunicaciones (SUBTEL)",
+  "sources": [
+   "https://www.subtel.gob.cl/sae/"
+  ],
+  "note": "Confirm local stations and frequencies locally."
+ },
+ "BR": {
+  "alertSystem": "Defesa Civil alerts by SMS (send your CEP postcode to 40199; SAIR plus CEP to cancel), WhatsApp (61 2034-4611), Telegram, pay TV and Google public alerts; 'Defesa Civil Alerta' cell broadcast on compatible Android and iOS phones from 2020 on 4G/5G, no registration; free, also for foreign visitors.",
+  "nationalBroadcasters": [
+   {
+    "name": "Rádio Nacional (EBC)",
+    "band": "FM",
+    "frequency": "96.1 MHz",
+    "note": "Brasília"
+   },
+   {
+    "name": "Rádio Nacional (EBC)",
+    "band": "AM",
+    "frequency": "980 kHz",
+    "note": "Brasília"
+   },
+   {
+    "name": "Rádio Nacional (EBC)",
+    "band": "FM",
+    "frequency": "87.1 MHz",
+    "note": "Rio de Janeiro"
+   },
+   {
+    "name": "Rádio Nacional (EBC)",
+    "band": "AM",
+    "frequency": "1130 kHz",
+    "note": "Rio de Janeiro"
+   },
+   {
+    "name": "Rádio Nacional (EBC)",
+    "band": "FM",
+    "frequency": "87.1 MHz",
+    "note": "São Paulo"
+   },
+   {
+    "name": "Rádio Nacional (EBC)",
+    "band": "FM",
+    "frequency": "87.1 MHz",
+    "note": "Recife"
+   },
+   {
+    "name": "Rádio Nacional (EBC)",
+    "band": "FM",
+    "frequency": "93.7 MHz",
+    "note": "São Luís"
+   },
+   {
+    "name": "Rádio Nacional da Amazônia (EBC)",
+    "band": "shortwave",
+    "frequency": "11780 kHz",
+    "note": "Amazon region"
+   },
+   {
+    "name": "Rádio Nacional da Amazônia (EBC)",
+    "band": "shortwave",
+    "frequency": "6180 kHz",
+    "note": "Amazon region"
+   },
+   {
+    "name": "Rádio Nacional do Alto Solimões (EBC)",
+    "band": "FM",
+    "frequency": "96.1 MHz",
+    "note": "Alto Solimões"
+   }
+  ],
+  "weatherRadio": null,
+  "licenceFree": null,
+  "regulator": null,
+  "sources": [
+   "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/alertas-de-desastres-1",
+   "https://agenciagov.ebc.com.br/noticias/202604/radio-nacional-estreia-programa-frequencia-nacional"
+  ],
+  "note": "Confirm local stations and frequencies locally."
+ },
+ "AR": {
+  "alertSystem": "Weather alerts by the Servicio Meteorológico Nacional (yellow, orange, red; see regional-argentina-agencies-and-alert-system.md). 'AlertAR' (cell broadcast to mobile phones): approved and funded by ENACOM Resolution 1387/2025 (Boletín Oficial 20 November 2025); equipment tender Licitación Pública 0003/2026 published 14 July 2026, bids opened 22 July 2026; no official source found on 2026-11-15 saying it is in operation.",
+  "nationalBroadcasters": [
+   {
+    "name": "Radio Nacional (LRA 1 Buenos Aires)",
+    "band": "AM",
+    "frequency": "870 kHz",
+    "note": "Buenos Aires. The network's site lists stations in many cities (LRA 2 Viedma to LRA 59 Gobernador Gregores) without frequencies."
+   }
+  ],
+  "weatherRadio": null,
+  "licenceFree": null,
+  "regulator": "Ente Nacional de Comunicaciones (ENACOM)",
+  "advice": "SINAGIR advises keeping a battery radio with spare batteries during floods.",
+  "sources": [
+   "https://www.boletinoficial.gob.ar/detalleAviso/primera/334807/20251120",
+   "https://www.argentina.gob.ar/sinagir/riesgos-frecuentes/inundacion/que-hacer",
+   "https://www.boletinoficial.gob.ar/pdf/linkQR/VTBXdU1Bb05mYlZSbkVWUVVZR3c4dz09",
+   "https://www.radionacional.com.ar/"
+  ],
+  "note": "Confirm local stations and frequencies locally."
+ },
+ "CA": {
+  "alertSystem": null,
+  "nationalBroadcasters": [],
+  "weatherRadio": null,
+  "licenceFree": null,
+  "regulator": null,
+  "sources": [],
+  "furtherReading": [
+   "https://www.canada.ca/en/services/policing/emergencies/preparedness/get-prepared/hazards-emergencies/power-outages/how-prepare.html"
+  ],
+  "note": "No reusable official source was used for Canada (Government of Canada terms allow non-commercial reproduction only). Confirm local stations and frequencies locally."
+ },
+ "CO": {
+  "alertSystem": null,
+  "nationalBroadcasters": [
+   {
+    "name": "Radio Nacional de Colombia (RTVC)",
+    "band": "AM",
+    "frequency": "680 kHz",
+    "note": "Barranquilla"
+   },
+   {
+    "name": "Radio Nacional de Colombia (RTVC)",
+    "band": "FM",
+    "frequency": "98.1 MHz",
+    "note": "Barranquilla"
+   },
+   {
+    "name": "Radio Nacional de Colombia (RTVC)",
+    "band": "AM",
+    "frequency": "1000 kHz",
+    "note": "Manizales"
+   },
+   {
+    "name": "Radio Nacional de Colombia (RTVC)",
+    "band": "FM",
+    "frequency": "92.7 MHz",
+    "note": "Manizales"
+   },
+   {
+    "name": "Radio Nacional de Colombia (RTVC)",
+    "band": "FM",
+    "frequency": "99.9 MHz",
+    "note": "Medellín"
+   },
+   {
+    "name": "Radio Nacional de Colombia (RTVC)",
+    "band": "FM",
+    "frequency": "94.5 MHz",
+    "note": "Cali"
+   },
+   {
+    "name": "Radio Nacional de Colombia (RTVC)",
+    "band": "FM",
+    "frequency": "92.3 MHz",
+    "note": "Bucaramanga"
+   },
+   {
+    "name": "Radio Nacional de Colombia (RTVC)",
+    "band": "FM",
+    "frequency": "97.7 MHz",
+    "note": "Valledupar"
+   },
+   {
+    "name": "Radio Nacional de Colombia (RTVC)",
+    "band": "FM",
+    "frequency": "93.5 MHz",
+    "note": "Pasto"
+   },
+   {
+    "name": "Radio Nacional de Colombia (RTVC)",
+    "band": "FM",
+    "frequency": "100.1 MHz",
+    "note": "Villavicencio"
+   },
+   {
+    "name": "Radio Nacional de Colombia (RTVC)",
+    "band": "FM",
+    "frequency": "95.5 MHz",
+    "note": "Leticia"
+   },
+   {
+    "name": "Radio Nacional de Colombia (RTVC)",
+    "band": "FM",
+    "frequency": "95.3 MHz",
+    "note": "Quibdó"
+   },
+   {
+    "name": "Radio Nacional de Colombia (RTVC)",
+    "band": "FM",
+    "frequency": "99.5 MHz",
+    "note": "San Andrés, Providencia y Santa Catalina"
+   }
+  ],
+  "weatherRadio": null,
+  "licenceFree": null,
+  "regulator": null,
+  "advice": "UNGRD: the Caribbean tropical cyclone season runs from 1 June to 30 November.",
+  "sources": [
+   "https://radionacional.co/actualidad/frecuencias-radio-nacional-de-colombia",
+   "https://radionacional-v3.s3.amazonaws.com/s3fs-public/inline-images/Mapa-Emisoras-Descrentificadas.png",
+   "https://portal.gestiondelriesgo.gov.co/Paginas/Slide_home/Temporada-de-ciclones-tropicales.aspx"
+  ],
+  "note": "Frequencies read from the map image on the broadcaster's page; Bogotá is not on that map. Confirm local stations and frequencies locally."
+ },
+ "MX": {
+  "alertSystem": null,
+  "nationalBroadcasters": [
+   {
+    "name": "IMER Horizonte",
+    "band": "FM",
+    "frequency": "107.9 MHz",
+    "note": "city not stated on the page"
+   },
+   {
+    "name": "IMER Opus",
+    "band": "FM",
+    "frequency": "94.5 MHz",
+    "note": "city not stated on the page"
+   },
+   {
+    "name": "IMER La B Grande",
+    "band": "AM",
+    "frequency": "1220 kHz",
+    "note": "city not stated on the page"
+   },
+   {
+    "name": "IMER Luciérnagas",
+    "band": "AM",
+    "frequency": "1350 kHz",
+    "note": "city not stated on the page"
+   }
+  ],
+  "weatherRadio": null,
+  "licenceFree": null,
+  "regulator": null,
+  "sources": [
+   "https://www.imer.mx/"
+  ],
+  "note": "Confirm local stations and frequencies locally."
+ },
+ "ES": {
+  "alertSystem": null,
+  "nationalBroadcasters": [
+   {
+    "name": "Radio Nacional de España (RNE)",
+    "band": "FM",
+    "frequency": "88.2 MHz",
+    "note": "Madrid (Torrespaña)"
+   },
+   {
+    "name": "Radio Nacional de España (RNE)",
+    "band": "FM",
+    "frequency": "104.9 MHz",
+    "note": "Madrid (Navacerrada)"
+   },
+   {
+    "name": "Radio Nacional de España (RNE)",
+    "band": "FM",
+    "frequency": "88.3 MHz",
+    "note": "Barcelona (Collserola)"
+   },
+   {
+    "name": "Radio Nacional de España (RNE)",
+    "band": "FM",
+    "frequency": "91.2 MHz",
+    "note": "Sevilla (Valencina)"
+   },
+   {
+    "name": "Radio Nacional de España (RNE)",
+    "band": "FM",
+    "frequency": "89.8 MHz",
+    "note": "Valencia (Picayo)"
+   },
+   {
+    "name": "Radio Nacional de España (RNE)",
+    "band": "FM",
+    "frequency": "100.7 MHz",
+    "note": "Bizkaia (Archanda)"
+   },
+   {
+    "name": "Radio Nacional de España (RNE)",
+    "band": "FM",
+    "frequency": "104.4 MHz",
+    "note": "Zaragoza (Torrero)"
+   }
+  ],
+  "weatherRadio": null,
+  "licenceFree": null,
+  "regulator": null,
+  "sources": [
+   "https://www.rtve.es/radio/frecuencias-rne/"
+  ],
+  "note": "The broadcaster lists frequencies by province and transmitter site; only a sample is given here. Confirm local stations and frequencies locally."
+ }
+}

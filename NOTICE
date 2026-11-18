@@ -1,0 +1,12 @@
+OpenCores
+Copyright 2026 OpenCores contributors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+It depends on, downloads or bundles third-party software and content that is licensed
+separately by its authors. See THIRD-PARTY-NOTICES.md for the list and their licences.
+
+The knowledge packs in packs/ contain text written for OpenCores from official public
+sources, each cited in the file that uses it; see packs/*/pack.json ("license" and
+"sources") and packs/emergency/VERIFICATION.md. Map data, when downloaded by the user,
+is (c) OpenStreetMap contributors, available under the Open Database License (ODbL).

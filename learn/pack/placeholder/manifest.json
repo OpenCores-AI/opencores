@@ -1,0 +1,27 @@
+{
+ "format": "opencores-learn-pack/1",
+ "health": {
+  "file": "health.jsonl",
+  "min_pass": 2,
+  "sha256": "4a6081b200918a51fa4e2d191caa6ca6174402c887da9704af1b26779a16817a"
+ },
+ "model": "PLACEHOLDER",
+ "note": "PLACEHOLDER: a synthetic suite for tests and UI development. It cannot judge a real model; the engine refuses to use it outside mock mode.",
+ "placeholder": true,
+ "replay": {
+  "file": "replay.jsonl",
+  "sha256": "ad4603c71225fb873cb1aca9da3b2270bf3f209daf777d071193f58cb058c1a4"
+ },
+ "size_b": 4,
+ "suite": {
+  "areas": [
+   "coding",
+   "math",
+   "instruction",
+   "test_writing"
+  ],
+  "file": "suite.jsonl",
+  "min_items_per_area": 10,
+  "sha256": "e513e92ad11982c05e10fa406aa14ed6f33a5e57a53ccfd328b978babaf4cda0"
+ }
+}

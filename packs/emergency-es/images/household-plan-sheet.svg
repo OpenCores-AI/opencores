@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 399" width="640" height="399" role="img" aria-labelledby="t d">
+<title id="t">Planilla del plan de emergencia del hogar</title>
+<desc id="d">Un formulario en blanco con filas para los integrantes del hogar, contactos de emergencia y fuera de la ciudad, puntos de encuentro, planes de escuela y trabajo, números importantes y frecuencias de radio locales.</desc>
+<style>
+.i{stroke:#3a3a3a;fill:none;stroke-width:2}
+.f{fill:#3a3a3a}
+.t{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:14px}
+.s{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:11px}
+.h{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:17px;font-weight:bold}
+.b{fill:#8a8a8a;fill-opacity:.12;stroke:#3a3a3a;stroke-width:2}
+.w{stroke:#b00020;fill:none;stroke-width:2}
+.wt{fill:#b00020;font-family:Helvetica,Arial,sans-serif;font-size:12px;font-weight:bold}
+</style>
+<rect x="0" y="0" width="640" height="399" fill="#f7f7f5" rx="8"/>
+<text class="h" x="20" y="30" text-anchor="start">Planilla del plan de emergencia del hogar (copiar en papel)</text><rect class="b" x="20" y="55" width="600" height="34" rx="4"/><text class="s" x="30" y="77" text-anchor="start">Hogar: nombres, celulares, información médica</text><rect class="b" x="20" y="95" width="600" height="34" rx="4"/><text class="s" x="30" y="117" text-anchor="start">Contacto en caso de emergencia (ICE)</text><rect class="b" x="20" y="135" width="600" height="34" rx="4"/><text class="s" x="30" y="157" text-anchor="start">Contacto fuera de la ciudad</text><rect class="b" x="20" y="175" width="600" height="34" rx="4"/><text class="s" x="30" y="197" text-anchor="start">Punto de encuentro: en la casa / en el barrio</text><rect class="b" x="20" y="215" width="600" height="34" rx="4"/><text class="s" x="30" y="237" text-anchor="start">Punto de encuentro: fuera del barrio / fuera de la ciudad</text><rect class="b" x="20" y="255" width="600" height="34" rx="4"/><text class="s" x="30" y="277" text-anchor="start">Planes de escuela, jardín y trabajo</text><rect class="b" x="20" y="295" width="600" height="34" rx="4"/><text class="s" x="30" y="317" text-anchor="start">Números importantes: emergencias, toxicología, médico, servicios</text><rect class="b" x="20" y="335" width="600" height="34" rx="4"/><text class="s" x="30" y="357" text-anchor="start">Emisoras de radio locales y frecuencias</text><text class="s" x="20" y="389" text-anchor="start">Enviar mensajes en vez de llamar si las redes están saturadas. Practicar el plan.</text>
+</svg>

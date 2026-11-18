@@ -1,0 +1,7 @@
+{
+  "name": "OpenCores guide",
+  "version": "0.1.0",
+  "description": "Short notes on using OpenCores itself. A sample of the knowledge pack format.",
+  "license": "MIT",
+  "sources": [{ "title": "OpenCores README", "note": "Written for this repository" }]
+}

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img" aria-labelledby="t d">
+<title id="t">Twin-bucket emergency toilet and latrine distances</title>
+<desc id="d">Left: twin-bucket toilet. Urine bucket with 2 to 3 cm of water, emptied daily after diluting onto garden or ground. Faeces bucket covered after each use with dry material such as sawdust, emptied at least every three days into a 50 cm hole or, bagged, into a lidded outdoor bin (WREMO, Oregon Emergency Management). Right: latrine siting distances from water, food preparation and sleeping areas from the US Army, National Park Service, CDC and IFRC (Sphere standards).</desc>
+<style>
+.i{stroke:#3a3a3a;fill:none;stroke-width:2}
+.t{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:14px}
+.s{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:11px}
+.h{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:17px;font-weight:bold}
+.b{fill:#8a8a8a;fill-opacity:.12;stroke:#3a3a3a;stroke-width:2}
+.wa{fill:#4a7fb5;fill-opacity:.35;stroke:none}
+.sd{fill:#a07a40;fill-opacity:.45;stroke:none}
+.wt{fill:#b00020;font-family:Helvetica,Arial,sans-serif;font-size:12px;font-weight:bold}
+</style>
+<rect x="0" y="0" width="760" height="400" fill="#f7f7f5" rx="8"/>
+<text class="h" x="20" y="30">Twin-bucket toilet and latrine distances</text>
+<!-- urine bucket -->
+<text class="t" x="85" y="62" text-anchor="middle">Urine bucket</text>
+<line class="i" x1="35" y1="74" x2="135" y2="74"/>
+<path class="b" d="M40 80 L130 80 L122 190 L48 190 Z"/>
+<path class="wa" d="M47.5 172 L122.5 172 L121.2 188 L48.8 188 Z"/>
+<text class="s" x="85" y="208" text-anchor="middle">2–3 cm water first</text>
+<text class="s" x="85" y="222" text-anchor="middle">urine only; lid on</text>
+<text class="s" x="85" y="236" text-anchor="middle">daily: dilute, pour on</text>
+<text class="s" x="85" y="250" text-anchor="middle">garden or ground</text>
+<!-- faeces bucket -->
+<text class="t" x="215" y="62" text-anchor="middle">Faeces bucket</text>
+<line class="i" x1="165" y1="74" x2="265" y2="74"/>
+<path class="b" d="M170 80 L260 80 L252 190 L178 190 Z"/>
+<path class="sd" d="M176.3 160 L253.7 160 L251.4 188 L178.6 188 Z"/>
+<text class="s" x="215" y="208" text-anchor="middle">cover each use with</text>
+<text class="s" x="215" y="222" text-anchor="middle">sawdust, soil, paper</text>
+<text class="s" x="215" y="236" text-anchor="middle">toilet paper here</text>
+<text class="s" x="215" y="250" text-anchor="middle">fill no more than half</text>
+<text class="s" x="20" y="278">Empty faeces at least every 3 days: into a 50 cm hole,</text>
+<text class="s" x="20" y="292">or tie the bag and put it in a lidded outdoor bin.</text>
+<text class="s" x="20" y="306">Sources: WREMO (NZ), Oregon OEM (US).</text>
+<!-- divider -->
+<line class="i" x1="305" y1="50" x2="305" y2="330" stroke-dasharray="4 4"/>
+<!-- latrine distances -->
+<text class="t" x="325" y="62">Latrine siting (figures differ; most cautious first):</text>
+<rect class="b" x="325" y="80" width="160" height="44" rx="6"/>
+<text class="t" x="405" y="107" text-anchor="middle">From water</text>
+<text class="s" x="500" y="98">200 ft (about 61 m): NPS, CDC</text>
+<text class="s" x="500" y="114">100 ft or 30 m: US Army, IFRC (Sphere)</text>
+<rect class="b" x="325" y="138" width="160" height="44" rx="6"/>
+<text class="t" x="405" y="165" text-anchor="middle">From food preparation</text>
+<text class="s" x="500" y="156">100 m: US Army (para 2-69)</text>
+<text class="s" x="500" y="172">300 ft (about 91 m): US Army (5-42)</text>
+<rect class="b" x="325" y="196" width="160" height="44" rx="6"/>
+<text class="t" x="405" y="223" text-anchor="middle">From sleeping area</text>
+<text class="s" x="500" y="222">at least 100 ft (about 30 m): US Army</text>
+<text class="wt" x="20" y="360">Wash hands after every use. Keep the toilet away from food preparation.</text>
+<text class="wt" x="20" y="380">Local rules on human waste apply first.</text>
+</svg>

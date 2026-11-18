@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 440" width="680" height="440" role="img" aria-labelledby="t d">
+<title id="t">Small 12 V solar system and connection order</title>
+<desc id="d">Solar panel feeds a charge controller, which charges a 12 V battery. The battery feeds 12 V DC loads and an inverter for AC devices. A main fuse sits on the battery positive cable close to the battery and a fuse between panel and controller. Connection order from the US Forest Service guide: 1 controller to battery, 2 panel to controller, 3 inverter or loads to battery. Disconnect in reverse: loads, panel, battery last.</desc>
+<style>
+.i{stroke:#3a3a3a;fill:none;stroke-width:2}
+.t{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:14px}
+.s{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:11px}
+.h{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:17px;font-weight:bold}
+.b{fill:#8a8a8a;fill-opacity:.12;stroke:#3a3a3a;stroke-width:2}
+.w{stroke:#b00020;fill:#ffffff;stroke-width:2}
+.wt{fill:#b00020;font-family:Helvetica,Arial,sans-serif;font-size:12px;font-weight:bold}
+.n{fill:#1f4e8c}
+.nt{fill:#ffffff;font-family:Helvetica,Arial,sans-serif;font-size:13px;font-weight:bold}
+</style>
+<rect x="0" y="0" width="680" height="440" fill="#f7f7f5" rx="8"/>
+<text class="h" x="20" y="30">Small 12 V solar system: parts, fuses and connection order</text>
+<!-- boxes -->
+<rect class="b" x="20" y="60" width="150" height="60" rx="6"/>
+<text class="t" x="95" y="88" text-anchor="middle">Solar panel</text>
+<text class="s" x="95" y="106" text-anchor="middle">DC out; avoid shade</text>
+<rect class="b" x="270" y="60" width="170" height="60" rx="6"/>
+<text class="t" x="355" y="88" text-anchor="middle">Charge controller</text>
+<text class="s" x="355" y="106" text-anchor="middle">match battery V and type</text>
+<rect class="b" x="270" y="230" width="170" height="60" rx="6"/>
+<text class="t" x="355" y="258" text-anchor="middle">12 V battery</text>
+<text class="s" x="355" y="276" text-anchor="middle">ventilated, away from sparks</text>
+<rect class="b" x="530" y="150" width="140" height="60" rx="6"/>
+<text class="t" x="600" y="178" text-anchor="middle">12 V DC loads</text>
+<text class="s" x="600" y="196" text-anchor="middle">radio, lights, USB</text>
+<rect class="b" x="530" y="290" width="140" height="60" rx="6"/>
+<text class="t" x="600" y="318" text-anchor="middle">Inverter</text>
+<text class="s" x="600" y="336" text-anchor="middle">DC to AC; same input V</text>
+<!-- panel to controller: line with fuse box drawn on the line, label above -->
+<line class="i" x1="170" y1="90" x2="270" y2="90"/>
+<polyline class="i" points="261.9,93.9 270,90 261.9,86.1"/>
+<rect class="w" x="205" y="84" width="24" height="12"/>
+<text class="wt" x="217" y="76" text-anchor="middle">fuse</text>
+<circle class="n" cx="217" cy="122" r="11"/>
+<text class="nt" x="217" y="127" text-anchor="middle">2</text>
+<!-- controller to battery (vertical) -->
+<line class="i" x1="355" y1="120" x2="355" y2="230"/>
+<polyline class="i" points="351.1,221.9 355,230 358.9,221.9"/>
+<circle class="n" cx="330" cy="175" r="11"/>
+<text class="nt" x="330" y="180" text-anchor="middle">1</text>
+<!-- battery + to main fuse then bus to loads and inverter -->
+<line class="i" x1="440" y1="260" x2="500" y2="260"/>
+<rect class="w" x="450" y="254" width="24" height="12"/>
+<text class="wt" x="462" y="222" text-anchor="middle">main fuse</text>
+<line class="i" x1="500" y1="180" x2="500" y2="320"/>
+<line class="i" x1="500" y1="180" x2="530" y2="180"/>
+<polyline class="i" points="521.9,183.9 530,180 521.9,176.1"/>
+<line class="i" x1="500" y1="320" x2="530" y2="320"/>
+<polyline class="i" points="521.9,323.9 530,320 521.9,316.1"/>
+<circle class="n" cx="515" cy="250" r="11"/>
+<text class="nt" x="515" y="255" text-anchor="middle">3</text>
+<!-- notes -->
+<text class="s" x="20" y="380">Connect (US Forest Service guide): 1 controller to battery FIRST, 2 then panel to controller, 3 then inverter or loads.</text>
+<text class="s" x="20" y="396">Disconnect (Sri Lanka guideline): loads off, panel isolated, inverter off, battery isolator last. Check + to +, − to −.</text>
+<text class="wt" x="20" y="418">Never connect an inverter or generator to a wall socket or house wiring.</text>
+</svg>

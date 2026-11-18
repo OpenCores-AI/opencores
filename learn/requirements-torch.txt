@@ -1,0 +1,9 @@
+# Training on Linux with an NVIDIA GPU. Installed into the engine's own virtual environment.
+# Pinned to the versions of the first real run (Ubuntu 24.04, NVIDIA L4, driver 580 / CUDA 13.0; REAL-RUN-linux.md).
+# torch 2.15.0 from PyPI brings its CUDA 13.2 libraries (about 2.9 GB of wheels, 5.7 GB installed).
+torch==2.15.0
+transformers==5.23.0
+peft==0.21.3
+accelerate==1.15.0
+bitsandbytes==0.50.2
+safetensors==0.8.0

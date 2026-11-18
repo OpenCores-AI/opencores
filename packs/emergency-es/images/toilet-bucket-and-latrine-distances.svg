@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img" aria-labelledby="t d">
+<title id="t">Inodoro de emergencia de dos baldes y distancias de las letrinas</title>
+<desc id="d">Izquierda: inodoro de dos baldes. Balde para la orina con 2 a 3 cm de agua, que se vacía todos los días, diluida, en el jardín o el suelo. Balde para las heces, cubierto después de cada uso con material seco como aserrín, que se vacía al menos cada tres días en un pozo de 50 cm o, embolsado, en un tacho exterior con tapa (WREMO, Oregon Emergency Management). Derecha: distancias de las letrinas al agua, a la preparación de alimentos y a la zona de dormir, según el Ejército de Estados Unidos, el Servicio de Parques Nacionales, los CDC y la FICR (normas Esfera).</desc>
+<style>
+.i{stroke:#3a3a3a;fill:none;stroke-width:2}
+.t{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:14px}
+.s{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:11px}
+.h{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:17px;font-weight:bold}
+.b{fill:#8a8a8a;fill-opacity:.12;stroke:#3a3a3a;stroke-width:2}
+.wa{fill:#4a7fb5;fill-opacity:.35;stroke:none}
+.sd{fill:#a07a40;fill-opacity:.45;stroke:none}
+.wt{fill:#b00020;font-family:Helvetica,Arial,sans-serif;font-size:12px;font-weight:bold}
+</style>
+<rect x="0" y="0" width="760" height="400" fill="#f7f7f5" rx="8"/>
+<text class="h" x="20" y="30">Inodoro de dos baldes y distancias de las letrinas</text>
+<!-- urine bucket -->
+<text class="t" x="85" y="62" text-anchor="middle">Balde de orina</text>
+<line class="i" x1="35" y1="74" x2="135" y2="74"/>
+<path class="b" d="M40 80 L130 80 L122 190 L48 190 Z"/>
+<path class="wa" d="M47.5 172 L122.5 172 L121.2 188 L48.8 188 Z"/>
+<text class="s" x="85" y="208" text-anchor="middle">antes, 2–3 cm de agua</text>
+<text class="s" x="85" y="222" text-anchor="middle">solo orina; con tapa</text>
+<text class="s" x="85" y="236" text-anchor="middle">a diario: diluir, volcar</text>
+<text class="s" x="85" y="250" text-anchor="middle">en jardín o suelo</text>
+<!-- faeces bucket -->
+<text class="t" x="215" y="62" text-anchor="middle">Balde de heces</text>
+<line class="i" x1="165" y1="74" x2="265" y2="74"/>
+<path class="b" d="M170 80 L260 80 L252 190 L178 190 Z"/>
+<path class="sd" d="M176.3 160 L253.7 160 L251.4 188 L178.6 188 Z"/>
+<text class="s" x="215" y="208" text-anchor="middle">cubrir en cada uso con</text>
+<text class="s" x="215" y="222" text-anchor="middle">aserrín, tierra, papel</text>
+<text class="s" x="215" y="236" text-anchor="middle">papel higiénico aquí</text>
+<text class="s" x="215" y="250" text-anchor="middle">llenar hasta la mitad</text>
+<text class="s" x="20" y="278">Vaciar las heces al menos cada 3 días:</text>
+<text class="s" x="20" y="292">en un pozo de 50 cm, o atar la bolsa y</text>
+<text class="s" x="20" y="306">ponerla en un tacho exterior con tapa.</text>
+<text class="s" x="20" y="320">Fuentes: WREMO (NZ), Oregon OEM (EE. UU.).</text>
+<!-- divider -->
+<line class="i" x1="305" y1="50" x2="305" y2="330" stroke-dasharray="4 4"/>
+<!-- latrine distances -->
+<text class="t" x="325" y="62">Ubicación de letrinas (las cifras difieren; primero la más prudente):</text>
+<rect class="b" x="325" y="80" width="160" height="44" rx="6"/>
+<text class="t" x="405" y="107" text-anchor="middle">Del agua</text>
+<text class="s" x="500" y="98">200 pies (unos 61 m): NPS, CDC</text>
+<text class="s" x="500" y="114">100 pies o 30 m: Ejército EE. UU., FICR (Esfera)</text>
+<rect class="b" x="325" y="138" width="160" height="44" rx="6"/>
+<text class="t" x="405" y="165" text-anchor="middle">De los alimentos</text>
+<text class="s" x="500" y="156">100 m: Ejército EE. UU. (párr. 2-69)</text>
+<text class="s" x="500" y="172">300 pies (unos 91 m): Ejército EE. UU. (5-42)</text>
+<rect class="b" x="325" y="196" width="160" height="44" rx="6"/>
+<text class="t" x="405" y="223" text-anchor="middle">De la zona de dormir</text>
+<text class="s" x="500" y="222">al menos 100 pies (unos 30 m): Ejército EE. UU.</text>
+<text class="wt" x="20" y="360">Lavarse las manos después de cada uso. Mantener el inodoro lejos de donde se preparan alimentos.</text>
+<text class="wt" x="20" y="380">Primero rigen las normas locales sobre desechos humanos.</text>
+</svg>

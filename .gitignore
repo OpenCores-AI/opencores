@@ -1,0 +1,82 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Next.js and build output
+/.next/
+/out/
+/build/
+/dist/
+*.tsbuildinfo
+next-env.d.ts
+# copied from node_modules at build time (scripts/copy-map-worker.mjs)
+/public/maplibre/
+
+# testing
+/coverage/
+.pytest_cache/
+test-results/
+playwright-report/
+
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# model weights and other large binaries (weights are hosted on Hugging Face)
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.npz
+*.pmtiles
+
+# local data written at runtime (OPENCORES_HOME, default ~/.opencores)
+.opencores/
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.sqlite-*
+
+# logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# secrets and environment files
+.env*
+!.env.example
+*.pem
+*.key
+*.p12
+
+# editors, OS and assistant tooling
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+.claude/
+CLAUDE.md
+AGENTS.md
+
+# deployment
+.vercel

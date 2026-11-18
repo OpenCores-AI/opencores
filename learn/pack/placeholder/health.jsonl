@@ -1,0 +1,3 @@
+{"id": "h-code", "area": "health", "kind": "code_tests", "prompt": "Write a Python function inc(x) that returns x + 1.", "tests": "assert inc(1) == 2", "max_tokens": 120, "mock_good": "```python\ndef inc(x):\n    return x + 1\n```", "mock_bad": "..."}
+{"id": "h-math", "area": "health", "kind": "math_answer", "prompt": "What is 2 + 2? End with 'Answer: <number>'.", "answer": "4", "max_tokens": 50, "mock_good": "Answer: 4", "mock_bad": "Answer: 5"}
+{"id": "h-inst", "area": "health", "kind": "instruction", "prompt": "Say hello in lowercase.", "instructions": [{"id": "change_case:all_lowercase"}], "max_tokens": 20, "mock_good": "hello", "mock_bad": "HELLO"}

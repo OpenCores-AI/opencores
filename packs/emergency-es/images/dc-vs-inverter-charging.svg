@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 285" width="640" height="285" role="img" aria-labelledby="t d">
+<title id="t">Carga en CC directa frente a inversor</title>
+<desc id="d">Camino A: batería, cargador USB de 12 V, aparato. Camino B: batería, inversor (que pierde algo de energía), cargador de CA, computadora portátil, con una pérdida de conversión adicional.</desc>
+<style>
+.i{stroke:#3a3a3a;fill:none;stroke-width:2}
+.f{fill:#3a3a3a}
+.t{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:14px}
+.s{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:11px}
+.h{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:17px;font-weight:bold}
+.b{fill:#8a8a8a;fill-opacity:.12;stroke:#3a3a3a;stroke-width:2}
+.w{stroke:#b00020;fill:none;stroke-width:2}
+.wt{fill:#b00020;font-family:Helvetica,Arial,sans-serif;font-size:12px;font-weight:bold}
+</style>
+<rect x="0" y="0" width="640" height="285" fill="#f7f7f5" rx="8"/>
+<text class="h" x="20" y="30" text-anchor="start">Cargar un aparato: CC directa o a través de un inversor</text><text class="t" x="20" y="62" text-anchor="start">A. CC directa (menos conversiones)</text><rect class="b" x="20" y="75" width="120" height="50" rx="6"/><text class="t" x="80.0" y="105.0" text-anchor="middle">Batería</text><rect class="b" x="200" y="75" width="150" height="50" rx="6"/><text class="t" x="275.0" y="105.0" text-anchor="middle">Cargador USB 12 V</text><rect class="b" x="410" y="75" width="120" height="50" rx="6"/><text class="t" x="470.0" y="97.0" text-anchor="middle">Teléfono o</text><text class="t" x="470.0" y="114.0" text-anchor="middle">computadora</text><line class="i" x1="140" y1="100" x2="200" y2="100"/><polyline class="i" points="191.9,103.9 200,100 191.9,96.1"/><line class="i" x1="350" y1="100" x2="410" y2="100"/><polyline class="i" points="401.9,103.9 410,100 401.9,96.1"/><text class="t" x="20" y="172" text-anchor="start">B. A través de un inversor (pérdida extra)</text><rect class="b" x="20" y="185" width="120" height="50" rx="6"/><text class="t" x="80.0" y="215.0" text-anchor="middle">Batería</text><rect class="b" x="180" y="185" width="120" height="50" rx="6"/><text class="t" x="240.0" y="210.0" text-anchor="middle">Inversor</text><text class="s" x="240.0" y="228.0" text-anchor="middle">pierde algo de energía</text><rect class="b" x="340" y="185" width="120" height="50" rx="6"/><text class="t" x="400.0" y="215.0" text-anchor="middle">Cargador de CA</text><rect class="b" x="500" y="185" width="120" height="50" rx="6"/><text class="t" x="560.0" y="215.0" text-anchor="middle">Computadora</text><line class="i" x1="140" y1="210" x2="180" y2="210"/><polyline class="i" points="171.9,213.9 180,210 171.9,206.1"/><line class="i" x1="300" y1="210" x2="340" y2="210"/><polyline class="i" points="331.9,213.9 340,210 331.9,206.1"/><line class="i" x1="460" y1="210" x2="500" y2="210"/><polyline class="i" points="491.9,213.9 500,210 491.9,206.1"/><text class="s" x="20" y="270" text-anchor="start">Revisá la potencia que necesita el aparato (en su etiqueta o cargador) antes de confiar en un cargador.</text>
+</svg>

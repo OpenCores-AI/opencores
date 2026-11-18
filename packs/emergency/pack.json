@@ -1,0 +1,5374 @@
+{
+ "name": "Emergency and survival",
+ "id": "emergency",
+ "version": "0.3.0",
+ "description": "Offline first-aid, disaster-hazard, preparedness, sanitation, signalling, navigation, off-grid power and emergency-radio guidance, plus Argentina and Latin America content, written in plain procedural language from official public sources (US federal government, UK OGL, EU, New Zealand (WREMO), and Latin American government sites) fetched on 2026-11-14 and 2026-11-15. General information only; not a substitute for emergency services or medical care.",
+ "language": "en",
+ "license": "Text written for OpenCores from official public sources. US federal government sources are public domain. UK sources: contains public sector information licensed under the Open Government Licence v3.0. EU sources: © European Union, reused under the Commission's reuse policy (CC BY 4.0). argentina.gob.ar sources: Creative Commons Atribución 4.0 Internacional. Wellington Region Emergency Management Office (New Zealand) material: Creative Commons Attribution 4.0 International, attributed to WREMO. Government of Canada pages allow non-commercial reproduction only: since round 3 they are used only for short cited facts and figures (no adapted text) or listed as further reading. gov.br (Brazil) states CC BY-ND 3.0, so it is cited for facts only. Other sites with no stated reuse licence (other Latin American government sites, broadcasters, US state and county sites, the Sri Lanka/USAID guideline) are cited for facts only. See each file's Sources list and VERIFICATION.md. Diagrams in images/ were drawn for this pack (see images/CREDITS.md).",
+ "sources": [
+  {
+   "url": "https://agenciagov.ebc.com.br/noticias/202604/radio-nacional-estreia-programa-frequencia-nacional",
+   "title": "Entrevistas, reportagens e debates: Rádio Nacional estreia, neste sábado, 'Frequência Nacional' (list of frequencies)",
+   "agency": "Agência Gov, Empresa Brasil de Comunicação (EBC), Brazil",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-emergency-radio-receiving-alerts.md"
+   ],
+   "licence": "No reuse licence confirmed; cited for facts only"
+  },
+  {
+   "url": "https://archive.cdc.gov/www_cdc_gov/disasters/commshelters.html",
+   "title": "Infection Control Guidance for Community Evacuation Centers (archived page)",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-sanitation-emergency-toilets.md",
+    "practical-sanitation-hygiene-with-little-water.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://archive.cdc.gov/www_cdc_gov/healthywater/global/sanitation/sanitation-emergency-response.html",
+   "title": "Potential Sanitation Solutions During an Emergency Response (archived page)",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-sanitation-emergency-toilets.md",
+    "practical-sanitation-latrines-and-waste-disposal.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN44577-ATP_4-25.12-002-WEB-3.pdf",
+   "title": "ATP 4-25.12, Unit Field Sanitation Teams (April 2014, incorporating Change 2, August 2025)",
+   "agency": "Headquarters, Department of the Army",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-sanitation-emergency-toilets.md",
+    "practical-sanitation-hygiene-with-little-water.md",
+    "practical-sanitation-latrines-and-waste-disposal.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN12086_ATP%203-50x21%20FINAL%20WEB%202.pdf",
+   "title": "ATP 3-50.21, Survival (18 September 2018), Chapter 7, Movement and Navigation (\"Approved for public release; distribution is unlimited\")",
+   "agency": "Headquarters, Department of the Army (United States)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-lost-what-to-do.md",
+    "practical-navigation-direction-at-night-stars-and-moon.md",
+    "practical-navigation-direction-from-sun-and-shadows.md",
+    "practical-navigation-direction-with-a-watch.md",
+    "practical-navigation-distance-and-terrain.md",
+    "practical-navigation-map-and-compass.md",
+    "practical-navigation-route-finding-techniques.md",
+    "practical-navigation-without-a-compass.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN2747_TC%203-21x60%20FINAL%20WEB.pdf",
+   "title": "TC 3-21.60, Visual Signals (17 March 2017), Chapter 3, Hand and Arm Signals for Aircraft (\"Approved for public release; distribution is unlimited\")",
+   "agency": "Headquarters, Department of the Army (United States)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-signalling-body-signals-to-aircraft.md",
+    "practical-signalling-ground-to-air.md",
+    "practical-signalling-mirror-whistle-light.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/tc4_02x3.pdf",
+   "title": "TC 4-02.3, Field Hygiene and Sanitation (May 2015)",
+   "agency": "Headquarters, Department of the Army",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-sanitation-emergency-toilets.md",
+    "practical-sanitation-hygiene-with-little-water.md",
+    "practical-sanitation-latrines-and-waste-disposal.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1035412/Life_Saving_Signals.pdf",
+   "title": "Life Saving Signals (leaflet, SOLAS Chapter V Regulation 29)",
+   "agency": "Maritime and Coastguard Agency, United Kingdom",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-signalling-body-signals-to-aircraft.md",
+    "practical-signalling-ground-to-air.md"
+   ],
+   "licence": "Contains public sector information licensed under the Open Government Licence v3.0"
+  },
+  {
+   "url": "https://assets.publishing.service.gov.uk/media/5da849dded915d429bbb9ffe/mcga-shs_capt_guide_chap1.pdf",
+   "title": "The Ship Captain's Medical Guide, 22nd edition, Chapter 1: First aid (withdrawn publication, replaced by later editions)",
+   "agency": "Maritime and Coastguard Agency, United Kingdom",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-burns.md",
+    "first-aid-severe-bleeding.md"
+   ],
+   "licence": "Contains public sector information licensed under the Open Government Licence v3.0"
+  },
+  {
+   "url": "https://beready.campaign.gov.uk/be-ready-for-emergencies/",
+   "title": "Be ready for emergencies",
+   "agency": "UK Government (Cabinet Office campaign site)",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-emergency-radio-receiving-alerts.md",
+    "practical-offgrid-power-laptop-and-phone.md"
+   ],
+   "licence": "Contains public sector information licensed under the Open Government Licence v3.0"
+  },
+  {
+   "url": "https://birmex.gob.mx/picadura-alacran/",
+   "title": "Picadura de alacrán",
+   "agency": "Birmex (Government of Mexico)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-scorpion-stings.md"
+   ],
+   "licence": "No reuse licence stated; cited for facts only"
+  },
+  {
+   "url": "https://bvsms.saude.gov.br/bvs/folder/cuidado_alimentos_consumo_humano_2014.pdf",
+   "title": "Cuidado com os alimentos para consumo humano em situação de enchentes (2014)",
+   "agency": "Ministério da Saúde (Brazil)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-safe-water-after-floods.md"
+   ],
+   "licence": "gov.br: CC BY-ND 3.0; cited for facts only"
+  },
+  {
+   "url": "https://bvsms.saude.gov.br/bvs/folder/orientacoes_prevencao_acidentes_animais_peconhentos_durante_pos_periodos_enchentes.pdf",
+   "title": "Orientações para prevenção de acidentes por animais peçonhentos durante e após períodos de enchentes",
+   "agency": "Ministério da Saúde (Brazil)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-snake-bites.md",
+    "regional-spider-bites.md"
+   ],
+   "licence": "gov.br: CC BY-ND 3.0; cited for facts only"
+  },
+  {
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/112",
+   "title": "112: the EU's emergency phone number",
+   "agency": "European Commission",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-calling-emergency-services-text.md",
+    "practical-calling-emergency-services.md",
+    "practical-emergency-numbers-europe.md",
+    "practical-emergency-numbers.md"
+   ],
+   "licence": "© European Union, reused under the Commission's reuse policy (CC BY 4.0)"
+  },
+  {
+   "url": "https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency/index_en.htm",
+   "title": "Emergencies: 112, the single European emergency number",
+   "agency": "Your Europe, European Union",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-emergency-numbers.md"
+   ],
+   "licence": "© European Union, reused under the Commission's reuse policy (CC BY 4.0)"
+  },
+  {
+   "url": "https://kingcounty.gov/en/dept/dph/health-safety/safety-injury-prevention/emergency-preparedness/personal-preparedness/emergency-toilets",
+   "title": "How to create an emergency toilet",
+   "agency": "Public Health – Seattle & King County, Washington (United States)",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-sanitation-emergency-toilets.md"
+   ],
+   "licence": "No reuse licence confirmed; cited for facts only"
+  },
+  {
+   "url": "https://medlineplus.gov/anaphylaxis.html",
+   "title": "Anaphylaxis",
+   "agency": "MedlinePlus, National Library of Medicine (NIH)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-allergic-reaction-anaphylaxis.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://medlineplus.gov/burns.html",
+   "title": "Burns (health topic summary)",
+   "agency": "MedlinePlus, US National Library of Medicine, with the National Institute of General Medical Sciences, National Institutes of Health",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-burns.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://medlineplus.gov/carbonmonoxidepoisoning.html",
+   "title": "Carbon Monoxide Poisoning",
+   "agency": "MedlinePlus, National Library of Medicine (NIH)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-carbon-monoxide-poisoning.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://medlineplus.gov/choking.html",
+   "title": "Choking (health topic summary)",
+   "agency": "MedlinePlus, US National Library of Medicine, National Institutes of Health",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-choking-adults.md",
+    "first-aid-choking.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://medlineplus.gov/cpr.html",
+   "title": "CPR (health topic summary)",
+   "agency": "MedlinePlus, US National Library of Medicine, National Institutes of Health",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-choking-adults.md",
+    "first-aid-cpr-children-and-infants.md",
+    "first-aid-cpr.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://medlineplus.gov/dehydration.html",
+   "title": "Dehydration",
+   "agency": "MedlinePlus, National Library of Medicine (NIH)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-dehydration-and-oral-rehydration.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://medlineplus.gov/foodallergy.html",
+   "title": "Food Allergy",
+   "agency": "MedlinePlus, National Library of Medicine (NIH)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-allergic-reaction-anaphylaxis.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://medlineplus.gov/fractures.html",
+   "title": "Fractures (health topic summary)",
+   "agency": "MedlinePlus, US National Library of Medicine, National Institutes of Health",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-fractures-and-sprains.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://medlineplus.gov/frostbite.html",
+   "title": "Frostbite",
+   "agency": "MedlinePlus, National Library of Medicine (NIH)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-hypothermia-and-frostbite.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://medlineplus.gov/heartattack.html",
+   "title": "Heart Attack (health topic summary)",
+   "agency": "MedlinePlus, US National Library of Medicine, National Institutes of Health",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-cpr.md",
+    "first-aid-stroke-and-heart-attack-signs.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://medlineplus.gov/heatillness.html",
+   "title": "Heat Illness",
+   "agency": "MedlinePlus, National Library of Medicine (NIH)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-heat-illness.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://medlineplus.gov/hypothermia.html",
+   "title": "Hypothermia",
+   "agency": "MedlinePlus, National Library of Medicine (NIH)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-hypothermia-and-frostbite.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://medlineplus.gov/insectbitesandstings.html",
+   "title": "Insect Bites and Stings",
+   "agency": "MedlinePlus, National Library of Medicine (NIH)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-allergic-reaction-anaphylaxis.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://medlineplus.gov/poisoning.html",
+   "title": "Poisoning",
+   "agency": "MedlinePlus, National Library of Medicine (NIH)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-poisoning.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://medlineplus.gov/seizures.html",
+   "title": "Seizures (health topic summary)",
+   "agency": "MedlinePlus, US National Library of Medicine, with the National Institute of Neurological Disorders and Stroke, National Institutes of Health",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-seizures.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://medlineplus.gov/shock.html",
+   "title": "Shock (health topic summary)",
+   "agency": "MedlinePlus, US National Library of Medicine, with the National Heart, Lung, and Blood Institute, National Institutes of Health",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-burns.md",
+    "first-aid-shock.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://medlineplus.gov/sprainsandstrains.html",
+   "title": "Sprains and Strains (health topic summary)",
+   "agency": "MedlinePlus, US National Library of Medicine, with the National Institute of Arthritis and Musculoskeletal and Skin Diseases, National Institutes of Health",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-fractures-and-sprains.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://medlineplus.gov/stroke.html",
+   "title": "Stroke (health topic summary)",
+   "agency": "MedlinePlus, US National Library of Medicine, with the National Institute of Neurological Disorders and Stroke, National Institutes of Health",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-stroke-and-heart-attack-signs.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://medlineplus.gov/woundsandinjuries.html",
+   "title": "Wounds and Injuries (health topic summary)",
+   "agency": "MedlinePlus, US National Library of Medicine, National Institutes of Health",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-wounds-and-infection-signs.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://natural-resources.canada.ca/sites/www.nrcan.gc.ca/files/canmetenergy/files/pubs/PhotovoltaicSystemsBuyerGuide.pdf",
+   "title": "Photovoltaic Systems: A Buyer's Guide (2002, Cat. No. M92-28/2001E)",
+   "agency": "Natural Resources Canada",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-offgrid-power-battery-safety.md"
+   ],
+   "licence": "Government of Canada: non-commercial reproduction terms; cited for short facts only"
+  },
+  {
+   "url": "https://oavv.segemar.gob.ar/descargas/semaforo_oavv.pdf",
+   "title": "Niveles de alerta volcánica del SEGEMAR (semáforo, PDF)",
+   "agency": "Observatorio Argentino de Vigilancia Volcánica (OAVV), Servicio Geológico Minero Argentino (SEGEMAR)",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "regional-latin-america-sudestada-huaicos-volcano-alert-levels.md"
+   ],
+   "licence": "No reuse licence confirmed; cited for facts only"
+  },
+  {
+   "url": "https://portal.gestiondelriesgo.gov.co/Paginas/Slide_home/Temporada-de-ciclones-tropicales.aspx",
+   "title": "Temporada de ciclones tropicales",
+   "agency": "Unidad Nacional para la Gestión del Riesgo de Desastres (UNGRD), Colombia",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "regional-latin-america-sudestada-huaicos-volcano-alert-levels.md"
+   ],
+   "licence": "No reuse licence confirmed; cited for facts only"
+  },
+  {
+   "url": "https://pubs.usgs.gov/fs/2001/0035/report.pdf",
+   "title": "Finding Your Way with Map and Compass, Fact Sheet 035-01 (March 2001; marked by USGS as an archived publication)",
+   "agency": "US Geological Survey",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-navigation-map-and-compass.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://radionacional.co/actualidad/frecuencias-radio-nacional-de-colombia",
+   "title": "Las 74 frecuencias de Radio Nacional de Colombia en todo el país",
+   "agency": "Radio Nacional de Colombia, RTVC Sistema de Medios Públicos",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-emergency-radio-receiving-alerts.md"
+   ],
+   "licence": "No reuse licence confirmed; cited for facts only"
+  },
+  {
+   "url": "https://science.nasa.gov/solar-system/what-is-the-north-star-and-how-do-you-find-it/",
+   "title": "What is the North Star and How Do You Find It?",
+   "agency": "NASA",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-navigation-direction-at-night-stars-and-moon.md",
+    "practical-navigation-without-a-compass.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://senapred.cl/aluviones/",
+   "title": "Aluviones",
+   "agency": "Servicio Nacional de Prevención y Respuesta ante Desastres (SENAPRED), Chile",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "regional-latin-america-earthquake-volcano-tsunami-aluvion-wildfire.md"
+   ],
+   "licence": "No reuse licence confirmed; cited for facts only"
+  },
+  {
+   "url": "https://senapred.cl/tsunami/",
+   "title": "Tsunami",
+   "agency": "Servicio Nacional de Prevención y Respuesta ante Desastres (SENAPRED), Chile",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "regional-latin-america-earthquake-volcano-tsunami-aluvion-wildfire.md"
+   ],
+   "licence": "No reuse licence confirmed; cited for facts only"
+  },
+  {
+   "url": "https://single-market-economy.ec.europa.eu/sectors/electrical-and-electronic-engineering-industries-eei/radio-equipment-directive-red/one-common-charging-solution-all_en",
+   "title": "One common charging solution for all",
+   "agency": "European Commission, Internal Market, Industry, Entrepreneurship and SMEs",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-offgrid-power-laptop-and-phone.md"
+   ],
+   "licence": "© European Union, reused under the Commission's reuse policy (CC BY 4.0)"
+  },
+  {
+   "url": "https://travel.gc.ca/destinations",
+   "title": "Travel advice and advisories, destination page for each country (section \"Need help? – Emergency services\")",
+   "agency": "Global Affairs Canada, Government of Canada",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-emergency-numbers-africa-central-east-south.md",
+    "practical-emergency-numbers-africa-north-west.md",
+    "practical-emergency-numbers-americas.md",
+    "practical-emergency-numbers-asia-pacific.md",
+    "practical-emergency-numbers-europe.md",
+    "practical-emergency-numbers-middle-east.md",
+    "practical-emergency-numbers.md"
+   ],
+   "licence": "Government of Canada: non-commercial reproduction terms; cited for short facts only"
+  },
+  {
+   "url": "https://travel.gc.ca/travelling/health-safety/rehydration",
+   "title": "Oral rehydration solutions",
+   "agency": "Government of Canada (travel.gc.ca)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-dehydration-and-oral-rehydration.md",
+    "first-aid-oral-rehydration-solution-home-made.md"
+   ],
+   "licence": "Government of Canada: non-commercial reproduction terms; cited for short facts only"
+  },
+  {
+   "url": "https://volcanoes.usgs.gov/volcanic_ash/",
+   "title": "Volcanic Ash and Gas Impacts & Mitigation (Key Actions for Everyone in an Ashfall)",
+   "agency": "U.S. Geological Survey (USGS)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-volcanic-ash.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ada.gov/resources/access-911/",
+   "title": "Access for 9-1-1 and Telephone Emergency Services",
+   "agency": "US Department of Justice, ADA.gov",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-calling-emergency-services-text.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.airnow.gov/aqi/aqi-basics/",
+   "title": "AQI Basics",
+   "agency": "AirNow (US EPA and partner agencies)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-wildfire-and-smoke.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.airnow.gov/wildfires/",
+   "title": "Wildfires",
+   "agency": "AirNow (US EPA and partner agencies)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-wildfire-and-smoke.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/anmat/comunidad/informacion-de-interes-para-tu-salud/agua",
+   "title": "Agua segura y salud",
+   "agency": "ANMAT (Argentina)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-safe-water-after-floods.md"
+   ],
+   "licence": "Licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as stated in the argentina.gob.ar terms and conditions"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/anmat/comunidad/seguridad-de-los-alimentos-y-del-agua-en-caso-de-emergencias-climaticas-y-cortes-de-luz",
+   "title": "Seguridad de los alimentos y del agua en caso de emergencias climáticas y cortes de luz",
+   "agency": "ANMAT (Argentina)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-safe-water-after-floods.md"
+   ],
+   "licence": "Licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as stated in the argentina.gob.ar terms and conditions"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/como-evitar-picaduras-de-mosquitos",
+   "title": "¿Cómo evitar picaduras de mosquitos?",
+   "agency": "Ministerio de Salud, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-dengue-zika-chikungunya.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/como-prevenir-el-dengue",
+   "title": "¿Cómo prevenir el dengue?",
+   "agency": "Ministerio de Salud, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-dengue-zika-chikungunya.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/economia/segemar/geoamenazas",
+   "title": "Geoamenazas",
+   "agency": "Servicio Geológico Minero Argentino (SEGEMAR), Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-argentina-agencies-and-alert-system.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/economia/segemar/geoamenazas/inpres",
+   "title": "Prevención Sísmica",
+   "agency": "Instituto Nacional de Prevención Sísmica (INPRES), SEGEMAR, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-argentina-agencies-and-alert-system.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/node/239219",
+   "title": "Recomendaciones del SINAGIR ante el alerta por la crecida del Río de la Plata",
+   "agency": "Secretaría Ejecutiva del SINAGIR, Ministerio de Seguridad, Argentina.gob.ar",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "regional-latin-america-sudestada-huaicos-volcano-alert-levels.md"
+   ],
+   "licence": "Creative Commons Attribution 4.0 (argentina.gob.ar terms)"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/noticias/23-de-marzo-dia-meteorologico-mundial-2",
+   "title": "23 de marzo | Día Meteorológico Mundial",
+   "agency": "Servicio Meteorológico Nacional (SMN), Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-argentina-agencies-and-alert-system.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/noticias/el-smn-y-la-gestion-para-la-reduccion-del-riesgo-de-desastres",
+   "title": "El SMN y la gestión para la Reducción del Riesgo de Desastres",
+   "agency": "Servicio Meteorológico Nacional (SMN), Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-argentina-agencies-and-alert-system.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/noticias/novedades-en-los-acp",
+   "title": "Novedades en los ACP",
+   "agency": "Servicio Meteorológico Nacional (SMN), Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-argentina-agencies-and-alert-system.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/noticias/presentacion-oficial-del-nuevo-sistema-de-alerta-temprana",
+   "title": "Presentación Oficial del Nuevo Sistema de Alerta Temprana",
+   "agency": "Servicio Meteorológico Nacional (SMN), Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-argentina-agencies-and-alert-system.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/noticias/recomendaciones-del-ministerio-de-salud-para-evitar-intoxicaciones-por-monoxido-de-carbono",
+   "title": "Recomendaciones del Ministerio de Salud para evitar intoxicaciones por monóxido de carbono",
+   "agency": "Ministerio de Salud, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-argentina-gas-heaters-and-carbon-monoxide.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/noticias/recomendaciones-para-el-cuidado-de-la-salud-durante-eventos-de-frio-extremo",
+   "title": "Recomendaciones para el cuidado de la salud durante eventos de frío extremo",
+   "agency": "Ministerio de Salud, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-argentina-agencies-and-alert-system.md",
+    "regional-argentina-home-preparedness.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/prefecturanaval",
+   "title": "Prefectura Naval Argentina",
+   "agency": "Prefectura Naval Argentina, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-argentina-agencies-and-alert-system.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/prefecturanaval/emergencias",
+   "title": "Emergencias y denuncias",
+   "agency": "Prefectura Naval Argentina, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-argentina-agencies-and-alert-system.md",
+    "regional-argentina-emergency-numbers.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/salud/0800saludresponde",
+   "title": "0800 Salud Responde",
+   "agency": "Ministerio de Salud, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-argentina-emergency-numbers.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/salud/anlis/inpb/accidentes-con-animales-ponzonosos/centros-de-atencion",
+   "title": "Centros de atención (Accidentes con animales ponzoñosos)",
+   "agency": "ANLIS-Malbrán, Instituto Nacional de Producción de Biológicos (Argentina)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-scorpion-stings.md",
+    "regional-snake-bites.md",
+    "regional-spider-bites.md"
+   ],
+   "licence": "Licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as stated in the argentina.gob.ar terms and conditions"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/salud/anlis/inpb/accidentes-con-animales-ponzonosos/como-prevenir-accidentes",
+   "title": "Cómo prevenir accidentes (Accidentes con animales ponzoñosos)",
+   "agency": "ANLIS-Malbrán, Instituto Nacional de Producción de Biológicos (Argentina)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-spider-bites.md"
+   ],
+   "licence": "Licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as stated in the argentina.gob.ar terms and conditions"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/salud/anlis/inpb/accidentes-con-animales-ponzonosos/primeros-auxilios",
+   "title": "Primeros auxilios (Accidentes con animales ponzoñosos)",
+   "agency": "ANLIS-Malbrán, Instituto Nacional de Producción de Biológicos (Argentina)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-scorpion-stings.md",
+    "regional-snake-bites.md",
+    "regional-spider-bites.md"
+   ],
+   "licence": "Licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as stated in the argentina.gob.ar terms and conditions"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/salud/anlis/inpb/accidentes-con-animales-ponzonosos/que-no-hacer-0",
+   "title": "Qué no hacer (Accidentes con animales ponzoñosos)",
+   "agency": "ANLIS-Malbrán, Instituto Nacional de Producción de Biológicos (Argentina)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-scorpion-stings.md",
+    "regional-snake-bites.md",
+    "regional-spider-bites.md"
+   ],
+   "licence": "Licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as stated in the argentina.gob.ar terms and conditions"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/salud/anlis/inpb/aranas-serpientes-y-escorpiones-de-importancia-medica-en-la-argentina/aranas",
+   "title": "Arañas",
+   "agency": "ANLIS-Malbrán, Instituto Nacional de Producción de Biológicos (Argentina)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-spider-bites.md"
+   ],
+   "licence": "Licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as stated in the argentina.gob.ar terms and conditions"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/salud/anlis/inpb/aranas-serpientes-y-escorpiones-de-importancia-medica-en-la-argentina/escorpiones",
+   "title": "Escorpiones",
+   "agency": "ANLIS-Malbrán, Instituto Nacional de Producción de Biológicos (Argentina)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-scorpion-stings.md"
+   ],
+   "licence": "Licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as stated in the argentina.gob.ar terms and conditions"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/salud/anlis/inpb/aranas-serpientes-y-escorpiones-de-importancia-medica-en-la-argentina/serpientes",
+   "title": "Serpientes",
+   "agency": "ANLIS-Malbrán, Instituto Nacional de Producción de Biológicos (Argentina)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-snake-bites.md"
+   ],
+   "licence": "Licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as stated in the argentina.gob.ar terms and conditions"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/salud/anlis/inpb/productos/antivenenos",
+   "title": "Antivenenos",
+   "agency": "ANLIS-Malbrán, Instituto Nacional de Producción de Biológicos (Argentina)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-scorpion-stings.md",
+    "regional-snake-bites.md",
+    "regional-spider-bites.md"
+   ],
+   "licence": "Licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as stated in the argentina.gob.ar terms and conditions"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/salud/chagas/chagas-y-embarazo",
+   "title": "Chagas y embarazo",
+   "agency": "Ministerio de Salud, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-chagas-basics.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/salud/chagas/chagas-y-la-vinchuca",
+   "title": "Chagas y la vinchuca",
+   "agency": "Ministerio de Salud, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-chagas-basics.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/salud/chagas/el-chagas-se-puede-prevenir",
+   "title": "El Chagas se puede prevenir",
+   "agency": "Ministerio de Salud, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-chagas-basics.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/salud/chagas/mapa-nacional-de-puestos-de-notificacion-de-vinchucas",
+   "title": "Mapa nacional de puestos de notificación de vinchucas",
+   "agency": "Ministerio de Salud, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-chagas-basics.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/salud/chagas/que-es-el-chagas",
+   "title": "¿Qué es el Chagas?",
+   "agency": "Ministerio de Salud, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-chagas-basics.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/salud/dengue",
+   "title": "Dengue",
+   "agency": "Ministerio de Salud, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-dengue-zika-chikungunya.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/salud/glosario/chikungunya",
+   "title": "Fiebre chikungunya",
+   "agency": "Ministerio de Salud, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-dengue-zika-chikungunya.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/salud/glosario/colera",
+   "title": "Cólera",
+   "agency": "Ministerio de Salud, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-cholera-and-diarrhoeal-disease.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/salud/glosario/diarrea",
+   "title": "Enfermedades diarreicas",
+   "agency": "Ministerio de Salud, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-cholera-and-diarrhoeal-disease.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/salud/glosario/envenenamientoalacran",
+   "title": "Envenenamiento por alacrán",
+   "agency": "Ministerio de Salud de la Nación (Argentina)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-scorpion-stings.md"
+   ],
+   "licence": "Licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as stated in the argentina.gob.ar terms and conditions"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/salud/glosario/envenenamientoserpiente",
+   "title": "Envenenamiento por serpiente",
+   "agency": "Ministerio de Salud de la Nación (Argentina)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-snake-bites.md"
+   ],
+   "licence": "Licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as stated in the argentina.gob.ar terms and conditions"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/salud/glosario/hantavirus",
+   "title": "Hantavirus",
+   "agency": "Ministerio de Salud, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-hantavirus.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/salud/glosario/intoxicacionpormonoxidodecarbono",
+   "title": "Intoxicación por monóxido de carbono",
+   "agency": "Ministerio de Salud, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-argentina-emergency-numbers.md",
+    "regional-argentina-gas-heaters-and-carbon-monoxide.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/salud/glosario/leptospirosis",
+   "title": "Leptospirosis",
+   "agency": "Ministerio de Salud, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-leptospirosis-after-floods.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/salud/glosario/ratada",
+   "title": "Ratada",
+   "agency": "Ministerio de Salud, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-hantavirus.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/salud/glosario/zika",
+   "title": "Zika",
+   "agency": "Ministerio de Salud, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-dengue-zika-chikungunya.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/salud/hospital-nacional-posadas/especialidades-medicas/toxicologia",
+   "title": "Toxicología Hospital Posadas",
+   "agency": "Hospital Nacional Alejandro Posadas, Ministerio de Salud, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-argentina-emergency-numbers.md",
+    "regional-argentina-gas-heaters-and-carbon-monoxide.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/salud/mosquitos/queesdengue",
+   "title": "¿Qué es el dengue? ¿Cómo se transmite?",
+   "agency": "Ministerio de Salud, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-dengue-zika-chikungunya.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/salud/primerosauxilios",
+   "title": "Primeros Auxilios",
+   "agency": "Ministerio de Salud, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-argentina-emergency-numbers.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/salud/primerosauxilios/botiquin",
+   "title": "Botiquín de primeros auxilios - DINESA",
+   "agency": "Ministerio de Salud, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-argentina-home-preparedness.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/salud/primerosauxilios/situaciones/atragantamiento",
+   "title": "Obstrucción de la vía aérea (atragantamiento)",
+   "agency": "Ministerio de Salud de la Nación, Argentina",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "first-aid-choking-adults.md",
+    "first-aid-choking.md"
+   ],
+   "licence": "Creative Commons Attribution 4.0 (argentina.gob.ar terms)"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/salud/verano/aguasegura",
+   "title": "Hidratación adecuada y consumo de agua segura",
+   "agency": "Ministerio de Salud de la Nación (Argentina)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-safe-water-after-floods.md"
+   ],
+   "licence": "Licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as stated in the argentina.gob.ar terms and conditions"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/salud/verano/alimentacionsegura",
+   "title": "Alimentación segura",
+   "agency": "Ministerio de Salud de la Nación (Argentina)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-safe-water-after-floods.md"
+   ],
+   "licence": "Licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as stated in the argentina.gob.ar terms and conditions"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/salud/verano/olas-de-calor",
+   "title": "Olas de calor",
+   "agency": "Ministerio de Salud, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-argentina-agencies-and-alert-system.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/seguridad/911emergencias",
+   "title": "911 Emergencias",
+   "agency": "Ministerio de Seguridad Nacional, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-argentina-emergency-numbers.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/seguridad/emergencias",
+   "title": "Agencia Federal de Emergencias (AFE)",
+   "agency": "Ministerio de Seguridad Nacional, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-argentina-agencies-and-alert-system.md",
+    "regional-argentina-emergency-numbers.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/servicio-nacional-de-manejo-del-fuego/que-es-y-como-funciona-el-servicio-nacional-de-manejo-del-fuego",
+   "title": "¿Qué es y cómo funciona el Servicio Nacional de Manejo del Fuego?",
+   "agency": "Servicio Nacional de Manejo del Fuego, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-argentina-agencies-and-alert-system.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sinagir/fuga-de-gas",
+   "title": "¿A qué llamamos fugas de gas?",
+   "agency": "SINAGIR, Agencia Federal de Emergencias, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-argentina-gas-heaters-and-carbon-monoxide.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sinagir/fuga-de-gas/prevencion",
+   "title": "Prevención (fugas de gas)",
+   "agency": "SINAGIR, Agencia Federal de Emergencias, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-argentina-home-preparedness.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sinagir/fuga-de-gas/que-hacer",
+   "title": "¿Qué hacer en caso de fuga de gas?",
+   "agency": "SINAGIR, Agencia Federal de Emergencias, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-argentina-gas-heaters-and-carbon-monoxide.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sinagir/granizo/que-hacer",
+   "title": "¿Qué hacer en caso de granizo?",
+   "agency": "SINAGIR, Argentina.gob.ar",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "regional-argentina-weather-hazards.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sinagir/incendio-forestal/como-actuar",
+   "title": "Incendio forestal: cómo actuar (credits: Consejo de Federaciones de Bomberos Voluntarios de la República Argentina)",
+   "agency": "SINAGIR, Argentina.gob.ar",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "regional-latin-america-earthquake-volcano-tsunami-aluvion-wildfire.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sinagir/inhalacion-monoxido-de-carbono/prevencion",
+   "title": "¿Cómo prevenir la inhalación de monóxido de carbono?",
+   "agency": "SINAGIR, Agencia Federal de Emergencias, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-argentina-gas-heaters-and-carbon-monoxide.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sinagir/institucional",
+   "title": "¿Qué es el SINAGIR?",
+   "agency": "Agencia Federal de Emergencias, Ministerio de Seguridad Nacional, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-argentina-agencies-and-alert-system.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sinagir/kit-de-emergencias",
+   "title": "Kit de Emergencias",
+   "agency": "SINAGIR, Agencia Federal de Emergencias, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-argentina-home-preparedness.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sinagir/plan-familiar-de-emergencias",
+   "title": "Plan Familiar de Emergencias",
+   "agency": "SINAGIR, Agencia Federal de Emergencias, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-argentina-home-preparedness.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sinagir/riesgos-frecuentes/aluvion/que-hacer",
+   "title": "Aluvión: qué hacer",
+   "agency": "SINAGIR, Argentina.gob.ar",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "regional-latin-america-earthquake-volcano-tsunami-aluvion-wildfire.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sinagir/riesgos-frecuentes/erupcion-volcanica/que-hacer",
+   "title": "Erupción volcánica: qué hacer",
+   "agency": "SINAGIR, Argentina.gob.ar",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "regional-latin-america-earthquake-volcano-tsunami-aluvion-wildfire.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sinagir/riesgos-frecuentes/inundacion/que-hacer",
+   "title": "¿Qué hacer en caso de inundación?",
+   "agency": "SINAGIR, Argentina.gob.ar",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-emergency-radio-receiving-alerts.md",
+    "regional-argentina-weather-hazards.md",
+    "regional-safe-water-after-floods.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sinagir/riesgos-frecuentes/lluvias-intensas/que-hacer",
+   "title": "¿Qué hacer en caso de lluvias intensas?",
+   "agency": "SINAGIR, Agencia Federal de Emergencias, Argentina.gob.ar",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "regional-argentina-weather-hazards.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sinagir/riesgos-frecuentes/nevadas/que-hacer",
+   "title": "Nevadas: qué hacer (credits: Servicio Meteorológico Nacional)",
+   "agency": "SINAGIR, Argentina.gob.ar",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "regional-argentina-weather-hazards.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sinagir/riesgos-frecuentes/ola-de-calor/que-hacer",
+   "title": "¿Qué hacer en caso de olas de calor? (credits: Ministerio de Salud de la Nación)",
+   "agency": "SINAGIR, Argentina.gob.ar",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "regional-argentina-weather-hazards.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sinagir/riesgos-frecuentes/ola-polar/que-hacer",
+   "title": "Ola polar: qué hacer (credits: Dirección Nacional de Emergencias Sanitarias)",
+   "agency": "SINAGIR, Argentina.gob.ar",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "regional-argentina-weather-hazards.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sinagir/riesgos-frecuentes/que-llamamos-inundacion/que-hacer-despues-de-una-inundacion",
+   "title": "¿Qué hacer después de una inundación?",
+   "agency": "SINAGIR, Agencia Federal de Emergencias (Argentina)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-safe-water-after-floods.md"
+   ],
+   "licence": "Licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as stated in the argentina.gob.ar terms and conditions"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sinagir/riesgos-frecuentes/sismos/como-actuar",
+   "title": "¿Cómo actuar ante un sismo? (source: Instituto Nacional de Prevención Sísmica, INPRES)",
+   "agency": "SINAGIR, Agencia Federal de Emergencias, Argentina.gob.ar",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "regional-latin-america-earthquake-volcano-tsunami-aluvion-wildfire.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sinagir/riesgos-frecuentes/tormentas-electricas/que-hacer",
+   "title": "¿Qué hacer en caso de tormentas eléctricas? (credits: Servicio Meteorológico Nacional)",
+   "agency": "SINAGIR, Argentina.gob.ar",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "regional-argentina-weather-hazards.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sinagir/riesgos-frecuentes/vientos-intensos/que-hacer",
+   "title": "¿Qué hacer en caso de vientos intensos? (credits: Servicio Meteorológico Nacional)",
+   "agency": "SINAGIR, Argentina.gob.ar",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "regional-argentina-weather-hazards.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sinagir/siname",
+   "title": "¿Qué es el SINAME?",
+   "agency": "Agencia Federal de Emergencias, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-argentina-agencies-and-alert-system.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sinagir/viento-zonda/prevencion",
+   "title": "Viento Zonda: prevención (credits: Servicio Meteorológico Nacional)",
+   "agency": "SINAGIR, Argentina.gob.ar",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "regional-argentina-weather-hazards.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sinagir/viento-zonda/que-hacer",
+   "title": "¿Qué hacer en el caso de viento Zonda? (credits: Servicio Meteorológico Nacional)",
+   "agency": "SINAGIR, Argentina.gob.ar",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "regional-argentina-weather-hazards.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sintomas-y-signos-de-alarma",
+   "title": "Síntomas y signos de alarma",
+   "agency": "Ministerio de Salud, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-dengue-zika-chikungunya.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sites/default/files/afe_recomendaciones.pdf",
+   "title": "SAT | Sistema de Alerta Temprana. Recomendaciones para alertas y advertencias",
+   "agency": "Agencia Federal de Emergencias, Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-argentina-agencies-and-alert-system.md",
+    "regional-argentina-emergency-numbers.md",
+    "regional-argentina-home-preparedness.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sites/default/files/mini-guia-reanimacion-cardiovascular-2025.pdf",
+   "title": "Mini Guía Reanimación Cardiopulmonar Básica (RCP.B) 2025, section 6 \"RCP en lactantes\"",
+   "agency": "Ministerio de Salud de la Nación, Argentina (Dirección Nacional de Emergencias Sanitarias)",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "first-aid-cpr-children-and-infants.md"
+   ],
+   "licence": "Creative Commons Attribution 4.0 (argentina.gob.ar terms)"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/smn/institucional/nosotros",
+   "title": "Nuestra Misión",
+   "agency": "Servicio Meteorológico Nacional (SMN), Argentina.gob.ar",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-argentina-agencies-and-alert-system.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/tema/emergencias",
+   "title": "Emergencias",
+   "agency": "Argentina.gob.ar (Gobierno de Argentina)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-argentina-emergency-numbers.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/tema/violenciayabuso",
+   "title": "Violencia y abuso",
+   "agency": "Argentina.gob.ar (Gobierno de Argentina)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-argentina-emergency-numbers.md"
+   ],
+   "licence": "Licencia: Creative Commons Atribución 4.0 Internacional"
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/334807/20251120",
+   "title": "Resolución ENACOM: Proyecto Específico \"Sistema de Alerta Temprana - AlertAR\" (Boletín Oficial, 20 November 2025)",
+   "agency": "Ente Nacional de Comunicaciones (ENACOM), Boletín Oficial de la República Argentina",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-emergency-radio-receiving-alerts.md",
+    "practical-emergency-radio-two-way.md",
+    "regional-argentina-agencies-and-alert-system.md"
+   ],
+   "licence": "Official gazette; cited for facts only"
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/pdf/linkQR/VTBXdU1Bb05mYlZSbkVWUVVZR3c4dz09",
+   "title": "Licitación Pública 0003/2026, ENACOM: implementación del Sistema de Alerta Temprana AlertAR mediante la provisión de plataforma cell broadcast (published 14 July 2026)",
+   "agency": "Ente Nacional de Comunicaciones (ENACOM), Boletín Oficial de la República Argentina",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-emergency-radio-receiving-alerts.md",
+    "regional-argentina-agencies-and-alert-system.md"
+   ],
+   "licence": "No reuse licence confirmed; cited for facts only"
+  },
+  {
+   "url": "https://www.canada.ca/en/health-canada/services/climate-change-health/extreme-heat/how-protect-yourself.html",
+   "title": "Extreme heat events: How to protect yourself from the health effects of extreme heat",
+   "agency": "Health Canada (Government of Canada)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-heat-illness.md"
+   ],
+   "licence": "Government of Canada: non-commercial reproduction terms; cited for short facts only"
+  },
+  {
+   "url": "https://www.canada.ca/en/health-canada/services/food-drinking-water-safe-emergency.html",
+   "title": "Food and drinking water safety in an emergency",
+   "agency": "Health Canada",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-food-keep-or-discard-after-outage.md",
+    "practical-food-safety-after-flood-or-outage.md",
+    "prep-water-storage.md",
+    "regional-safe-water-after-floods.md",
+    "water-disinfecting-with-bleach-amounts-by-agency.md"
+   ],
+   "licence": "Government of Canada: non-commercial reproduction terms; cited for short facts only"
+  },
+  {
+   "url": "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/food-safety-tips-leftovers.html",
+   "title": "Food safety tips for leftovers",
+   "agency": "Health Canada",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-food-safe-cooking-temperatures.md"
+   ],
+   "licence": "Government of Canada: non-commercial reproduction terms; cited for short facts only"
+  },
+  {
+   "url": "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/safe-food-storage.html",
+   "title": "Safe food storage",
+   "agency": "Health Canada",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-food-safe-cooking-temperatures.md"
+   ],
+   "licence": "Government of Canada: non-commercial reproduction terms; cited for short facts only"
+  },
+  {
+   "url": "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/safe-internal-cooking-temperatures.html",
+   "title": "Safe cooking temperatures",
+   "agency": "Health Canada",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-food-safe-cooking-temperatures.md",
+    "practical-sanitation-hygiene-with-little-water.md"
+   ],
+   "licence": "Government of Canada: non-commercial reproduction terms; cited for short facts only"
+  },
+  {
+   "url": "https://www.canada.ca/en/health-canada/services/home-safety/household-chemical-safety.html",
+   "title": "Use household chemicals safely",
+   "agency": "Health Canada (Government of Canada)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-poisoning.md"
+   ],
+   "licence": "Government of Canada: non-commercial reproduction terms; cited for short facts only"
+  },
+  {
+   "url": "https://www.canada.ca/en/public-health/services/catmat/statement-travellers-diarrhea.html",
+   "title": "Statement on Travellers' Diarrhea (Committee to Advise on Tropical Medicine and Travel, CATMAT), Table 3",
+   "agency": "Public Health Agency of Canada",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-oral-rehydration-solution-home-made.md"
+   ],
+   "licence": "Government of Canada: non-commercial reproduction terms; cited for short facts only"
+  },
+  {
+   "url": "https://www.cdc.gov/carbon-monoxide/about/index.html",
+   "title": "Carbon Monoxide (CO) Poisoning Basics",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-carbon-monoxide-poisoning.md",
+    "practical-generators-stoves-candles.md",
+    "practical-offgrid-power-battery-safety.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/chagas/about/index.html",
+   "title": "About Chagas Disease",
+   "agency": "Centers for Disease Control and Prevention (CDC), United States",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-chagas-basics.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/chagas/prevention/index.html",
+   "title": "Preventing Chagas Disease",
+   "agency": "Centers for Disease Control and Prevention (CDC), United States",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-chagas-basics.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/chemical-emergencies/response/get-chemical-off-body.html",
+   "title": "About Getting Chemicals Off Your Body",
+   "agency": "CDC",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-chemical-emergency-shelter-in-place.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/chemical-emergencies/response/index.html",
+   "title": "What to Do in a Chemical Emergency",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-chemical-emergency-shelter-in-place.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/chemical-emergencies/response/shelter-in-place.html",
+   "title": "What to Do to Shelter in Place for a Chemical Emergency",
+   "agency": "CDC",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-chemical-emergency-shelter-in-place.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/children-and-school-preparedness/about/index.html",
+   "title": "About Children in Disasters",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-children-in-emergencies.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/children-and-school-preparedness/before-during-after/index.html",
+   "title": "Before, During, and After an Emergency (Children and School Preparedness)",
+   "agency": "CDC",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-children-coping-after-disaster.md",
+    "practical-children-in-emergencies.md",
+    "practical-emergency-numbers.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/children-and-school-preparedness/keeping-safe/index.html",
+   "title": "Keeping Children Safe Away from Home",
+   "agency": "CDC",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-children-in-emergencies.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/children-and-school-preparedness/special-healthcare-needs/index.html",
+   "title": "Children and Youth with Special Healthcare Needs in Emergencies",
+   "agency": "CDC",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-children-in-emergencies.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/cholera/about/index.html",
+   "title": "Cholera",
+   "agency": "Centers for Disease Control and Prevention (CDC), United States",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-cholera-and-diarrhoeal-disease.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/cholera/prevention/index.html",
+   "title": "How to Prevent Cholera",
+   "agency": "Centers for Disease Control and Prevention (CDC), United States",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-cholera-and-diarrhoeal-disease.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/cholera/signs-symptoms/index.html",
+   "title": "Signs and Symptoms of Cholera",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-dehydration-and-oral-rehydration.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/cholera/treatment/index.html",
+   "title": "Treating Cholera",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-dehydration-and-oral-rehydration.md",
+    "regional-cholera-and-diarrhoeal-disease.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/clean-hands/about/hand-sanitizer.html",
+   "title": "Hand Sanitizer Guidelines and Recommendations",
+   "agency": "CDC",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-pandemic-hand-hygiene-and-cleaning.md",
+    "practical-sanitation-and-waste.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/clean-hands/about/index.html",
+   "title": "About Handwashing",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-pandemic-hand-hygiene-and-cleaning.md",
+    "hazard-pandemic-infectious-disease.md",
+    "practical-sanitation-and-waste.md",
+    "practical-sanitation-hygiene-with-little-water.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/dengue/signs-symptoms/index.html",
+   "title": "Symptoms of Dengue and Testing",
+   "agency": "Centers for Disease Control and Prevention (CDC), United States",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-dengue-zika-chikungunya.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/dengue/treatment/index.html",
+   "title": "Manage Dengue",
+   "agency": "Centers for Disease Control and Prevention (CDC), United States",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-dengue-zika-chikungunya.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/disability-emergency-preparedness/about/index.html",
+   "title": "Emergency Preparedness and Disability Inclusion",
+   "agency": "CDC",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-people-with-disabilities-in-emergencies.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/disability-emergency-preparedness/communication-resources/coping-easy-read.html",
+   "title": "How to Cope with Your Feelings Before, During, and After an Emergency (easy read)",
+   "agency": "CDC",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-mental-health-and-coping.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/disability-emergency-preparedness/communication-resources/emergency-preparedness-easy-read.html",
+   "title": "What is Emergency Preparedness? Why is it Important? (easy read)",
+   "agency": "CDC",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-people-with-disabilities-emergency-kit.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/disability-emergency-preparedness/people-with-disabilities/index.html",
+   "title": "Emergency Preparedness for People with Disabilities",
+   "agency": "CDC",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-emergency-numbers.md",
+    "practical-people-with-disabilities-in-emergencies.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/disasters/hurricanes/pdf/woundcare.pdf",
+   "title": "Emergency Wound Care After a Natural Disaster (fact sheet, October 26, 2017)",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-wounds-and-infection-signs.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/drinking-water/prevention/water-treatment-hiking-camping-traveling.html",
+   "title": "About Water Treatment Options When Hiking, Camping, or Traveling",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-sanitation-latrines-and-waste-disposal.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/earthquakes/safety/index.html",
+   "title": "Preparing for Earthquakes",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-earthquake.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/earthquakes/safety/stay-safe-after-an-earthquake.html",
+   "title": "Safety Guidelines: After an Earthquake",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-earthquake.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/earthquakes/safety/stay-safe-during-an-earthquake.html",
+   "title": "Safety Guidelines: During an Earthquake",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-earthquake.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/epilepsy/first-aid-for-seizures/index.html",
+   "title": "First Aid for Seizures",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-seizures.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/floods/safety/floodwater-after-a-disaster-or-emergency-safety.html",
+   "title": "Safety Guidelines: Floodwater",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-wounds-and-infection-signs.md",
+    "hazard-flood.md",
+    "practical-sanitation-and-waste.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/floods/safety/guidelines-for-septic-and-onsite-wastewater-systems.html",
+   "title": "Guidelines for Septic and Onsite Wastewater Systems",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-sanitation-emergency-toilets.md",
+    "practical-sanitation-hygiene-with-little-water.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/floods/safety/index.html",
+   "title": "Preparing for Floods",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-flood.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html",
+   "title": "Keep Food Safe After a Disaster or Emergency",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-power-outage.md",
+    "practical-food-safety-after-flood-or-outage.md",
+    "prep-food-storage.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/food-safety/prevention/index.html",
+   "title": "Preventing Food Poisoning",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-food-safe-cooking-temperatures.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/global-water-sanitation-hygiene/media/pdfs/tippy_tap_seasia_508.pdf",
+   "title": "How to Make a Tippy Tap",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-sanitation-hygiene-with-little-water.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/hantavirus/about/index.html",
+   "title": "About Hantavirus",
+   "agency": "Centers for Disease Control and Prevention (CDC), United States",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-hantavirus.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/healthy-pets/emergency-preparedness/index.html",
+   "title": "Be Prepared: Pet Safety in Emergencies",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-pets-health-and-after-disaster.md",
+    "practical-pets-in-emergencies.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/healthy-pets/emergency-preparedness/pets-in-evacuation-centers.html",
+   "title": "Pets in Evacuation Centers",
+   "agency": "CDC",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-pets-health-and-after-disaster.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/healthy-pets/emergency-preparedness/preparedness-kit.html",
+   "title": "Build a Pet Disaster Preparedness Kit",
+   "agency": "CDC",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-pets-in-emergencies.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/healthy-pets/rodent-control/clean-up.html",
+   "title": "How to Clean Up After Rodents",
+   "agency": "Centers for Disease Control and Prevention (CDC), United States",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-hantavirus.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/heart-disease/about/cardiac-arrest.html",
+   "title": "About Cardiac Arrest",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-cpr.md",
+    "first-aid-stroke-and-heart-attack-signs.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/heart-disease/about/heart-attack.html",
+   "title": "About Heart Attack Symptoms, Risk, and Recovery",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-stroke-and-heart-attack-signs.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/heat-health/about/index.html",
+   "title": "About Heat and Your Health",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-dehydration-and-oral-rehydration.md",
+    "first-aid-heat-illness.md",
+    "hazard-extreme-heat.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/hurricanes/safety/how-to-safely-stay-safe-after-a-hurricane-or-other-tropical-storm.html",
+   "title": "Safety Guidelines: After a Hurricane or Other Tropical Storm",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-hurricane-tropical-storm.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/hurricanes/safety/index.html",
+   "title": "Preparing for Hurricanes or Other Tropical Storms",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-hurricane-tropical-storm.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/hygiene/about/cleaning-and-disinfecting-with-bleach.html",
+   "title": "Cleaning and Disinfecting with Bleach",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-sanitation-emergency-toilets.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/hygiene/about/coughing-and-sneezing.html",
+   "title": "Healthy Habits: Coughing and Sneezing",
+   "agency": "CDC",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-pandemic-hand-hygiene-and-cleaning.md",
+    "hazard-pandemic-infectious-disease.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/hygiene/about/healthy-habits-diaper-changing-steps-at-home.html",
+   "title": "Healthy Habits: Diaper Changing at Home",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-sanitation-hygiene-with-little-water.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/hygiene/about/menstrual-hygiene.html",
+   "title": "Healthy Habits: Menstrual Hygiene",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-sanitation-hygiene-with-little-water.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/hygiene/about/when-and-how-to-clean-and-disinfect-your-home.html",
+   "title": "When and How to Clean and Disinfect Your Home",
+   "agency": "CDC",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-pandemic-hand-hygiene-and-cleaning.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/landslides-and-mudslides/about/index.html",
+   "title": "Landslides and Mudslides and Your Safety",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-landslide.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/leptospirosis/about/index.html",
+   "title": "About Leptospirosis",
+   "agency": "Centers for Disease Control and Prevention (CDC), United States",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-leptospirosis-after-floods.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/leptospirosis/prevention/index.html",
+   "title": "Preventing Leptospirosis after Hurricanes or Flooding",
+   "agency": "Centers for Disease Control and Prevention (CDC), United States",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-leptospirosis-after-floods.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/lightning/safety/index.html",
+   "title": "Safety Guidelines: Lightning",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-thunderstorm-and-lightning.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/medication-safety/about/index.html",
+   "title": "Medication Safety and Your Health",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-poisoning.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/mental-health/caring/index.html",
+   "title": "Mental Health Resources",
+   "agency": "CDC",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-mental-health-and-coping.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/mental-health/living-with/index.html",
+   "title": "Managing Stress",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-mental-health-and-coping.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html",
+   "title": "What to Do to Protect Yourself During a Power Outage",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-carbon-monoxide-poisoning.md",
+    "first-aid-heat-illness.md",
+    "hazard-power-outage.md",
+    "practical-generators-stoves-candles.md",
+    "practical-shelter-and-staying-warm.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html",
+   "title": "Heat-related Illnesses",
+   "agency": "National Institute for Occupational Safety and Health (NIOSH), CDC",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-heat-cramps-fainting-rash.md",
+    "first-aid-heat-illness.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/niosh/npg/firstaid.html",
+   "title": "First Aid Procedures for Chemical Hazards (NIOSH Pocket Guide to Chemical Hazards)",
+   "agency": "National Institute for Occupational Safety and Health (NIOSH), CDC",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-poisoning.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/niosh/outdoor-workers/about/insects-and-scorpions.html",
+   "title": "Insects and Scorpions at Work",
+   "agency": "National Institute for Occupational Safety and Health (NIOSH), CDC (United States)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-scorpion-stings.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/niosh/outdoor-workers/about/venomous-snakes.html",
+   "title": "Venomous Snakes at Work",
+   "agency": "National Institute for Occupational Safety and Health (NIOSH), CDC (United States)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-snake-bites.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/niosh/outdoor-workers/about/venomous-spiders.html",
+   "title": "Venomous Spiders at Work",
+   "agency": "National Institute for Occupational Safety and Health (NIOSH), CDC (United States)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-spider-bites.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/norovirus/about/index.html",
+   "title": "About Norovirus",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-dehydration-and-oral-rehydration.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/radiation-emergencies/prevention/self-decontaminate.html",
+   "title": "How to Self-Decontaminate after a Radiation Emergency",
+   "agency": "CDC",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-nuclear-radiological-decontamination-and-potassium-iodide.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/radiation-emergencies/response/get-inside.html",
+   "title": "What to Do: Get Inside",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-nuclear-radiological-decontamination-and-potassium-iodide.md",
+    "hazard-nuclear-radiological-emergency.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/radiation-emergencies/response/stay-inside.html",
+   "title": "What to Do: Stay Inside",
+   "agency": "CDC",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-nuclear-radiological-decontamination-and-potassium-iodide.md",
+    "hazard-nuclear-radiological-emergency.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/radiation-emergencies/response/stay-tuned.html",
+   "title": "What to Do: Stay Tuned",
+   "agency": "CDC",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-nuclear-radiological-emergency.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/radiation-emergencies/safety/food-drinking-water-medicine-safety.html",
+   "title": "Food, Drinking Water, and Medicine Safety in a Radiation Emergency",
+   "agency": "CDC",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-nuclear-radiological-decontamination-and-potassium-iodide.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/radiation-emergencies/treatment/potassium-iodide.html",
+   "title": "Potassium Iodide (KI)",
+   "agency": "CDC",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-nuclear-radiological-decontamination-and-potassium-iodide.md",
+    "hazard-nuclear-radiological-emergency.md",
+    "hazard-nuclear-radiological-potassium-iodide.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/respiratory-viruses/prevention/index.html",
+   "title": "Preventing Respiratory Illnesses",
+   "agency": "CDC",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-pandemic-infectious-disease.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html",
+   "title": "Preventing Spread of Respiratory Viruses When You're Sick",
+   "agency": "CDC",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-pandemic-infectious-disease.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/stroke/signs-symptoms/index.html",
+   "title": "Signs and Symptoms of Stroke",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-stroke-and-heart-attack-signs.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/stroke/treatment/index.html",
+   "title": "Treatment and Intervention for Stroke",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-stroke-and-heart-attack-signs.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/tornadoes/safety/index.html",
+   "title": "Preparing for a Tornado",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-tornado.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/tornadoes/safety/stay-safe-after-a-tornado-safety.html",
+   "title": "Safety Guidelines: After a Tornado",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-tornado.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/tornadoes/safety/stay-safe-during-a-tornado-safety.html",
+   "title": "Safety Guidelines: During a Tornado",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-tornado.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/volcanoes/about/index.html",
+   "title": "Volcanoes and Your Safety",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-volcanic-ash.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/volcanoes/risk-factors/index.html",
+   "title": "Health Effects of Volcanic Air Pollution",
+   "agency": "CDC",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-volcanic-ash.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/volcanoes/safety/index.html",
+   "title": "Preparing for a Volcanic Eruption",
+   "agency": "CDC",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-volcanic-ash.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/volcanoes/safety/protect-yourself-during-a-volcanic-eruption-safety.html",
+   "title": "Safety Guidelines: After a Volcanic Eruption",
+   "agency": "CDC",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-volcanic-ash.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/volcanoes/safety/protecting-yourself-during-a-volcanic-eruption-safety.html",
+   "title": "Safety Guidelines: During a Volcanic Eruption",
+   "agency": "CDC",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-volcanic-ash.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html",
+   "title": "How to Create an Emergency Water Supply",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-sanitation-and-waste.md",
+    "prep-emergency-kit.md",
+    "prep-water-storage.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/water-emergency/about/how-to-find-clean-water-in-an-emergency.html",
+   "title": "How to Find Clean Water in an Emergency",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-sanitation-and-waste.md",
+    "prep-water-storage.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/water-emergency/about/index.html",
+   "title": "How to Make Water Safe in an Emergency",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "prep-water-storage.md",
+    "regional-safe-water-after-floods.md",
+    "water-disinfecting-with-bleach-amounts-by-agency.md",
+    "water-making-water-safe.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/water-emergency/safety/guidelines-for-personal-hygiene-during-an-emergency.html",
+   "title": "Guidelines for Personal Hygiene During an Emergency",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-sanitation-and-waste.md",
+    "practical-sanitation-hygiene-with-little-water.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/water-emergency/safety/index.html",
+   "title": "What You Can Do to Prevent Diarrheal Illness After a Disaster",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-sanitation-and-waste.md",
+    "practical-sanitation-hygiene-with-little-water.md",
+    "practical-sanitation-latrines-and-waste-disposal.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/wildfires/safety/how-to-safely-stay-safe-during-a-wildfire.html",
+   "title": "Safety Guidelines: Wildfires and Wildfire Smoke",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-wildfire-and-smoke.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/winter-weather/prevention/index.html",
+   "title": "Preventing Hypothermia",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-hypothermia-and-frostbite.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/winter-weather/safety/index.html",
+   "title": "Preparing for a Winter Storm",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-winter-storm-and-extreme-cold.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/winter-weather/safety/stay-safe-during-after-a-winter-storm-safety.html",
+   "title": "Safety Guidelines: During & After a Winter Storm",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-carbon-monoxide-poisoning.md",
+    "first-aid-hypothermia-and-frostbite.md",
+    "hazard-winter-storm-and-extreme-cold.md",
+    "practical-generators-stoves-candles.md",
+    "practical-shelter-and-staying-warm.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/travelers-diarrhea.html",
+   "title": "Travelers' Diarrhea (CDC Yellow Book)",
+   "agency": "Centers for Disease Control and Prevention (CDC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-dehydration-and-oral-rehydration.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cdc.gov/zika/prevention/index.html",
+   "title": "Preventing Zika",
+   "agency": "Centers for Disease Control and Prevention (CDC), United States",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-dengue-zika-chikungunya.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center",
+   "title": "Carbon Monoxide Information Center",
+   "agency": "US Consumer Product Safety Commission (CPSC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-carbon-monoxide-poisoning.md",
+    "first-aid-poisoning.md",
+    "practical-generators-stoves-candles.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Poison-Prevention-Information-Center",
+   "title": "Poison Prevention Information Center",
+   "agency": "US Consumer Product Safety Commission (CPSC)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-poisoning.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.cpsc.gov/s3fs-public/5123_SafetyAlert_PortableGenerators_102021.pdf",
+   "title": "Portable Generator Hazards, CPSC Safety Alert (October 2021)",
+   "agency": "US Consumer Product Safety Commission",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-offgrid-power-12v-system.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.dhs.gov/stopthebleed",
+   "title": "Stop the Bleed (archived page)",
+   "agency": "US Department of Homeland Security",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-severe-bleeding.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ecfr.gov/api/versioner/v1/full/2025-01-01/title-47.xml?section=9.10",
+   "title": "47 CFR 9.10, 911 Service, paragraph (q) Text-to-911 requirements",
+   "agency": "Federal Communications Commission, in the Electronic Code of Federal Regulations (eCFR)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-calling-emergency-services-text.md",
+    "practical-calling-emergency-services.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-10-01/title-47.xml?part=95&subpart=B",
+   "title": "47 CFR Part 95, Subpart B, Family Radio Service",
+   "agency": "FCC rules, eCFR (United States)",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-emergency-radio-two-way.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-10-01/title-47.xml?part=95&subpart=D",
+   "title": "47 CFR Part 95, Subpart D, CB Radio Service",
+   "agency": "FCC rules, eCFR (United States)",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-emergency-radio-two-way.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-10-01/title-47.xml?part=95&subpart=E",
+   "title": "47 CFR Part 95, Subpart E, General Mobile Radio Service",
+   "agency": "FCC rules, eCFR (United States)",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-emergency-radio-two-way.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-10-01/title-47.xml?part=97&subpart=A",
+   "title": "47 CFR Part 97, Amateur Radio Service, Subparts A and E",
+   "agency": "FCC rules, eCFR (United States)",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-emergency-radio-two-way.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-10-01/title-47.xml?section=80.373",
+   "title": "47 CFR § 80.373, Private communications frequencies (VHF channel 16, 156.800 MHz)",
+   "agency": "FCC rules, eCFR (United States)",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-emergency-radio-two-way.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-10-01/title-47.xml?section=95.305",
+   "title": "47 CFR § 95.305, Authorization to operate Personal Radio Services stations",
+   "agency": "Federal Communications Commission rules, Electronic Code of Federal Regulations (eCFR), United States",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-emergency-radio-two-way.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.eia.gov/energyexplained/electricity/energy-storage-for-electricity-generation.php",
+   "title": "Energy storage for electricity generation",
+   "agency": "US Energy Information Administration (EIA)",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-offgrid-power-laptop-and-phone.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.eia.gov/energyexplained/electricity/measuring-electricity.php",
+   "title": "Measuring electricity",
+   "agency": "US Energy Information Administration (EIA)",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-offgrid-power-laptop-and-phone.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.eia.gov/energyexplained/solar/photovoltaics-and-electricity.php",
+   "title": "Photovoltaics and electricity",
+   "agency": "US Energy Information Administration (EIA)",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-offgrid-power-12v-system.md",
+    "practical-offgrid-power-laptop-and-phone.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.enargas.gob.ar/secciones/monoxido-de-carbono/archivos/CO_mata-ENReGE.pdf",
+   "title": "El monóxido de carbono mata (campaña de prevención)",
+   "agency": "ENReGE / ENARGAS (Ente Nacional Regulador del Gas y la Electricidad)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-argentina-gas-heaters-and-carbon-monoxide.md"
+   ],
+   "licence": "Used for plain facts and official instructions only; no licence statement found on the site"
+  },
+  {
+   "url": "https://www.enargas.gob.ar/secciones/monoxido-de-carbono/monoxido-de-carbono.php",
+   "title": "Monóxido de carbono",
+   "agency": "ENReGE / ENARGAS (Ente Nacional Regulador del Gas y la Electricidad)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-argentina-gas-heaters-and-carbon-monoxide.md"
+   ],
+   "licence": "Used for plain facts and official instructions only; no licence statement found on the site"
+  },
+  {
+   "url": "https://www.enargas.gob.ar/secciones/seguridad-en-el-hogar/seguridad-en-el-hogar.php",
+   "title": "Seguridad en el hogar",
+   "agency": "ENReGE / ENARGAS (Ente Nacional Regulador del Gas y la Electricidad)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-argentina-gas-heaters-and-carbon-monoxide.md"
+   ],
+   "licence": "Used for plain facts and official instructions only; no licence statement found on the site"
+  },
+  {
+   "url": "https://www.energy.gov.lk/images/guidelines-on-design-installation-operation-and-maintenance-of-standalone-power-systems-and-power-backup-systems.pdf",
+   "title": "Guidelines on Design, Installation, Operation and Maintenance of Stand-Alone Power Systems and Power Backup Systems, Version 1",
+   "agency": "prepared by the US Agency for International Development (USAID) Sri Lanka Energy Program; published by the Sri Lanka Sustainable Energy Authority",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-offgrid-power-12v-system.md",
+    "practical-offgrid-power-battery-safety.md",
+    "practical-offgrid-power-laptop-and-phone.md"
+   ],
+   "licence": "No reuse licence confirmed; cited for facts only"
+  },
+  {
+   "url": "https://www.epa.gov/emergencies-iaq/wildfires-and-indoor-air-quality-iaq",
+   "title": "Wildfires and Indoor Air Quality (IAQ)",
+   "agency": "US Environmental Protection Agency (EPA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-wildfire-and-smoke.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water",
+   "title": "Emergency Disinfection of Drinking Water",
+   "agency": "US Environmental Protection Agency (EPA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-safe-water-after-floods.md",
+    "water-disinfecting-with-bleach-amounts-by-agency.md",
+    "water-making-water-safe.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.epa.gov/ground-water-and-drinking-water/septic-systems-what-do-after-flood",
+   "title": "Septic Systems - What to Do after the Flood",
+   "agency": "US Environmental Protection Agency (EPA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-sanitation-emergency-toilets.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.epa.gov/indoor-air-quality-iaq/carbon-monoxides-impact-indoor-air-quality",
+   "title": "Carbon Monoxide's Impact on Indoor Air Quality",
+   "agency": "US Environmental Protection Agency (EPA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-carbon-monoxide-poisoning.md",
+    "practical-generators-stoves-candles.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.epa.gov/natural-disasters/flooding",
+   "title": "Flooding",
+   "agency": "US Environmental Protection Agency (EPA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-sanitation-and-waste.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.epa.gov/pesticide-incidents/first-aid-case-pesticide-exposure",
+   "title": "First Aid in Case of Pesticide Exposure",
+   "agency": "US Environmental Protection Agency (EPA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-carbon-monoxide-poisoning.md",
+    "first-aid-poisoning.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.fda.gov/drugs/bioterrorism-and-drug-preparedness/frequently-asked-questions-potassium-iodide-ki",
+   "title": "Frequently Asked Questions on Potassium Iodide (KI)",
+   "agency": "US Food and Drug Administration (FDA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-nuclear-radiological-potassium-iodide.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.fda.gov/food/buy-store-serve-safe-food/food-allergies-what-you-need-know",
+   "title": "Food Allergies: What You Need to Know",
+   "agency": "US Food and Drug Administration (FDA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-allergic-reaction-anaphylaxis.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.fda.gov/food/buy-store-serve-safe-food/food-and-water-safety-during-power-outages-and-floods",
+   "title": "Food and Water Safety During Power Outages and Floods",
+   "agency": "US Food and Drug Administration (FDA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-food-keep-or-discard-after-outage.md",
+    "practical-food-safety-after-flood-or-outage.md",
+    "prep-food-storage.md",
+    "water-disinfecting-with-bleach-amounts-by-agency.md",
+    "water-making-water-safe.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+   "title": "Safe Food Handling",
+   "agency": "US Food and Drug Administration (FDA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-food-safe-cooking-temperatures.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.fda.gov/media/72510/download",
+   "title": "Guidance: Potassium Iodide as a Thyroid Blocking Agent in Radiation Emergencies (December 2001, PDF)",
+   "agency": "US Food and Drug Administration (FDA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-nuclear-radiological-potassium-iodide.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.fda.gov/medical-devices/safety-communications/fda-encourages-public-follow-established-choking-rescue-protocols-fda-safety-communication",
+   "title": "Update: FDA Encourages the Public to Follow Established Choking Rescue Protocols: FDA Safety Communication (updated March 4, 2026)",
+   "agency": "US Food and Drug Administration (FDA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-choking-adults.md",
+    "first-aid-choking.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.fema.gov/emergency-managers/practitioners/integrated-public-alert-warning-system/public",
+   "title": "Integrated Public Alert and Warning System: General Public",
+   "agency": "Federal Emergency Management Agency (FEMA), United States",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-emergency-radio-receiving-alerts.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.fema.gov/pdf/areyouready/appendix_b.pdf",
+   "title": "Are You Ready? (IS-22), Appendix B: Disaster Supplies Checklists",
+   "agency": "Federal Emergency Management Agency (FEMA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-sanitation-emergency-toilets.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.fema.gov/pdf/areyouready/basic_preparedness.pdf",
+   "title": "Are You Ready? (IS-22), Basic Preparedness",
+   "agency": "Federal Emergency Management Agency (FEMA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-food-keep-or-discard-after-outage.md",
+    "practical-sanitation-emergency-toilets.md",
+    "practical-sanitation-hygiene-with-little-water.md",
+    "practical-sanitation-latrines-and-waste-disposal.md",
+    "prep-water-storage.md",
+    "water-disinfecting-with-bleach-amounts-by-agency.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.fema.gov/pdf/areyouready/recovering_from_disaster.pdf",
+   "title": "Are You Ready? An In-depth Guide to Citizen Preparedness (IS-22), Recovering from Disaster",
+   "agency": "Federal Emergency Management Agency (FEMA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-sanitation-emergency-toilets.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.fs.usda.gov/sites/default/files/2023-10/GFT-Setting-Up-a-Solar-System.pdf",
+   "title": "Field Guide – Setting Up a Basic Solar System (Summer 2023), National Greening Fire Team",
+   "agency": "USDA Forest Service (United States)",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-offgrid-power-12v-system.md",
+    "practical-offgrid-power-laptop-and-phone.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.gob.mx/cenapred/articulos/recomendaciones-para-evitar-enfermedades-en-la-etapa-de-recuperacion",
+   "title": "Recomendaciones para evitar enfermedades en la etapa de recuperación",
+   "agency": "Centro Nacional de Prevención de Desastres, CENAPRED (Mexico)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-safe-water-after-floods.md"
+   ],
+   "licence": "Site terms do not allow reproduction; cited for facts only"
+  },
+  {
+   "url": "https://www.gob.mx/cms/uploads/attachment/file/732476/LesionesFaunaNociva_compressed.pdf",
+   "title": "Lesiones por fauna nociva (leaflet)",
+   "agency": "Consejo Nacional para la Prevención de Accidentes (CONAPRA), Secretaría de Salud, Government of Mexico",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "regional-scorpion-stings.md",
+    "regional-snake-bites.md"
+   ],
+   "licence": "No reuse licence confirmed; cited for facts only"
+  },
+  {
+   "url": "https://www.gob.mx/cms/uploads/attachment/file/845309/Tema_5_Sistemas_de_Alerta_Temprana.pdf",
+   "title": "Sistemas de Alerta Temprana para Fenómenos Hidrometeorológicos (30 June 2023)",
+   "agency": "Centro Nacional de Prevención de Desastres (CENAPRED), Mexico, gob.mx",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "regional-latin-america-earthquake-volcano-tsunami-aluvion-wildfire.md"
+   ],
+   "licence": "No reuse licence confirmed; cited for facts only"
+  },
+  {
+   "url": "https://www.gob.mx/salud/documentos/cuidado-con-el-agua-cartel",
+   "title": "Cuidado con el agua (Cartel)",
+   "agency": "Secretaría de Salud (Mexico)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-safe-water-after-floods.md"
+   ],
+   "licence": "Site terms do not allow reproduction; cited for facts only"
+  },
+  {
+   "url": "https://www.gob.pe/41804-que-es-el-dengue-sintomas-y-signos",
+   "title": "¿Qué es el dengue? Síntomas y signos",
+   "agency": "Ministerio de Salud (Minsa), Peru, gob.pe",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-dengue-zika-chikungunya.md"
+   ],
+   "licence": "Used for plain facts only (no reuse licence stated)"
+  },
+  {
+   "url": "https://www.gob.pe/41805-que-es-el-dengue-prevencion-y-manejo-seguro-del-dengue",
+   "title": "¿Qué es el dengue? Prevención y manejo seguro del dengue",
+   "agency": "Ministerio de Salud (Minsa), Peru, gob.pe",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-dengue-zika-chikungunya.md"
+   ],
+   "licence": "Used for plain facts only (no reuse licence stated)"
+  },
+  {
+   "url": "https://www.gob.pe/institucion/indeci/campa%C3%B1as/128412-preparados-ante-lluvias-intensas-2026",
+   "title": "Preparados ante lluvias intensas 2026",
+   "agency": "INDECI, Peru, gob.pe",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "regional-latin-america-sudestada-huaicos-volcano-alert-levels.md"
+   ],
+   "licence": "No reuse licence confirmed; cited for facts only"
+  },
+  {
+   "url": "https://www.gob.pe/institucion/indeci/campa%C3%B1as/143492-preparados-ante-el-fenomeno-el-nino",
+   "title": "Preparados ante el Fenómeno El Niño (campaign page)",
+   "agency": "Instituto Nacional de Defensa Civil (INDECI), Peru, gob.pe",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "regional-latin-america-sudestada-huaicos-volcano-alert-levels.md"
+   ],
+   "licence": "No reuse licence confirmed; cited for facts only"
+  },
+  {
+   "url": "https://www.gob.pe/institucion/minsa/noticias/1360573-minsa-brinda-recomendaciones-para-prevenir-enfermedades-diarreicas-ante-lluvias-e-inundaciones",
+   "title": "Minsa brinda recomendaciones para prevenir enfermedades diarreicas ante lluvias e inundaciones (3 March 2026)",
+   "agency": "Ministerio de Salud (Peru)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-safe-water-after-floods.md"
+   ],
+   "licence": "No reuse licence stated; cited for facts only"
+  },
+  {
+   "url": "https://www.gob.pe/institucion/minsa/noticias/1443044-minsa-brinda-recomendaciones-para-proteger-la-salud-frente-a-lluvias-en-inundaciones",
+   "title": "Minsa brinda recomendaciones para proteger la salud frente a lluvias en inundaciones (11 September 2026)",
+   "agency": "Ministerio de Salud (Peru)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-safe-water-after-floods.md"
+   ],
+   "licence": "No reuse licence stated; cited for facts only"
+  },
+  {
+   "url": "https://www.gob.pe/institucion/minsa/noticias/45362-minsa-brinda-medidas-preventivas-para-el-uso-del-agua-de-consumo-humano-durante-el-corte-del-servicio",
+   "title": "Minsa brinda medidas preventivas para el uso del agua de consumo humano durante el corte del servicio (5 July 2019)",
+   "agency": "Ministerio de Salud (Peru)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-safe-water-after-floods.md"
+   ],
+   "licence": "No reuse licence stated; cited for facts only"
+  },
+  {
+   "url": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/alertas-de-desastres-1",
+   "title": "Alertas de Desastres",
+   "agency": "Ministério da Integração e do Desenvolvimento Regional, Defesa Civil Nacional, gov.br (Brazil)",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-emergency-radio-receiving-alerts.md"
+   ],
+   "licence": "gov.br: CC BY-ND 3.0; cited for facts only"
+  },
+  {
+   "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/acidentes-ofidicos",
+   "title": "Acidentes ofídicos",
+   "agency": "Ministério da Saúde (Brazil)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-snake-bites.md"
+   ],
+   "licence": "gov.br: CC BY-ND 3.0; cited for facts only"
+  },
+  {
+   "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/acidentes-ofidicos/faq",
+   "title": "Acidentes ofídicos: Perguntas Frequentes (FAQ)",
+   "agency": "Ministério da Saúde (Brazil)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-snake-bites.md"
+   ],
+   "licence": "gov.br: CC BY-ND 3.0; cited for facts only"
+  },
+  {
+   "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/acidentes-ofidicos/prevencao",
+   "title": "Acidentes ofídicos: Prevenção",
+   "agency": "Ministério da Saúde (Brazil)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-snake-bites.md"
+   ],
+   "licence": "gov.br: CC BY-ND 3.0; cited for facts only"
+  },
+  {
+   "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/acidentes-ofidicos/sintomas",
+   "title": "Acidentes ofídicos: Sintomas",
+   "agency": "Ministério da Saúde (Brazil)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-snake-bites.md"
+   ],
+   "licence": "gov.br: CC BY-ND 3.0; cited for facts only"
+  },
+  {
+   "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/acidentes-por-aranhas",
+   "title": "Acidentes por aranhas",
+   "agency": "Ministério da Saúde (Brazil)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-spider-bites.md"
+   ],
+   "licence": "gov.br: CC BY-ND 3.0; cited for facts only"
+  },
+  {
+   "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/acidentes-por-aranhas/prevencao",
+   "title": "Acidentes por aranhas: Prevenção",
+   "agency": "Ministério da Saúde (Brazil)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-spider-bites.md"
+   ],
+   "licence": "gov.br: CC BY-ND 3.0; cited for facts only"
+  },
+  {
+   "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/acidentes-por-aranhas/sintomas",
+   "title": "Acidentes por aranhas: Sintomas",
+   "agency": "Ministério da Saúde (Brazil)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-spider-bites.md"
+   ],
+   "licence": "gov.br: CC BY-ND 3.0; cited for facts only"
+  },
+  {
+   "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/acidentes-por-aranhas/tratamento",
+   "title": "Acidentes por aranhas: Tratamento",
+   "agency": "Ministério da Saúde (Brazil)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-spider-bites.md"
+   ],
+   "licence": "gov.br: CC BY-ND 3.0; cited for facts only"
+  },
+  {
+   "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/acidentes-por-escorpioes",
+   "title": "Acidentes por escorpiões",
+   "agency": "Ministério da Saúde (Brazil)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-scorpion-stings.md"
+   ],
+   "licence": "gov.br: CC BY-ND 3.0; cited for facts only"
+  },
+  {
+   "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/acidentes-por-escorpioes/faq",
+   "title": "Acidentes por escorpiões: Perguntas Frequentes (FAQ)",
+   "agency": "Ministério da Saúde (Brazil)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-scorpion-stings.md"
+   ],
+   "licence": "gov.br: CC BY-ND 3.0; cited for facts only"
+  },
+  {
+   "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/c/colera",
+   "title": "Cólera",
+   "agency": "Ministério da Saúde, Brazil, gov.br",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-cholera-and-diarrhoeal-disease.md"
+   ],
+   "licence": "gov.br: CC BY-ND 3.0; cited for facts only"
+  },
+  {
+   "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/d/dda",
+   "title": "Doenças diarreicas agudas (DDA)",
+   "agency": "Ministério da Saúde, Brazil, gov.br",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-cholera-and-diarrhoeal-disease.md"
+   ],
+   "licence": "gov.br: CC BY-ND 3.0; cited for facts only"
+  },
+  {
+   "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/d/dengue",
+   "title": "Dengue",
+   "agency": "Ministério da Saúde, Brazil, gov.br",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-dengue-zika-chikungunya.md"
+   ],
+   "licence": "gov.br: CC BY-ND 3.0; cited for facts only"
+  },
+  {
+   "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/d/doenca-de-chagas",
+   "title": "Doença de Chagas",
+   "agency": "Ministério da Saúde, Brazil, gov.br",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-chagas-basics.md"
+   ],
+   "licence": "gov.br: CC BY-ND 3.0; cited for facts only"
+  },
+  {
+   "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/e/enchentes/cuidados-com-a-agua",
+   "title": "Cuidados com a água (Enchentes)",
+   "agency": "Ministério da Saúde (Brazil)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-safe-water-after-floods.md"
+   ],
+   "licence": "gov.br: CC BY-ND 3.0; cited for facts only"
+  },
+  {
+   "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/h/hantavirose",
+   "title": "Hantavirose",
+   "agency": "Ministério da Saúde, Brazil, gov.br",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-hantavirus.md"
+   ],
+   "licence": "gov.br: CC BY-ND 3.0; cited for facts only"
+  },
+  {
+   "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/l/leptospirose",
+   "title": "Leptospirose",
+   "agency": "Ministério da Saúde, Brazil, gov.br",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-leptospirosis-after-floods.md"
+   ],
+   "licence": "gov.br: CC BY-ND 3.0; cited for facts only"
+  },
+  {
+   "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/z/zika-virus",
+   "title": "Zika Vírus",
+   "agency": "Ministério da Saúde, Brazil, gov.br",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-dengue-zika-chikungunya.md"
+   ],
+   "licence": "gov.br: CC BY-ND 3.0; cited for facts only"
+  },
+  {
+   "url": "https://www.gov.uk/alerts",
+   "title": "About Emergency Alerts",
+   "agency": "GOV.UK (United Kingdom)",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-emergency-radio-receiving-alerts.md"
+   ],
+   "licence": "Contains public sector information licensed under the Open Government Licence v3.0"
+  },
+  {
+   "url": "https://www.gov.uk/alerts/how-alerts-work",
+   "title": "How emergency alerts work",
+   "agency": "GOV.UK (United Kingdom)",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-emergency-radio-receiving-alerts.md"
+   ],
+   "licence": "Contains public sector information licensed under the Open Government Licence v3.0"
+  },
+  {
+   "url": "https://www.gov.uk/contact-police",
+   "title": "Contact the police",
+   "agency": "GOV.UK",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-emergency-numbers.md"
+   ],
+   "licence": "Contains public sector information licensed under the Open Government Licence v3.0"
+  },
+  {
+   "url": "https://www.gov.uk/drug-device-alerts/counterfeits-and-unbranded-copies-of-lifevac-anti-choking-devices-may-fail-to-work-correctly-or-worsen-choking-incidents-if-used-dsi-slash-2024-slash-003",
+   "title": "Counterfeits and unbranded copies of LifeVac anti-choking devices may fail to work correctly or worsen choking incidents if used, DSI/2024/003",
+   "agency": "Medicines and Healthcare products Regulatory Agency (MHRA), United Kingdom",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-choking-adults.md",
+    "first-aid-choking.md"
+   ],
+   "licence": "Contains public sector information licensed under the Open Government Licence v3.0"
+  },
+  {
+   "url": "https://www.gov.uk/drug-safety-update/adrenaline-auto-injectors-aais-new-guidance-and-resources-for-safe-use",
+   "title": "Adrenaline auto-injectors (AAIs): new guidance and resources for safe use (Drug Safety Update)",
+   "agency": "Medicines and Healthcare products Regulatory Agency (MHRA), United Kingdom (gov.uk)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-allergic-reaction-anaphylaxis.md"
+   ],
+   "licence": "Contains public sector information licensed under the Open Government Licence v3.0"
+  },
+  {
+   "url": "https://www.gov.uk/foreign-travel-advice",
+   "title": "Foreign travel advice, \"Getting help\" page for each country (section \"Emergency services in ...\")",
+   "agency": "Foreign, Commonwealth & Development Office (FCDO), GOV.UK",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-emergency-numbers-africa-central-east-south.md",
+    "practical-emergency-numbers-africa-north-west.md",
+    "practical-emergency-numbers-americas.md",
+    "practical-emergency-numbers-asia-pacific.md",
+    "practical-emergency-numbers-europe.md",
+    "practical-emergency-numbers-middle-east.md",
+    "practical-emergency-numbers.md"
+   ],
+   "licence": "Each country's page is at https://www.gov.uk/foreign-travel-advice/COUNTRY/getting-help; the exact URL per country is in emergency-numbers.json. Contains public sector information licensed under the Open Government Licence v3.0"
+  },
+  {
+   "url": "https://www.gov.uk/foreign-travel-advice/france/getting-help",
+   "title": "Foreign travel advice, \"Getting help\" pages for France, Belgium, India and Canada",
+   "agency": "Foreign, Commonwealth & Development Office (FCDO), GOV.UK",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-calling-emergency-services-text.md"
+   ],
+   "licence": "; the other pages follow the same pattern (/belgium/, /india/, /canada/). Contains public sector information licensed under the Open Government Licence v3.0"
+  },
+  {
+   "url": "https://www.gov.uk/government/publications/cooking-your-food/cooking-your-food",
+   "title": "Cooking your food",
+   "agency": "Food Standards Agency, GOV.UK",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-food-safe-cooking-temperatures.md"
+   ],
+   "licence": "Contains public sector information licensed under the Open Government Licence v3.0"
+  },
+  {
+   "url": "https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely",
+   "title": "How to chill, freeze and defrost food safely",
+   "agency": "Food Standards Agency, GOV.UK",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-food-safe-cooking-temperatures.md",
+    "practical-food-safety-after-flood-or-outage.md"
+   ],
+   "licence": "Contains public sector information licensed under the Open Government Licence v3.0"
+  },
+  {
+   "url": "https://www.gov.uk/government/publications/public-health-advice-from-uk-cmos-during-a-national-power-outage/food-and-nutrition-scripts-for-broadcast-media",
+   "title": "Food and nutrition - scripts for broadcast media (Public health advice from UK CMOs during a national power outage)",
+   "agency": "UK Chief Medical Officers / Department of Health and Social Care, GOV.UK",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-food-keep-or-discard-after-outage.md",
+    "practical-food-safe-cooking-temperatures.md",
+    "practical-food-safety-after-flood-or-outage.md",
+    "practical-sanitation-hygiene-with-little-water.md"
+   ],
+   "licence": "Contains public sector information licensed under the Open Government Licence v3.0"
+  },
+  {
+   "url": "https://www.gov.uk/government/publications/public-health-advice-from-uk-cmos-during-a-national-power-outage/water-and-sanitation-scripts-for-broadcast-media",
+   "title": "Water and sanitation – scripts for broadcast media (Public health advice from UK CMOs during a national power outage)",
+   "agency": "Department of Health and Social Care, United Kingdom (gov.uk)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-oral-rehydration-solution-home-made.md",
+    "practical-sanitation-emergency-toilets.md",
+    "practical-sanitation-hygiene-with-little-water.md",
+    "prep-water-storage.md",
+    "water-disinfecting-with-bleach-amounts-by-agency.md"
+   ],
+   "licence": "Contains public sector information licensed under the Open Government Licence v3.0"
+  },
+  {
+   "url": "https://www.gov.uk/guidance/999-and-112-the-uks-national-emergency-numbers",
+   "title": "999 and 112: the UK's national emergency numbers",
+   "agency": "UK Government (Department for Science, Innovation and Technology and others), GOV.UK",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-calling-emergency-services.md",
+    "practical-emergency-numbers-europe.md",
+    "practical-emergency-numbers.md"
+   ],
+   "licence": "Contains public sector information licensed under the Open Government Licence v3.0"
+  },
+  {
+   "url": "https://www.gov.uk/guidance/domestic-abuse-how-to-get-help",
+   "title": "Domestic abuse: how to get help (section \"How to call the police when you can't speak\")",
+   "agency": "Home Office, GOV.UK",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-calling-emergency-services-text.md",
+    "practical-calling-emergency-services.md"
+   ],
+   "licence": "Contains public sector information licensed under the Open Government Licence v3.0"
+  },
+  {
+   "url": "https://www.govinfo.gov/content/pkg/GOVPUB-A110-PURL-gpo140676/pdf/GOVPUB-A110-PURL-gpo140676.pdf",
+   "title": "A Consumer's Guide to Food Safety: Severe Storms, Hurricanes, Power Outages (slightly revised April 2020)",
+   "agency": "US Department of Agriculture, Food Safety and Inspection Service (USDA FSIS), copy held by the US Government Publishing Office",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-food-keep-or-discard-after-outage.md",
+    "practical-food-safety-after-flood-or-outage.md",
+    "water-disinfecting-with-bleach-amounts-by-agency.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.gub.uy/ministerio-ambiente/politicas-y-gestion/podes-hacer-vos",
+   "title": "¿Qué podés hacer vos?",
+   "agency": "Inundaciones (recommendations sourced from SINAE)",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "regional-latin-america-sudestada-huaicos-volcano-alert-levels.md"
+   ],
+   "licence": "No reuse licence confirmed; cited for facts only"
+  },
+  {
+   "url": "https://www.gub.uy/ministerio-salud-publica/comunicacion/comunicados/recomendaciones-para-la-semana-de-turismo",
+   "title": "Recomendaciones para la Semana de Turismo",
+   "agency": "Ministerio de Salud Pública (MSP), Uruguay, gub.uy",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-dengue-zika-chikungunya.md",
+    "regional-hantavirus.md"
+   ],
+   "licence": "Used for plain facts only (no reuse licence stated)"
+  },
+  {
+   "url": "https://www.gub.uy/ministerio-salud-publica/comunicacion/noticias/recomendaciones-hantavirosis",
+   "title": "Recomendaciones: Hantavirosis (2017)",
+   "agency": "Ministerio de Salud Pública (MSP), Uruguay, gub.uy",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-hantavirus.md"
+   ],
+   "licence": "Used for plain facts only (no reuse licence stated)"
+  },
+  {
+   "url": "https://www.gub.uy/sistema-nacional-emergencias/comunicacion/noticias/informe-situacion-inundaciones-250524-18-h",
+   "title": "Informe de situación por inundaciones, 25 May 2024, 18 h (with \"Recomendaciones ante el riesgo de inundación\" and return-home advice)",
+   "agency": "Sistema Nacional de Emergencias (SINAE), Uruguay, gub.uy",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "regional-latin-america-sudestada-huaicos-volcano-alert-levels.md"
+   ],
+   "licence": "No reuse licence confirmed; cited for facts only"
+  },
+  {
+   "url": "https://www.hidro.gob.ar/oceanografia/pronostico.asp",
+   "title": "Pronóstico Mareológico para el Río de la Plata",
+   "agency": "Servicio de Hidrografía Naval (SHN), Argentina",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "regional-latin-america-sudestada-huaicos-volcano-alert-levels.md"
+   ],
+   "licence": "No reuse licence confirmed; cited for facts only"
+  },
+  {
+   "url": "https://www.imer.mx/",
+   "title": "Instituto Mexicano de la Radio (IMER), home page",
+   "agency": "Government of Mexico",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-emergency-radio-receiving-alerts.md"
+   ],
+   "licence": "No reuse licence confirmed; cited for facts only"
+  },
+  {
+   "url": "https://www.ina.gob.ar/ifrh-2014/Eje3/3.36.pdf",
+   "title": "Anticipando la crecida, segundo capítulo: la meteorología y la oceanografía en el sistema de alerta por inundación (paper presented at the Instituto Nacional del Agua's IFRH 2014 meeting; authors from UBA, CONICET, IGN and INA)",
+   "agency": "hosted by the Instituto Nacional del Agua (INA), Argentina",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "regional-latin-america-sudestada-huaicos-volcano-alert-levels.md"
+   ],
+   "licence": "No reuse licence confirmed; cited for facts only"
+  },
+  {
+   "url": "https://www.ina.gov.ar/alerta/index.php",
+   "title": "Alerta Hidrológico Cuenca del Plata",
+   "agency": "Instituto Nacional del Agua (INA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-argentina-agencies-and-alert-system.md"
+   ],
+   "licence": "Used for plain facts only; no licence statement found on the page"
+  },
+  {
+   "url": "https://www.ispch.gob.cl/noticia/isp-refuerza-llamado-a-extremar-cuidados-para-evitar-contagios-de-virus-hanta/",
+   "title": "ISP refuerza llamado a extremar cuidados para evitar contagios de virus Hanta (2017)",
+   "agency": "Instituto de Salud Pública de Chile (ISP), Ministerio de Salud, Chile",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-hantavirus.md"
+   ],
+   "licence": "Used for plain facts only (no reuse licence stated)"
+  },
+  {
+   "url": "https://www.ispch.gob.cl/noticia/isp-refuerza-que-se-mantiene-el-alto-riesgo-de-infeccion-por-virus-hanta/",
+   "title": "ISP mantiene alto riesgo de infección por virus Hanta",
+   "agency": "Instituto de Salud Pública de Chile (ISP), Ministerio de Salud, Chile",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-hantavirus.md"
+   ],
+   "licence": "Used for plain facts only (no reuse licence stated)"
+  },
+  {
+   "url": "https://www.minsal.cl/wp-content/uploads/2016/11/LOXOSCELES-FINAL.pdf",
+   "title": "Guía para el Manejo de Mordedura de Araña de los Rincones - Loxosceles laeta (2016)",
+   "agency": "Ministerio de Salud (Chile)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-spider-bites.md"
+   ],
+   "licence": "No reuse licence stated; cited for facts only"
+  },
+  {
+   "url": "https://www.minsalud.gov.co/salud/publica/PET/Paginas/dengue.aspx",
+   "title": "Dengue",
+   "agency": "Ministerio de Salud y Protección Social, Colombia",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "regional-dengue-zika-chikungunya.md"
+   ],
+   "licence": "Used for plain facts only (no reuse licence stated)"
+  },
+  {
+   "url": "https://www.navcen.uscg.gov/navigation-rules-amalgamated",
+   "title": "Amalgamated Navigation Rules, International and U.S. Inland (Annex IV, Distress Signals)",
+   "agency": "US Coast Guard Navigation Center",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-signalling-body-signals-to-aircraft.md",
+    "practical-signalling-distress-on-water.md",
+    "practical-signalling-ground-to-air.md",
+    "practical-signalling-mirror-whistle-light.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.navcen.uscg.gov/radio-information-for-boaters",
+   "title": "Radio Information for Boaters",
+   "agency": "US Coast Guard Navigation Center",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-emergency-radio-two-way.md",
+    "practical-signalling-distress-equipment-on-water.md",
+    "practical-signalling-distress-on-water.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.neas.nhs.uk/community-learning/emergency-advice/choking",
+   "title": "Choking",
+   "agency": "North East Ambulance Service NHS Foundation Trust (United Kingdom)",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "first-aid-choking-adults.md",
+    "first-aid-choking.md"
+   ],
+   "licence": "No reuse licence confirmed; cited for facts only"
+  },
+  {
+   "url": "https://www.nhs.uk/conditions/acid-and-chemical-burns/",
+   "title": "Acid and chemical burns",
+   "agency": "NHS (United Kingdom)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-burns.md"
+   ],
+   "licence": "Contains public sector information licensed under the Open Government Licence v3.0"
+  },
+  {
+   "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+   "title": "Anaphylaxis",
+   "agency": "NHS (United Kingdom)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-allergic-reaction-anaphylaxis.md",
+    "first-aid-shock.md"
+   ],
+   "licence": "Contains public sector information licensed under the Open Government Licence v3.0"
+  },
+  {
+   "url": "https://www.nhs.uk/conditions/baby/first-aid-and-safety/first-aid/how-to-resuscitate-a-child/",
+   "title": "How to resuscitate a child (page last reviewed 21 May 2026)",
+   "agency": "NHS (United Kingdom)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-choking.md",
+    "first-aid-cpr-children-and-infants.md",
+    "first-aid-cpr.md"
+   ],
+   "licence": "Contains public sector information licensed under the Open Government Licence v3.0"
+  },
+  {
+   "url": "https://www.nhs.uk/conditions/baby/first-aid-and-safety/first-aid/how-to-stop-a-child-from-choking/",
+   "title": "How to stop a child from choking (page last reviewed 28 October 2024)",
+   "agency": "NHS (United Kingdom)",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "first-aid-choking-adults.md",
+    "first-aid-choking.md"
+   ],
+   "licence": "Contains public sector information licensed under the Open Government Licence v3.0"
+  },
+  {
+   "url": "https://www.nhs.uk/conditions/burns-and-scalds/",
+   "title": "Burns and scalds (page last reviewed 31 March 2026)",
+   "agency": "NHS (United Kingdom)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-burns.md"
+   ],
+   "licence": "Contains public sector information licensed under the Open Government Licence v3.0"
+  },
+  {
+   "url": "https://www.nhs.uk/conditions/cuts-and-grazes/",
+   "title": "Cuts and grazes (page last reviewed 02 April 2026)",
+   "agency": "NHS (United Kingdom)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-severe-bleeding.md"
+   ],
+   "licence": "Contains public sector information licensed under the Open Government Licence v3.0"
+  },
+  {
+   "url": "https://www.nhs.uk/conditions/dehydration/",
+   "title": "Dehydration",
+   "agency": "NHS (United Kingdom)",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "first-aid-oral-rehydration-solution-home-made.md"
+   ],
+   "licence": "Open Government Licence v3.0"
+  },
+  {
+   "url": "https://www.nhs.uk/conditions/diarrhoea-and-vomiting/",
+   "title": "Diarrhoea and vomiting",
+   "agency": "NHS (United Kingdom)",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "first-aid-oral-rehydration-solution-home-made.md"
+   ],
+   "licence": "Open Government Licence v3.0"
+  },
+  {
+   "url": "https://www.nhs.uk/conditions/heart-attack/",
+   "title": "Heart attack",
+   "agency": "NHS (United Kingdom)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-stroke-and-heart-attack-signs.md"
+   ],
+   "licence": "Contains public sector information licensed under the Open Government Licence v3.0"
+  },
+  {
+   "url": "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/",
+   "title": "Heat exhaustion and heatstroke",
+   "agency": "NHS (United Kingdom)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-heat-illness.md"
+   ],
+   "licence": "Contains public sector information licensed under the Open Government Licence v3.0"
+  },
+  {
+   "url": "https://www.nhs.uk/conditions/poisoning/",
+   "title": "Poisoning",
+   "agency": "NHS (United Kingdom)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-poisoning.md"
+   ],
+   "licence": "Contains public sector information licensed under the Open Government Licence v3.0"
+  },
+  {
+   "url": "https://www.nhs.uk/conditions/stroke/symptoms/",
+   "title": "Symptoms of a stroke",
+   "agency": "NHS (United Kingdom)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-stroke-and-heart-attack-signs.md"
+   ],
+   "licence": "Contains public sector information licensed under the Open Government Licence v3.0"
+  },
+  {
+   "url": "https://www.nhs.uk/conditions/stroke/treatment/",
+   "title": "Treatment for a stroke",
+   "agency": "NHS (United Kingdom)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-stroke-and-heart-attack-signs.md"
+   ],
+   "licence": "Contains public sector information licensed under the Open Government Licence v3.0"
+  },
+  {
+   "url": "https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/nhs-111/",
+   "title": "When to use NHS 111 online or call 111",
+   "agency": "NHS",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-calling-emergency-services-text.md"
+   ],
+   "licence": "Contains public sector information licensed under the Open Government Licence v3.0"
+  },
+  {
+   "url": "https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/",
+   "title": "When to call 999",
+   "agency": "NHS",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-calling-emergency-services.md",
+    "practical-emergency-numbers.md"
+   ],
+   "licence": "Contains public sector information licensed under the Open Government Licence v3.0"
+  },
+  {
+   "url": "https://www.nia.nih.gov/health/safety/disaster-preparedness-and-recovery-older-adults",
+   "title": "Disaster Preparedness and Recovery for Older Adults",
+   "agency": "National Institute on Aging, National Institutes of Health",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-older-adults-in-emergencies.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.nia.nih.gov/health/safety/hot-weather-safety-older-adults",
+   "title": "Hot Weather Safety for Older Adults",
+   "agency": "National Institute on Aging (NIA), National Institutes of Health",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-heat-illness.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.nia.nih.gov/health/stroke/stroke-signs-causes-and-treatment",
+   "title": "Stroke: Signs, Causes, and Treatment",
+   "agency": "National Institute on Aging (NIA), National Institutes of Health",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-stroke-and-heart-attack-signs.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.niams.nih.gov/health-topics/sports-injuries/diagnosis-treatment-and-steps-to-take",
+   "title": "Sports Injuries: Diagnosis, Treatment, and Steps to Take",
+   "agency": "National Institute of Arthritis and Musculoskeletal and Skin Diseases (NIAMS), National Institutes of Health",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-fractures-and-sprains.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/diarrhea/treatment",
+   "title": "Treatment of Diarrhea",
+   "agency": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK, NIH)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-dehydration-and-oral-rehydration.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/viral-gastroenteritis/treatment",
+   "title": "Treatment of Viral Gastroenteritis (\"Stomach Flu\")",
+   "agency": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK, NIH)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-dehydration-and-oral-rehydration.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.nimh.nih.gov/health/find-help",
+   "title": "Help for Mental Illnesses",
+   "agency": "National Institute of Mental Health (NIMH), NIH",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-emergency-numbers.md",
+    "practical-mental-health-and-coping.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.nimh.nih.gov/health/topics/coping-with-traumatic-events",
+   "title": "Coping With Traumatic Events",
+   "agency": "National Institute of Mental Health (NIMH), NIH",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-mental-health-and-coping.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ninds.nih.gov/health-information/stroke/signs-and-symptoms",
+   "title": "Stroke: Signs and Symptoms",
+   "agency": "National Institute of Neurological Disorders and Stroke (NINDS), National Institutes of Health",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-stroke-and-heart-attack-signs.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.nps.gov/articles/000/junior-ranger-my-favorite-tree.htm",
+   "title": "Junior Ranger - My Favorite Tree",
+   "agency": "National Park Service",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-signalling-mirror-whistle-light.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.nps.gov/articles/10essentials.htm",
+   "title": "Ten Essentials",
+   "agency": "National Park Service",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-signalling-and-navigation.md",
+    "practical-signalling-mirror-whistle-light.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.nps.gov/articles/gtgemergencyplan.htm",
+   "title": "Outdoor Emergency Plan",
+   "agency": "National Park Service",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-lost-what-to-do.md",
+    "practical-signalling-body-signals-to-aircraft.md",
+    "practical-signalling-ground-to-air.md",
+    "practical-signalling-mirror-whistle-light.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.nps.gov/articles/hiking-safety.htm",
+   "title": "Hike Smart",
+   "agency": "National Park Service",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-lost-what-to-do.md",
+    "practical-signalling-and-navigation.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.nps.gov/articles/leave-no-trace-seven-principles.htm",
+   "title": "Leave No Trace Seven Principles",
+   "agency": "US National Park Service",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-sanitation-hygiene-with-little-water.md",
+    "practical-sanitation-latrines-and-waste-disposal.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.nps.gov/gaar/planyourvisit/communications.htm",
+   "title": "Back Country Communications, Gates of the Arctic National Park and Preserve",
+   "agency": "National Park Service",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-signalling-mirror-whistle-light.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.nps.gov/gaar/planyourvisit/human-waste.htm",
+   "title": "Human Waste, Gates of the Arctic National Park and Preserve",
+   "agency": "US National Park Service",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-sanitation-latrines-and-waste-disposal.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.nps.gov/grsm/planyourvisit/hikingsafety.htm",
+   "title": "Hiking Safety, Great Smoky Mountains National Park",
+   "agency": "National Park Service",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-calling-emergency-services.md",
+    "practical-emergency-numbers.md",
+    "practical-signalling-and-navigation.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.nps.gov/jeff/blogs/april-2019.htm",
+   "title": "April 2019 night sky blog, Gateway Arch National Park",
+   "agency": "National Park Service",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-navigation-without-a-compass.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.nps.gov/olym/planyourvisit/wilderness-safety.htm",
+   "title": "Wilderness Safety, Olympic National Park",
+   "agency": "National Park Service",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-calling-emergency-services.md",
+    "practical-lost-what-to-do.md",
+    "practical-signalling-and-navigation.md",
+    "practical-signalling-ground-to-air.md",
+    "practical-signalling-mirror-whistle-light.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.nps.gov/olym/planyourvisit/wilderness-sanitation.htm",
+   "title": "Sanitation and Water Treatment, Olympic National Park",
+   "agency": "US National Park Service",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-sanitation-hygiene-with-little-water.md",
+    "practical-sanitation-latrines-and-waste-disposal.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.nps.gov/subjects/healthandsafety/upload/NPS-Outdoor-Emergency-Plan-508c.pdf",
+   "title": "Outdoor Emergency Plan (printable PDF)",
+   "agency": "National Park Service",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-lost-what-to-do.md",
+    "practical-signalling-mirror-whistle-light.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.nps.gov/yose/planyourvisit/hikingsafety.htm",
+   "title": "Hiking Safety, Yosemite National Park",
+   "agency": "National Park Service",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-signalling-and-navigation.md",
+    "practical-signalling-mirror-whistle-light.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.nps.gov/yose/planyourvisit/wilderness_safety.htm",
+   "title": "Wilderness Safety, Yosemite National Park",
+   "agency": "National Park Service",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-signalling-mirror-whistle-light.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.oregon.gov/oem/Documents/B2WR-Activities-19-21-EN.pdf",
+   "title": "Be 2 Weeks Ready, Activities 19–21 (Activity 20: Prepare a two-bucket toilet)",
+   "agency": "Oregon Department of Emergency Management (United States)",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-sanitation-emergency-toilets.md"
+   ],
+   "licence": "No reuse licence confirmed; cited for facts only"
+  },
+  {
+   "url": "https://www.oregon.gov/oem/Documents/B2WR-Unit-5-Module-EN.pdf",
+   "title": "Be 2 Weeks Ready, Unit 5 module",
+   "agency": "Oregon Department of Emergency Management (United States)",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-sanitation-emergency-toilets.md"
+   ],
+   "licence": "No reuse licence confirmed; cited for facts only"
+  },
+  {
+   "url": "https://www.osha.gov/etools/powered-industrial-trucks/types-fundamentals/power-sources/electrical",
+   "title": "Powered Industrial Trucks eTool: Power Sources, Electric (battery charging hazards)",
+   "agency": "Occupational Safety and Health Administration (OSHA), United States",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-offgrid-power-battery-safety.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.osha.gov/heat-exposure/illness-first-aid",
+   "title": "Heat-Related Illnesses and First Aid",
+   "agency": "Occupational Safety and Health Administration (OSHA), US Department of Labor",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-heat-illness.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.radionacional.com.ar/",
+   "title": "Radio Nacional home page (station list and \"AM 870\")",
+   "agency": "Radio Nacional, Radio y Televisión Argentina S.E",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-emergency-radio-receiving-alerts.md"
+   ],
+   "licence": "No reuse licence confirmed; cited for facts only"
+  },
+  {
+   "url": "https://www.ready.gov/alerts",
+   "title": "Emergency Alerts",
+   "agency": "Ready.gov, FEMA (United States)",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-emergency-radio-receiving-alerts.md",
+    "prep-family-communication-plan.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ready.gov/coping-disaster",
+   "title": "Coping with Disaster",
+   "agency": "Ready.gov / FEMA",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-children-coping-after-disaster.md",
+    "practical-mental-health-and-coping.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ready.gov/disability",
+   "title": "People with Disabilities",
+   "agency": "Ready.gov / FEMA",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-people-with-disabilities-emergency-kit.md",
+    "practical-people-with-disabilities-in-emergencies.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ready.gov/earthquakes",
+   "title": "Earthquakes",
+   "agency": "Ready.gov (FEMA / US Department of Homeland Security)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-earthquake.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ready.gov/floods",
+   "title": "Floods",
+   "agency": "Ready.gov (FEMA / US Department of Homeland Security)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-flood.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ready.gov/food",
+   "title": "Food",
+   "agency": "Ready.gov (FEMA / US Department of Homeland Security)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-food-safety-after-flood-or-outage.md",
+    "practical-sanitation-and-waste.md",
+    "prep-food-storage.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ready.gov/get-tech-ready",
+   "title": "Get Tech Ready",
+   "agency": "Ready.gov / FEMA",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-calling-emergency-services.md",
+    "practical-emergency-numbers.md",
+    "practical-offgrid-power-battery-safety.md",
+    "practical-offgrid-power-laptop-and-phone.md",
+    "prep-emergency-kit.md",
+    "prep-family-communication-plan.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ready.gov/hazmat",
+   "title": "Chemicals and Hazardous Materials Incidents",
+   "agency": "Ready.gov (FEMA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-chemical-emergency-shelter-in-place.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ready.gov/heat",
+   "title": "Extreme Heat",
+   "agency": "Ready.gov (FEMA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-heat-illness.md",
+    "hazard-extreme-heat.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ready.gov/home-fires",
+   "title": "Home Fires",
+   "agency": "Ready.gov (FEMA / US Department of Homeland Security)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-generators-stoves-candles.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ready.gov/hurricanes",
+   "title": "Hurricanes",
+   "agency": "Ready.gov (FEMA / US Department of Homeland Security)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-hurricane-tropical-storm.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ready.gov/kids/family-emergency-planning/build-a-kit",
+   "title": "Build a Kit (Ready Kids)",
+   "agency": "Ready.gov / FEMA",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-children-in-emergencies.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ready.gov/kids/helping-children-cope",
+   "title": "Helping Children Cope",
+   "agency": "Ready.gov / FEMA",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-children-coping-after-disaster.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ready.gov/kids/make-a-plan",
+   "title": "Make a Plan (Ready Kids)",
+   "agency": "Ready.gov / FEMA",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-calling-emergency-services.md",
+    "practical-children-in-emergencies.md",
+    "practical-emergency-numbers.md",
+    "prep-family-communication-plan.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ready.gov/kit",
+   "title": "Build A Kit",
+   "agency": "Ready.gov, FEMA (United States)",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-emergency-radio-receiving-alerts.md",
+    "practical-sanitation-and-waste.md",
+    "prep-emergency-kit.md",
+    "prep-food-storage.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ready.gov/landslides-debris-flow",
+   "title": "Landslides & Debris Flow",
+   "agency": "Ready.gov (FEMA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-landslide.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ready.gov/older-adults",
+   "title": "Older Adults",
+   "agency": "Ready.gov / FEMA",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-older-adults-in-emergencies.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ready.gov/pandemic",
+   "title": "Pandemics",
+   "agency": "Ready.gov (FEMA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-pandemic-infectious-disease.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ready.gov/pets",
+   "title": "Prepare Your Pets for Disasters",
+   "agency": "Ready.gov / FEMA",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-pets-in-emergencies.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ready.gov/plan",
+   "title": "Make A Plan",
+   "agency": "Ready.gov (FEMA / US Department of Homeland Security)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "prep-family-communication-plan.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ready.gov/power-outages",
+   "title": "Power Outages",
+   "agency": "Ready.gov (FEMA / US Department of Homeland Security)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-power-outage.md",
+    "practical-generators-stoves-candles.md",
+    "practical-offgrid-power-laptop-and-phone.md",
+    "practical-shelter-and-staying-warm.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ready.gov/radiation",
+   "title": "Radiation Emergencies",
+   "agency": "Ready.gov (FEMA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-nuclear-radiological-decontamination-and-potassium-iodide.md",
+    "hazard-nuclear-radiological-emergency.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ready.gov/shelter",
+   "title": "Shelter",
+   "agency": "Ready.gov (FEMA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-chemical-emergency-shelter-in-place.md",
+    "practical-shelter-and-staying-warm.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ready.gov/sites/default/files/2019.CERT_.Basic_.PM_FINAL_508c.pdf",
+   "title": "Community Emergency Response Team (CERT) Basic Training Participant Manual, Unit 3: Disaster Medical Operations Part 1 (2019)",
+   "agency": "Federal Emergency Management Agency (FEMA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-burns.md",
+    "first-aid-fractures-and-sprains.md",
+    "first-aid-severe-bleeding.md",
+    "first-aid-shock.md",
+    "first-aid-wounds-and-infection-signs.md",
+    "practical-sanitation-hygiene-with-little-water.md",
+    "practical-sanitation-latrines-and-waste-disposal.md",
+    "water-disinfecting-with-bleach-amounts-by-agency.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ready.gov/sites/default/files/2020-07/until-help-arrives-web-tutorial.pdf",
+   "title": "You Are the Help Until Help Arrives: web tutorial transcript",
+   "agency": "Federal Emergency Management Agency (FEMA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-choking-adults.md",
+    "first-aid-cpr.md",
+    "first-aid-severe-bleeding.md",
+    "first-aid-shock.md",
+    "practical-calling-emergency-services-text.md",
+    "practical-calling-emergency-services.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ready.gov/sites/default/files/2025-06/family-communication-plan_fillable-card.pdf",
+   "title": "Family Emergency Communication Plan, fillable card (FEMA P-1095)",
+   "agency": "FEMA / Ready.gov",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "prep-family-communication-plan.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ready.gov/thunderstorms-lightning",
+   "title": "Thunderstorms & Lightning",
+   "agency": "Ready.gov (FEMA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-thunderstorm-and-lightning.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ready.gov/tornadoes",
+   "title": "Tornadoes",
+   "agency": "Ready.gov (FEMA / US Department of Homeland Security)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-tornado.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ready.gov/training/steps_to_control_bleeding.pdf",
+   "title": "Steps to Control Bleeding",
+   "agency": "Federal Emergency Management Agency (FEMA) / Ready.gov",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-severe-bleeding.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ready.gov/tsunamis",
+   "title": "Tsunamis",
+   "agency": "Ready.gov (FEMA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-tsunami.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ready.gov/volcanoes",
+   "title": "Volcanoes",
+   "agency": "Ready.gov (FEMA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-volcanic-ash.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ready.gov/water",
+   "title": "Water",
+   "agency": "Ready.gov (FEMA / US Department of Homeland Security)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "prep-water-storage.md",
+    "water-disinfecting-with-bleach-amounts-by-agency.md",
+    "water-making-water-safe.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ready.gov/wildfires",
+   "title": "Wildfires",
+   "agency": "Ready.gov (FEMA / US Department of Homeland Security)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-wildfire-and-smoke.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ready.gov/winter-weather",
+   "title": "Winter Weather",
+   "agency": "Ready.gov (FEMA / US Department of Homeland Security)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-winter-storm-and-extreme-cold.md",
+    "practical-shelter-and-staying-warm.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.rtve.es/radio/frecuencias-rne/",
+   "title": "Mapa de frecuencias en las que se emite RNE en España",
+   "agency": "Radio Nacional de España, RTVE",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-emergency-radio-receiving-alerts.md"
+   ],
+   "licence": "No reuse licence confirmed; cited for facts only"
+  },
+  {
+   "url": "https://www.sernageomin.cl/chile-estrena-nueva-escala-numerica-de-0-a-5-para-informar-la-actividad-volcanica/",
+   "title": "Chile estrena nueva escala numérica de 0 a 5 para informar la actividad volcánica (28 October 2026)",
+   "agency": "Servicio Nacional de Geología y Minería (SERNAGEOMIN), Chile",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "regional-latin-america-sudestada-huaicos-volcano-alert-levels.md"
+   ],
+   "licence": "No reuse licence confirmed; cited for facts only"
+  },
+  {
+   "url": "https://www.subtel.gob.cl/sae/",
+   "title": "Sistema de Alerta de Emergencias (SAE)",
+   "agency": "Subsecretaría de Telecomunicaciones (SUBTEL), Chile",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-emergency-radio-receiving-alerts.md",
+    "practical-emergency-radio-two-way.md"
+   ],
+   "licence": "No reuse licence confirmed; cited for facts only"
+  },
+  {
+   "url": "https://www.usa.gov/emergency-assistance-abroad",
+   "title": "How to get emergency assistance if you are in a foreign country",
+   "agency": "USAGov",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-emergency-numbers.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.uscgboating.org/assets/1/AssetManager/Boaters-Guide-to-Federal-Requirements-for-Receational-Boats-20231108.pdf",
+   "title": "A Boater's Guide to the Federal Requirements for Recreational Boats",
+   "agency": "US Coast Guard, Boating Safety Division",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-emergency-numbers.md",
+    "practical-signalling-distress-equipment-on-water.md",
+    "practical-signalling-distress-on-water.md"
+   ],
+   "licence": "see the file's Sources entry"
+  },
+  {
+   "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/batteries/",
+   "title": "Battery Fire Safety",
+   "agency": "US Fire Administration, FEMA (United States)",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-offgrid-power-battery-safety.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/candle/",
+   "title": "Candle Fire Safety",
+   "agency": "US Fire Administration (FEMA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-generators-stoves-candles.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/cooking/",
+   "title": "Cooking Fire Safety",
+   "agency": "US Fire Administration (FEMA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-generators-stoves-candles.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating/",
+   "title": "Heating Fire Safety",
+   "agency": "US Fire Administration (FEMA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-generators-stoves-candles.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.usfa.fema.gov/wui/outreach/",
+   "title": "Wildfire outreach materials",
+   "agency": "US Fire Administration (FEMA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-wildfire-and-smoke.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.usgs.gov/faqs/what-declination",
+   "title": "What is declination?",
+   "agency": "US Geological Survey",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-navigation-map-and-compass.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.usgs.gov/faqs/what-should-i-do-during-earthquake",
+   "title": "What should I do DURING an earthquake?",
+   "agency": "US Geological Survey (USGS)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-earthquake.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.usgs.gov/programs/landslide-hazards/landslide-preparedness",
+   "title": "Landslide Preparedness",
+   "agency": "U.S. Geological Survey (USGS), Landslide Hazards Program",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-landslide.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.weather.gov/nwr/nwr_receivers",
+   "title": "NWR Receivers",
+   "agency": "National Weather Service, NOAA (United States)",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-emergency-radio-receiving-alerts.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.weather.gov/safety/cold-during",
+   "title": "During Extremely Cold Weather",
+   "agency": "National Weather Service (NOAA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-hypothermia-and-frostbite.md",
+    "hazard-winter-storm-and-extreme-cold.md",
+    "practical-generators-stoves-candles.md",
+    "practical-shelter-and-staying-warm.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.weather.gov/safety/cold-wind-chill-chart",
+   "title": "Understanding Wind Chill",
+   "agency": "National Weather Service (NOAA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-winter-storm-and-extreme-cold.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.weather.gov/safety/flood-turn-around-dont-drown",
+   "title": "Turn Around Don't Drown",
+   "agency": "National Weather Service (NOAA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-flood.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.weather.gov/safety/flood-watch-warning",
+   "title": "Flood Warning VS. Watch",
+   "agency": "National Weather Service (NOAA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-flood.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.weather.gov/safety/heat",
+   "title": "Heat Safety Tips and Resources",
+   "agency": "National Weather Service (NOAA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-extreme-heat.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.weather.gov/safety/heat-during",
+   "title": "During a Heat Wave",
+   "agency": "National Weather Service (NOAA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-extreme-heat.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.weather.gov/safety/heat-illness",
+   "title": "Heat Cramps, Exhaustion, Stroke",
+   "agency": "National Weather Service (NOAA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "first-aid-heat-cramps-fainting-rash.md",
+    "first-aid-heat-illness.md",
+    "hazard-extreme-heat.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.weather.gov/safety/heat-ww",
+   "title": "Understanding Heat Alerts",
+   "agency": "National Weather Service (NOAA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-extreme-heat.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.weather.gov/safety/hurricane",
+   "title": "Hurricane Safety Tips and Resources",
+   "agency": "National Weather Service (NOAA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-hurricane-tropical-storm.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.weather.gov/safety/hurricane-ww",
+   "title": "Hurricane and Tropical Storm Watches, Warnings, Advisories and Outlooks",
+   "agency": "National Weather Service (NOAA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-hurricane-tropical-storm.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.weather.gov/safety/lightning-indoors",
+   "title": "Lightning Indoors",
+   "agency": "NOAA National Weather Service",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-thunderstorm-and-lightning.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.weather.gov/safety/lightning-outdoors",
+   "title": "When a Safe Building or Vehicle is Nearby (lightning safety outdoors)",
+   "agency": "NOAA National Weather Service",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-thunderstorm-and-lightning.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.weather.gov/safety/thunderstorm-ww",
+   "title": "Understand Severe Weather Alerts",
+   "agency": "NOAA National Weather Service",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-thunderstorm-and-lightning.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.weather.gov/safety/tornado",
+   "title": "Tornado Safety",
+   "agency": "National Weather Service (NOAA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-tornado.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.weather.gov/safety/tornado-during",
+   "title": "What to do During a Tornado",
+   "agency": "National Weather Service (NOAA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-tornado.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.weather.gov/safety/tornado-ww",
+   "title": "Understand Tornado Alerts",
+   "agency": "National Weather Service (NOAA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-tornado.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.weather.gov/safety/tsunami-after",
+   "title": "After a Tsunami",
+   "agency": "NOAA National Weather Service",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-tsunami.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.weather.gov/safety/tsunami-alerts",
+   "title": "Understanding Tsunami Alerts",
+   "agency": "NOAA National Weather Service",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-tsunami.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.weather.gov/safety/tsunami-before",
+   "title": "Before a Tsunami",
+   "agency": "NOAA National Weather Service",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-tsunami.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.weather.gov/safety/tsunami-during",
+   "title": "During a Tsunami",
+   "agency": "NOAA National Weather Service",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-tsunami.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.weather.gov/safety/winter-during",
+   "title": "Winter Weather Safety: During",
+   "agency": "National Weather Service, NOAA (United States)",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-offgrid-power-battery-safety.md",
+    "practical-shelter-and-staying-warm.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.weather.gov/safety/winter-ww",
+   "title": "Winter Weather Warnings, Watches and Advisories",
+   "agency": "National Weather Service (NOAA)",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "hazard-winter-storm-and-extreme-cold.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.wremo.nz/get-ready/home-ready/emergency-toilets",
+   "title": "Emergency toilets",
+   "agency": "Wellington Region Emergency Management Office (WREMO), New Zealand",
+   "retrieved": "2026-11-15",
+   "usedIn": [
+    "practical-sanitation-emergency-toilets.md"
+   ],
+   "licence": "Creative Commons Attribution 4.0 (WREMO)"
+  },
+  {
+   "url": "https://wwwnc.cdc.gov/travel/page/getting-health-care-abroad",
+   "title": "Getting Health Care During Travel",
+   "agency": "CDC Travelers' Health",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-emergency-numbers.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://wwwnc.cdc.gov/travel/page/survival-guide",
+   "title": "Survival Guide to Safe and Healthy Travel",
+   "agency": "CDC Travelers' Health",
+   "retrieved": "2026-11-14",
+   "usedIn": [
+    "practical-emergency-numbers.md"
+   ],
+   "licence": "US public domain"
+  },
+  {
+   "url": "https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf",
+   "title": "International First Aid, Resuscitation and Education Guidelines 2020, section \"Allergic reaction and anaphylaxis\"",
+   "agency": "International Federation of Red Cross and Red Crescent Societies (IFRC)",
+   "retrieved": "2026-11-16",
+   "usedIn": [
+    "first-aid-allergic-reaction-anaphylaxis.md",
+    "first-aid-burns.md",
+    "first-aid-dehydration-and-oral-rehydration.md",
+    "first-aid-fractures-and-sprains.md",
+    "first-aid-heat-illness.md",
+    "first-aid-hypothermia-and-frostbite.md",
+    "first-aid-oral-rehydration-solution-home-made.md"
+   ],
+   "licence": "Cited for facts only (added in the 16 Nov 2026 review)"
+  },
+  {
+   "url": "https://costr.ilcor.org/document/duration-of-cooling-with-water-for-thermal-burns-as-a-first-aid-intervention-fa-770-systematic-review",
+   "title": "Duration of cooling with water for thermal burns as a first aid intervention (FA 770), systematic review and treatment recommendation (2021)",
+   "agency": "International Liaison Committee on Resuscitation (ILCOR)",
+   "retrieved": "2026-11-16",
+   "usedIn": [
+    "first-aid-burns.md"
+   ],
+   "licence": "Cited for facts only (added in the 16 Nov 2026 review)"
+  },
+  {
+   "url": "https://www.resus.org.uk/library/2025-resuscitation-guidelines/first-aid-guidelines",
+   "title": "First aid guidelines, 2025 Resuscitation Guidelines (published 27 October 2025)",
+   "agency": "Resuscitation Council UK",
+   "retrieved": "2026-11-16",
+   "usedIn": [
+    "first-aid-choking-adults.md",
+    "first-aid-severe-bleeding.md",
+    "first-aid-stroke-and-heart-attack-signs.md"
+   ],
+   "licence": "Cited for facts only (added in the 16 Nov 2026 review)"
+  },
+  {
+   "url": "https://www.resus.org.uk/library/2025-resuscitation-guidelines/paediatric-basic-life-support-guidelines",
+   "title": "Paediatric basic life support guidelines, 2025 Resuscitation Guidelines (published 27 October 2025)",
+   "agency": "Resuscitation Council UK",
+   "retrieved": "2026-11-16",
+   "usedIn": [
+    "first-aid-choking.md",
+    "first-aid-cpr-children-and-infants.md",
+    "first-aid-cpr.md"
+   ],
+   "licence": "Cited for facts only (added in the 16 Nov 2026 review)"
+  },
+  {
+   "url": "https://www.resus.org.uk/library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines",
+   "title": "Adult basic life support guidelines, 2025 Resuscitation Guidelines (published 27 October 2025)",
+   "agency": "Resuscitation Council UK",
+   "retrieved": "2026-11-16",
+   "usedIn": [
+    "first-aid-cpr.md"
+   ],
+   "licence": "Cited for facts only (added in the 16 Nov 2026 review)"
+  },
+  {
+   "url": "https://www.poison.org/first-aid-for-poisonings",
+   "title": "First Aid for Poisonings",
+   "agency": "America's Poison Centers / National Capital Poison Center (poison.org)",
+   "retrieved": "2026-11-16",
+   "usedIn": [
+    "first-aid-poisoning.md"
+   ],
+   "licence": "Cited for facts only (added in the 16 Nov 2026 review)"
+  },
+  {
+   "url": "https://www.poison.org/articles/activated-charcoal",
+   "title": "Activated Charcoal",
+   "agency": "National Capital Poison Center (poison.org)",
+   "retrieved": "2026-11-16",
+   "usedIn": [
+    "first-aid-poisoning.md"
+   ],
+   "licence": "Cited for facts only (added in the 16 Nov 2026 review)"
+  },
+  {
+   "url": "https://www.who.int/news-room/questions-and-answers/item/use-of-potassium-iodine-for-thyroid-protection-during-nuclear-or-radiological-emergencies",
+   "title": "Use of potassium iodide for thyroid protection during nuclear or radiological emergencies (Questions and answers, 8 July 2025)",
+   "agency": "World Health Organization (WHO)",
+   "retrieved": "2026-11-16",
+   "usedIn": [
+    "hazard-nuclear-radiological-potassium-iodide.md"
+   ],
+   "licence": "Cited for facts only (added in the 16 Nov 2026 review)"
+  },
+  {
+   "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines",
+   "title": "Adult basic life support guidelines (2025 Resuscitation Guidelines, published 27 October 2025)",
+   "agency": "Resuscitation Council UK",
+   "retrieved": "2026-11-16",
+   "usedIn": [
+    "hazard-thunderstorm-and-lightning.md"
+   ],
+   "licence": "Cited for facts only (added in the 16 Nov 2026 review)"
+  },
+  {
+   "url": "https://www.ivhhn.org/ash-protection",
+   "title": "Protection from breathing volcanic ash (page last updated 23 August 2018) and Preparedness for ashfall",
+   "agency": "International Volcanic Health Hazard Network (IVHHN)",
+   "retrieved": "2026-11-16",
+   "usedIn": [
+    "hazard-volcanic-ash.md"
+   ],
+   "licence": "Cited for facts only (added in the 16 Nov 2026 review)"
+  },
+  {
+   "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-01/title-47.xml?section=9.10",
+   "title": "47 CFR 9.10, 911 Service, paragraph (q) Text-to-911 requirements",
+   "agency": "Federal Communications Commission, in the Electronic Code of Federal Regulations (eCFR)",
+   "retrieved": "2026-11-16",
+   "usedIn": [
+    "practical-calling-emergency-services-text.md",
+    "practical-calling-emergency-services.md"
+   ],
+   "licence": "Cited for facts only (added in the 16 Nov 2026 review)"
+  },
+  {
+   "url": "https://www.gov.uk/government/publications/ethiopia-information-for-survivors-of-rape-and-sexual-assault/ethiopia-information-for-survivors-of-rape-and-sexual-assault",
+   "title": "Ethiopia: information for survivors of rape and sexual assault (updated 16 December 2025)",
+   "agency": "Foreign, Commonwealth & Development Office (FCDO), GOV.UK",
+   "retrieved": "2026-11-16",
+   "usedIn": [
+    "practical-emergency-numbers-africa-central-east-south.md"
+   ],
+   "licence": "Cited for facts only (added in the 16 Nov 2026 review)"
+  },
+  {
+   "url": "https://minseg.gob.pa/wp-content/uploads/2025/01/SUME.pdf",
+   "title": "Informe de gestión ejecutivo de 2024 y proyectos más importantes para el 2025 (SUME 911)",
+   "agency": "Ministerio de Seguridad Pública, Panamá",
+   "retrieved": "2026-11-16",
+   "usedIn": [
+    "practical-emergency-numbers-americas.md"
+   ],
+   "licence": "Cited for facts only (added in the 16 Nov 2026 review)"
+  },
+  {
+   "url": "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+   "title": "Mental health in emergencies (fact sheet)",
+   "agency": "World Health Organization (WHO)",
+   "retrieved": "2026-11-16",
+   "usedIn": [
+    "practical-mental-health-and-coping.md"
+   ],
+   "licence": "Cited for facts only (added in the 16 Nov 2026 review)"
+  },
+  {
+   "url": "https://wash.ifrc.org/wp-content/uploads/2025/06/20190111-Latrines-en-situation-durgence-final-LAR.pdf",
+   "title": "Excreta Disposal Management During Emergency: Guidelines and Facilities Set Up for the ERU – WASH (January 2019), section \"Reminders about Sphere standards\"",
+   "agency": "International Federation of Red Cross and Red Crescent Societies (IFRC)",
+   "retrieved": "2026-11-16",
+   "usedIn": [
+    "practical-sanitation-latrines-and-waste-disposal.md"
+   ],
+   "licence": "Cited for facts only (added in the 16 Nov 2026 review)"
+  },
+  {
+   "url": "https://enacom.gob.ar/institucional/avanza-la-implementacion-del-sistema-nacional-de-alerta-temprana-alertar_n4846",
+   "title": "Avanza la implementación del Sistema Nacional de Alerta Temprana AlertAR (13 July 2026), and the ENACOM institutional news list",
+   "agency": "Ente Nacional de Comunicaciones (ENACOM)",
+   "retrieved": "2026-11-16",
+   "usedIn": [
+    "regional-argentina-agencies-and-alert-system.md"
+   ],
+   "licence": "Cited for facts only (added in the 16 Nov 2026 review)"
+  },
+  {
+   "url": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue",
+   "title": "Dengue and severe dengue (fact sheet, 2025-08-21)",
+   "agency": "World Health Organization (WHO)",
+   "retrieved": "2026-11-16",
+   "usedIn": [
+    "regional-dengue-zika-chikungunya.md"
+   ],
+   "licence": "Cited for facts only (added in the 16 Nov 2026 review)"
+  },
+  {
+   "url": "https://www.who.int/teams/control-of-neglected-tropical-diseases/snakebite-envenoming/treatment",
+   "title": "Snakebite envenoming: treatment and rehabilitation (Box 1, \"First aid for snakebites\")",
+   "agency": "World Health Organization (WHO)",
+   "retrieved": "2026-11-16",
+   "usedIn": [
+    "regional-snake-bites.md"
+   ],
+   "licence": "Cited for facts only (added in the 16 Nov 2026 review)"
+  },
+  {
+   "url": "https://www.paho.org/en/news/19-9-2024-americas-region-records-more-57000-snake-bites-each-year-causing-severe-consequences",
+   "title": "The Americas region records more than 57,000 snake bites each year, causing severe consequences for the victims (news release, 2024-09-19)",
+   "agency": "Pan American Health Organization (PAHO/WHO)",
+   "retrieved": "2026-11-16",
+   "usedIn": [
+    "regional-snake-bites.md"
+   ],
+   "licence": "Cited for facts only (added in the 16 Nov 2026 review)"
+  }
+ ],
+ "files": [
+  {
+   "path": "first-aid-allergic-reaction-anaphylaxis.md",
+   "title": "First aid for severe allergic reaction (anaphylaxis)",
+   "words": 1173
+  },
+  {
+   "path": "first-aid-burns.md",
+   "title": "First aid: burns",
+   "words": 1270
+  },
+  {
+   "path": "first-aid-carbon-monoxide-poisoning.md",
+   "title": "First aid for carbon monoxide poisoning",
+   "words": 1105
+  },
+  {
+   "path": "first-aid-choking-adults.md",
+   "title": "First aid: choking in adults",
+   "words": 1277
+  },
+  {
+   "path": "first-aid-choking.md",
+   "title": "First aid: choking",
+   "words": 1389
+  },
+  {
+   "path": "first-aid-cpr-children-and-infants.md",
+   "title": "First aid: CPR for children and babies",
+   "words": 1517
+  },
+  {
+   "path": "first-aid-cpr.md",
+   "title": "First aid: CPR (cardiopulmonary resuscitation)",
+   "words": 1027
+  },
+  {
+   "path": "first-aid-dehydration-and-oral-rehydration.md",
+   "title": "First aid for dehydration and oral rehydration",
+   "words": 1156
+  },
+  {
+   "path": "first-aid-fractures-and-sprains.md",
+   "title": "First aid: fractures, dislocations, sprains and strains",
+   "words": 1059
+  },
+  {
+   "path": "first-aid-heat-cramps-fainting-rash.md",
+   "title": "First aid for heat cramps, heat fainting, heat rash and heat-related muscle breakdown",
+   "words": 587
+  },
+  {
+   "path": "first-aid-heat-illness.md",
+   "title": "First aid for heat illness: heat stroke and heat exhaustion",
+   "words": 1281
+  },
+  {
+   "path": "first-aid-hypothermia-and-frostbite.md",
+   "title": "First aid for hypothermia and frostbite",
+   "words": 1164
+  },
+  {
+   "path": "first-aid-oral-rehydration-solution-home-made.md",
+   "title": "Home-made oral rehydration solution (ORS): official recipes from the United Kingdom and Canada",
+   "words": 819
+  },
+  {
+   "path": "first-aid-poisoning.md",
+   "title": "First aid for poisoning",
+   "words": 1272
+  },
+  {
+   "path": "first-aid-seizures.md",
+   "title": "First aid: seizures",
+   "words": 842
+  },
+  {
+   "path": "first-aid-severe-bleeding.md",
+   "title": "First aid: severe bleeding",
+   "words": 1269
+  },
+  {
+   "path": "first-aid-shock.md",
+   "title": "First aid: shock",
+   "words": 950
+  },
+  {
+   "path": "first-aid-stroke-and-heart-attack-signs.md",
+   "title": "First aid: signs of stroke and heart attack",
+   "words": 1289
+  },
+  {
+   "path": "first-aid-wounds-and-infection-signs.md",
+   "title": "First aid: wounds and signs of infection",
+   "words": 868
+  },
+  {
+   "path": "hazard-chemical-emergency-shelter-in-place.md",
+   "title": "Chemical emergency: getting away, sheltering in place and decontamination",
+   "words": 1193
+  },
+  {
+   "path": "hazard-earthquake.md",
+   "title": "Earthquake: what to do before, during and after",
+   "words": 1182
+  },
+  {
+   "path": "hazard-extreme-heat.md",
+   "title": "Extreme heat and heat waves: what to do before and during",
+   "words": 1244
+  },
+  {
+   "path": "hazard-flood.md",
+   "title": "Flood and flash flood: what to do before, during and after",
+   "words": 1183
+  },
+  {
+   "path": "hazard-hurricane-tropical-storm.md",
+   "title": "Hurricane and tropical storm: what to do before, during and after",
+   "words": 1236
+  },
+  {
+   "path": "hazard-landslide.md",
+   "title": "Landslide and debris flow (mudslide): what to do before, during and after",
+   "words": 1196
+  },
+  {
+   "path": "hazard-nuclear-radiological-decontamination-and-potassium-iodide.md",
+   "title": "Nuclear or radiological emergency: decontamination, safe food and water, potassium iodide (KI)",
+   "words": 968
+  },
+  {
+   "path": "hazard-nuclear-radiological-emergency.md",
+   "title": "Nuclear or radiological emergency: get inside, stay inside, stay tuned",
+   "words": 847
+  },
+  {
+   "path": "hazard-nuclear-radiological-potassium-iodide.md",
+   "title": "Nuclear or radiological emergency: potassium iodide (KI) — what it is for and who decides",
+   "words": 813
+  },
+  {
+   "path": "hazard-pandemic-hand-hygiene-and-cleaning.md",
+   "title": "Pandemic and infectious disease outbreak: handwashing, hand sanitizer, covering coughs and home cleaning",
+   "words": 771
+  },
+  {
+   "path": "hazard-pandemic-infectious-disease.md",
+   "title": "Pandemic and infectious disease outbreak: preparing, main actions and staying home when sick",
+   "words": 885
+  },
+  {
+   "path": "hazard-power-outage.md",
+   "title": "Power outage: what to do before, during and after",
+   "words": 1241
+  },
+  {
+   "path": "hazard-thunderstorm-and-lightning.md",
+   "title": "Thunderstorms and lightning: what to do before, during and after",
+   "words": 1249
+  },
+  {
+   "path": "hazard-tornado.md",
+   "title": "Tornado: what to do before, during and after",
+   "words": 1243
+  },
+  {
+   "path": "hazard-tsunami.md",
+   "title": "Tsunami: what to do before, during and after",
+   "words": 1218
+  },
+  {
+   "path": "hazard-volcanic-ash.md",
+   "title": "Volcanic eruption and ashfall: what to do before, during and after",
+   "words": 1160
+  },
+  {
+   "path": "hazard-wildfire-and-smoke.md",
+   "title": "Wildfire and wildfire smoke: what to do before, during and after",
+   "words": 1195
+  },
+  {
+   "path": "hazard-winter-storm-and-extreme-cold.md",
+   "title": "Winter storm and extreme cold: what to do before, during and after",
+   "words": 1199
+  },
+  {
+   "path": "practical-calling-emergency-services-text.md",
+   "title": "Texting emergency services when you cannot call: text-to-911, emergencySMS and other countries",
+   "words": 741
+  },
+  {
+   "path": "practical-calling-emergency-services.md",
+   "title": "Calling emergency services: what to say, and texting when you cannot call",
+   "words": 1110
+  },
+  {
+   "path": "practical-children-coping-after-disaster.md",
+   "title": "Helping children cope after a disaster",
+   "words": 538
+  },
+  {
+   "path": "practical-children-in-emergencies.md",
+   "title": "Children in emergencies",
+   "words": 1140
+  },
+  {
+   "path": "practical-emergency-numbers-africa-central-east-south.md",
+   "title": "Emergency telephone numbers: Central, East and Southern Africa",
+   "words": 1332
+  },
+  {
+   "path": "practical-emergency-numbers-africa-north-west.md",
+   "title": "Emergency telephone numbers: North and West Africa",
+   "words": 998
+  },
+  {
+   "path": "practical-emergency-numbers-americas.md",
+   "title": "Emergency telephone numbers: the Americas",
+   "words": 1561
+  },
+  {
+   "path": "practical-emergency-numbers-asia-pacific.md",
+   "title": "Emergency telephone numbers: Asia and the Pacific",
+   "words": 1602
+  },
+  {
+   "path": "practical-emergency-numbers-europe.md",
+   "title": "Emergency telephone numbers: Europe",
+   "words": 1441
+  },
+  {
+   "path": "practical-emergency-numbers-middle-east.md",
+   "title": "Emergency telephone numbers: the Middle East",
+   "words": 629
+  },
+  {
+   "path": "practical-emergency-numbers.md",
+   "title": "Emergency numbers: overview and how they work",
+   "words": 1196
+  },
+  {
+   "path": "practical-emergency-radio-receiving-alerts.md",
+   "title": "Emergency radio: receiving official warnings without internet",
+   "words": 1580
+  },
+  {
+   "path": "practical-emergency-radio-two-way.md",
+   "title": "Emergency radio: two-way radios, CB, marine VHF channel 16 and amateur radio",
+   "words": 1045
+  },
+  {
+   "path": "practical-food-keep-or-discard-after-outage.md",
+   "title": "Refrigerated and frozen food after a power outage: keep or discard",
+   "words": 1275
+  },
+  {
+   "path": "practical-food-safe-cooking-temperatures.md",
+   "title": "Safe minimum cooking temperatures: United States, Canada and United Kingdom",
+   "words": 1114
+  },
+  {
+   "path": "practical-food-safety-after-flood-or-outage.md",
+   "title": "Food safety after a flood or power outage",
+   "words": 1323
+  },
+  {
+   "path": "practical-generators-stoves-candles.md",
+   "title": "Safe use of generators, stoves, heaters and candles during a power outage",
+   "words": 1292
+  },
+  {
+   "path": "practical-lost-what-to-do.md",
+   "title": "Lost outdoors: what to do",
+   "words": 1210
+  },
+  {
+   "path": "practical-mental-health-and-coping.md",
+   "title": "Mental health and coping after a disaster",
+   "words": 1187
+  },
+  {
+   "path": "practical-navigation-direction-at-night-stars-and-moon.md",
+   "title": "Finding direction at night and from natural signs: Southern Cross, North Star, moon",
+   "words": 1149
+  },
+  {
+   "path": "practical-navigation-direction-from-sun-and-shadows.md",
+   "title": "Finding direction from the sun and shadows (both hemispheres)",
+   "words": 944
+  },
+  {
+   "path": "practical-navigation-direction-with-a-watch.md",
+   "title": "Finding direction with a watch and the sun (Northern and Southern Hemisphere)",
+   "words": 574
+  },
+  {
+   "path": "practical-navigation-distance-and-terrain.md",
+   "title": "Measuring distance and reading terrain on a map",
+   "words": 591
+  },
+  {
+   "path": "practical-navigation-map-and-compass.md",
+   "title": "Basic map and compass use",
+   "words": 1108
+  },
+  {
+   "path": "practical-navigation-route-finding-techniques.md",
+   "title": "Route finding on foot: holding a bearing, aiming off, handrails and pacing",
+   "words": 977
+  },
+  {
+   "path": "practical-navigation-without-a-compass.md",
+   "title": "Finding direction without a compass",
+   "words": 1006
+  },
+  {
+   "path": "practical-offgrid-power-12v-system.md",
+   "title": "Off-grid power: 12 V battery and solar basics",
+   "words": 1426
+  },
+  {
+   "path": "practical-offgrid-power-battery-safety.md",
+   "title": "Off-grid power: battery safety and car batteries",
+   "words": 667
+  },
+  {
+   "path": "practical-offgrid-power-laptop-and-phone.md",
+   "title": "Off-grid power: keeping a phone and laptop running",
+   "words": 1244
+  },
+  {
+   "path": "practical-older-adults-in-emergencies.md",
+   "title": "Older adults in emergencies",
+   "words": 1143
+  },
+  {
+   "path": "practical-people-with-disabilities-emergency-kit.md",
+   "title": "Emergency kit additions for people with disabilities",
+   "words": 793
+  },
+  {
+   "path": "practical-people-with-disabilities-in-emergencies.md",
+   "title": "People with disabilities in emergencies",
+   "words": 840
+  },
+  {
+   "path": "practical-pets-health-and-after-disaster.md",
+   "title": "Pets in shelters and after a disaster: hygiene, bites and lost pets",
+   "words": 758
+  },
+  {
+   "path": "practical-pets-in-emergencies.md",
+   "title": "Pets in emergencies",
+   "words": 870
+  },
+  {
+   "path": "practical-sanitation-and-waste.md",
+   "title": "Sanitation and hygiene without normal services",
+   "words": 1075
+  },
+  {
+   "path": "practical-sanitation-emergency-toilets.md",
+   "title": "Emergency toilets when you cannot flush",
+   "words": 1880
+  },
+  {
+   "path": "practical-sanitation-hygiene-with-little-water.md",
+   "title": "Hygiene with very little water in a long outage",
+   "words": 1296
+  },
+  {
+   "path": "practical-sanitation-latrines-and-waste-disposal.md",
+   "title": "Latrines and burying human waste in a long emergency",
+   "words": 1339
+  },
+  {
+   "path": "practical-shelter-and-staying-warm.md",
+   "title": "Shelter and staying warm in an emergency",
+   "words": 1265
+  },
+  {
+   "path": "practical-signalling-and-navigation.md",
+   "title": "Signalling for help and not getting lost on land",
+   "words": 1310
+  },
+  {
+   "path": "practical-signalling-body-signals-to-aircraft.md",
+   "title": "Body signals to aircraft and the US Army emergency ground codes",
+   "words": 1184
+  },
+  {
+   "path": "practical-signalling-distress-equipment-on-water.md",
+   "title": "Distress signal equipment, beacons and float plans for boats",
+   "words": 586
+  },
+  {
+   "path": "practical-signalling-distress-on-water.md",
+   "title": "Signalling distress on the water",
+   "words": 996
+  },
+  {
+   "path": "practical-signalling-ground-to-air.md",
+   "title": "Ground-to-air signals: symbols and how aircraft reply",
+   "words": 1066
+  },
+  {
+   "path": "practical-signalling-mirror-whistle-light.md",
+   "title": "Signalling for help with a mirror, whistle, light, fire and smoke",
+   "words": 1104
+  },
+  {
+   "path": "prep-emergency-kit.md",
+   "title": "Emergency kit and supplies",
+   "words": 890
+  },
+  {
+   "path": "prep-family-communication-plan.md",
+   "title": "Family emergency communication plan",
+   "words": 955
+  },
+  {
+   "path": "prep-food-storage.md",
+   "title": "Emergency food supply and storage",
+   "words": 903
+  },
+  {
+   "path": "prep-water-storage.md",
+   "title": "Emergency water storage",
+   "words": 1173
+  },
+  {
+   "path": "regional-argentina-agencies-and-alert-system.md",
+   "title": "Argentina: emergency agencies and the weather alert system",
+   "words": 1419
+  },
+  {
+   "path": "regional-argentina-emergency-numbers.md",
+   "title": "Argentina: emergency phone numbers",
+   "words": 1075
+  },
+  {
+   "path": "regional-argentina-gas-heaters-and-carbon-monoxide.md",
+   "title": "Argentina: gas heaters, braziers and carbon monoxide",
+   "words": 1162
+  },
+  {
+   "path": "regional-argentina-home-preparedness.md",
+   "title": "Argentina: home preparedness, emergency kit and family plan",
+   "words": 962
+  },
+  {
+   "path": "regional-argentina-weather-hazards.md",
+   "title": "Argentina: what to do in heavy rain, floods, hail, storms, strong wind, Zonda wind, heat waves, snow and polar cold",
+   "words": 1296
+  },
+  {
+   "path": "regional-chagas-basics.md",
+   "title": "Chagas disease basics in Latin America: the vinchuca bug, prevention at home, finding the insect, testing and treatment",
+   "words": 1346
+  },
+  {
+   "path": "regional-cholera-and-diarrhoeal-disease.md",
+   "title": "Cholera and diarrhoeal disease in Latin America: prevention, symptoms, rehydration and when to seek care",
+   "words": 1438
+  },
+  {
+   "path": "regional-dengue-zika-chikungunya.md",
+   "title": "Dengue, Zika and chikungunya in Latin America: prevention, symptoms and warning signs",
+   "words": 1397
+  },
+  {
+   "path": "regional-hantavirus.md",
+   "title": "Hantavirus in South America: prevention when cleaning closed buildings and camping, symptoms and when to seek care",
+   "words": 1410
+  },
+  {
+   "path": "regional-latin-america-earthquake-volcano-tsunami-aluvion-wildfire.md",
+   "title": "Argentina, Chile and Mexico: earthquakes, volcanic eruptions, tsunami, aluviones (mudflows), wildfires and tropical cyclone alerts",
+   "words": 1252
+  },
+  {
+   "path": "regional-latin-america-sudestada-huaicos-volcano-alert-levels.md",
+   "title": "Río de la Plata sudestada, huaicos in Peru, volcano alert levels (Argentina and Chile), and official flood advice from Uruguay, Peru and Colombia",
+   "words": 1825
+  },
+  {
+   "path": "regional-leptospirosis-after-floods.md",
+   "title": "Leptospirosis after floods in Latin America: exposure, prevention, symptoms and when to seek care",
+   "words": 1096
+  },
+  {
+   "path": "regional-safe-water-after-floods.md",
+   "title": "Safe water after floods in Argentina and Latin America: what the health ministries say",
+   "words": 1598
+  },
+  {
+   "path": "regional-scorpion-stings.md",
+   "title": "Scorpion stings in Argentina and Latin America: what the health ministries say",
+   "words": 1556
+  },
+  {
+   "path": "regional-snake-bites.md",
+   "title": "Snake bites in Argentina and Latin America: what the health ministries say",
+   "words": 1731
+  },
+  {
+   "path": "regional-spider-bites.md",
+   "title": "Spider bites in Argentina and Latin America: what the health authorities say",
+   "words": 1715
+  },
+  {
+   "path": "skills/offgrid-power-helper.md",
+   "title": "Off-grid power helper",
+   "words": 854
+  },
+  {
+   "path": "water-disinfecting-with-bleach-amounts-by-agency.md",
+   "title": "Disinfecting drinking water with bleach: amounts by agency",
+   "words": 1376
+  },
+  {
+   "path": "water-making-water-safe.md",
+   "title": "Making water safe to drink in an emergency",
+   "words": 1050
+  }
+ ],
+ "exclude": [
+  "VERIFICATION.md",
+  "CHANGES-round3.md"
+ ],
+ "images": "images/",
+ "disclaimer": "DISCLAIMER.md",
+ "notice": "Public information compiled from cited official sources, not reviewed by a licensed professional and not medical, electrical, legal or professional advice: verify it locally and use it at your own risk (see DISCLAIMER.md)."
+}

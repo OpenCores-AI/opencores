@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 210" width="660" height="210" role="img" aria-labelledby="t d">
+<title id="t">Argentina SMN alert levels</title>
+<desc id="d">Three colour bars: yellow, get informed; orange, get ready; red, follow official instructions, each with its meaning.</desc>
+<style>
+.i{stroke:#3a3a3a;fill:none;stroke-width:2}
+.f{fill:#3a3a3a}
+.t{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:14px}
+.s{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:11px}
+.h{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:17px;font-weight:bold}
+.b{fill:#8a8a8a;fill-opacity:.12;stroke:#3a3a3a;stroke-width:2}
+.w{stroke:#b00020;fill:none;stroke-width:2}
+.wt{fill:#b00020;font-family:Helvetica,Arial,sans-serif;font-size:12px;font-weight:bold}
+</style>
+<rect x="0" y="0" width="660" height="210" fill="#f7f7f5" rx="8"/>
+<text class="h" x="20" y="30" text-anchor="start">Argentina SMN weather alert levels</text><rect x="20" y="60" width="195" height="24" fill="#e6c200" rx="4"/><rect class="b" x="20" y="84" width="195" height="86" rx="4"/><text class="t" x="28" y="106" text-anchor="start">Yellow: get informed</text><text class="s" x="28" y="130" text-anchor="start">possible damaging phenomena;</text><text class="s" x="28" y="146" text-anchor="start">momentary disruption</text><rect x="230" y="60" width="195" height="24" fill="#e67e00" rx="4"/><rect class="b" x="230" y="84" width="195" height="86" rx="4"/><text class="t" x="238" y="106" text-anchor="start">Orange: get ready</text><text class="s" x="238" y="130" text-anchor="start">dangerous phenomena expected</text><text class="s" x="238" y="146" text-anchor="start">for life, property, environment</text><rect x="440" y="60" width="195" height="24" fill="#c40000" rx="4"/><rect class="b" x="440" y="84" width="195" height="86" rx="4"/><text class="t" x="448" y="106" text-anchor="start">Red: follow instructions</text><text class="s" x="448" y="130" text-anchor="start">exceptional phenomena expected;</text><text class="s" x="448" y="146" text-anchor="start">emergencies or disasters possible</text><text class="s" x="20" y="195" text-anchor="start">At every level: follow local authorities; note Protección Civil, firefighter and police numbers.</text>
+</svg>

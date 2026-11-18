@@ -1,0 +1,38 @@
+{
+  "name": "opencores-hive",
+  "version": "0.2.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "description": "OpenCores hive daemon: idle machines answer questions for each other with their local model.",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "opencores-hive": "src/daemon.mjs",
+    "opencores-hive-bootstrap": "bin/bootstrap.mjs"
+  },
+  "scripts": {
+    "start": "node src/daemon.mjs",
+    "bootstrap": "node bin/bootstrap.mjs",
+    "test": "node --test test/hive.test.mjs test/learn.test.mjs test/maintainer.test.mjs test/config.test.mjs test/limits.test.mjs"
+  },
+  "dependencies": {
+    "@chainsafe/libp2p-noise": "17.0.0",
+    "@chainsafe/libp2p-yamux": "8.0.1",
+    "@libp2p/autonat": "3.0.32",
+    "@libp2p/circuit-relay-v2": "4.2.17",
+    "@libp2p/crypto": "5.2.0",
+    "@libp2p/dcutr": "3.0.32",
+    "@libp2p/identify": "4.1.18",
+    "@libp2p/mdns": "12.0.36",
+    "@libp2p/peer-id": "6.0.18",
+    "@libp2p/ping": "3.1.17",
+    "@libp2p/tcp": "11.0.32",
+    "@libp2p/upnp-nat": "4.0.32",
+    "@libp2p/utils": "7.4.5",
+    "@libp2p/websockets": "10.1.25",
+    "@multiformats/multiaddr": "13.0.3",
+    "libp2p": "3.5.1"
+  }
+}

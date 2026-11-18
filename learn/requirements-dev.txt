@@ -1,0 +1,2 @@
+# Tests run with the standard library: python3 -m unittest discover -s learn/tests -t .
+# Optional: pytest, in a virtual environment inside learn/.venv (git-ignored), never globally.

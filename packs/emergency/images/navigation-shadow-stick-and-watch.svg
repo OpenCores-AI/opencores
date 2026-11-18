@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 325" width="660" height="325" role="img" aria-labelledby="t d">
+<title id="t">Shadow-tip and watch methods</title>
+<desc id="d">Left: a stick with two shadow-tip marks, first west and second east, 10 to 15 minutes apart. Right: an analogue watch with the hour hand at the sun; the line midway to 12 points south in the Northern Hemisphere.</desc>
+<style>
+.i{stroke:#3a3a3a;fill:none;stroke-width:2}
+.f{fill:#3a3a3a}
+.t{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:14px}
+.s{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:11px}
+.h{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:17px;font-weight:bold}
+.b{fill:#8a8a8a;fill-opacity:.12;stroke:#3a3a3a;stroke-width:2}
+.w{stroke:#b00020;fill:none;stroke-width:2}
+.wt{fill:#b00020;font-family:Helvetica,Arial,sans-serif;font-size:12px;font-weight:bold}
+</style>
+<rect x="0" y="0" width="660" height="325" fill="#f7f7f5" rx="8"/>
+<text class="h" x="20" y="30" text-anchor="start">Direction without a compass: shadow-tip and watch methods</text><line class="i" x1="145" y1="160" x2="145" y2="95"/><text class="s" x="152" y="105" text-anchor="start">stick</text><line class="i" x1="145" y1="160" x2="80" y2="200" stroke-dasharray="3 3"/><line class="i" x1="145" y1="160" x2="210" y2="200" stroke-dasharray="3 3"/><text class="s" x="152" y="150" text-anchor="start">shadows</text><circle class="f" cx="80" cy="200" r="5"/><circle class="f" cx="210" cy="200" r="5"/><line class="i" x1="40" y1="200" x2="250" y2="200"/><text class="s" x="80" y="222" text-anchor="middle">1st mark = W</text><text class="s" x="210" y="222" text-anchor="middle">2nd mark = E</text><line class="i" x1="275" y1="215" x2="275" y2="140"/><polyline class="i" points="278.9,148.1 275,140 271.1,148.1"/><text class="t" x="282" y="140" text-anchor="start">N</text><text class="s" x="240" y="240" text-anchor="start">W on your left: N ahead</text><text class="s" x="20" y="270" text-anchor="start">Wait 10-15 min between marks. Same in both hemispheres.</text><circle class="i" cx="470" cy="165" r="70"/><text class="s" x="470" y="111" text-anchor="middle">12</text><text class="s" x="532" y="205" text-anchor="start">hour hand</text><text class="s" x="532" y="219" text-anchor="start">to the sun</text><line class="i" x1="470" y1="165" x2="526.4" y2="185.5"/><line class="w" x1="412.7" y1="205.2" x2="527.3" y2="124.8" stroke-dasharray="5 4"/><text class="wt" x="537.1704676316973" y="117.96673221921422" text-anchor="middle">S</text><text class="wt" x="401.19122827972467" y="221.1804206534879" text-anchor="middle">N</text><text class="s" x="330" y="265" text-anchor="start">Northern Hemisphere: hour hand at the sun;</text><text class="s" x="330" y="280" text-anchor="start">south is midway between it and the 12.</text><text class="s" x="330" y="298" text-anchor="start">Southern Hemisphere: 12 at the sun; north is midway.</text><text class="wt" x="330" y="314" text-anchor="start">Approximate only (US Army, NRCan).</text>
+</svg>

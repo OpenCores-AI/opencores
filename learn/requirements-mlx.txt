@@ -1,0 +1,3 @@
+# Training on Apple Silicon (macOS 14+). Installed into the engine's own virtual environment, never globally.
+# Version to pin in phase 2 after the first real run on the 8 GB Mac.
+mlx-lm[train]

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 260" width="660" height="260" role="img" aria-labelledby="t d">
+<title id="t">Símbolos de emergencia tierra-aire</title>
+<desc id="d">Cinco símbolos acordados internacionalmente: V se necesita ayuda, X se necesita asistencia médica, N no, Y sí, y una flecha que significa avanzamos en esta dirección. Hacer paneles de al menos 6 pies (unos 1.8 m) de largo y 2 pies (unos 0.6 m) de ancho, que contrasten mucho con el suelo.</desc>
+<style>
+.i{stroke:#3a3a3a;fill:none;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.s{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:11px}
+.h{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:17px;font-weight:bold}
+.big{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:40px;font-weight:bold}
+.b{fill:#8a8a8a;fill-opacity:.12;stroke:#3a3a3a;stroke-width:2}
+</style>
+<rect x="0" y="0" width="660" height="260" fill="#f7f7f5" rx="8"/>
+<text class="h" x="20" y="30">Símbolos de emergencia tierra-aire (internacionales)</text>
+<rect class="b" x="20" y="55" width="116" height="110" rx="6"/><text class="big" x="78" y="115" text-anchor="middle">V</text><text class="s" x="78" y="150" text-anchor="middle">Se necesita ayuda</text>
+<rect class="b" x="148" y="55" width="116" height="110" rx="6"/><text class="big" x="206" y="115" text-anchor="middle">X</text><text class="s" x="206" y="143" text-anchor="middle">Se necesita</text><text class="s" x="206" y="157" text-anchor="middle">asistencia médica</text>
+<rect class="b" x="276" y="55" width="116" height="110" rx="6"/><text class="big" x="334" y="115" text-anchor="middle">N</text><text class="s" x="334" y="150" text-anchor="middle">No</text>
+<rect class="b" x="404" y="55" width="116" height="110" rx="6"/><text class="big" x="462" y="115" text-anchor="middle">Y</text><text class="s" x="462" y="150" text-anchor="middle">Sí</text>
+<rect class="b" x="532" y="55" width="116" height="110" rx="6"/>
+<line class="i" x1="555" y1="100" x2="620" y2="100"/><polyline class="i" points="605,86 622,100 605,114"/>
+<text class="s" x="590" y="143" text-anchor="middle">Avanzamos en</text><text class="s" x="590" y="157" text-anchor="middle">esta dirección</text>
+<text class="s" x="20" y="200">Símbolos: Maritime and Coastguard Agency del Reino Unido, Life Saving Signals (OACI/OMI).</text>
+<text class="s" x="20" y="218">Paneles de al menos 6 pies (unos 1.8 m) de largo y 2 pies (unos 0.6 m) de ancho; cualquier material</text>
+<text class="s" x="20" y="236">que contraste mucho con el suelo (Ejército de EE. UU., TC 3-21.60).</text>
+</svg>

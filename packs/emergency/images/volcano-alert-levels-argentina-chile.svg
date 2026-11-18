@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" width="720" height="330" role="img" aria-labelledby="t d">
+<title id="t">Volcano alert levels: Argentina and Chile</title>
+<desc id="d">Left: Argentina SEGEMAR OAVV four colour levels, green stable with monthly report, yellow change in activity with fortnightly report, orange probable major eruption with daily report, red major eruption imminent or under way with daily or hourly report. Right: Chile SERNAGEOMIN volcanic activity states since 28 October 2026, EAV 0 base state, 1 minor instability, 2 major instability, 3 minor eruption, 4 moderate eruption, 5 major eruption; SENAPRED keeps green, yellow and red territorial alerts.</desc>
+<style>
+.t{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:13px}
+.s{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:11px}
+.h{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:17px;font-weight:bold}
+.k{fill:#1a1a1a;font-family:Helvetica,Arial,sans-serif;font-size:13px;font-weight:bold}
+.o{stroke:#3a3a3a;stroke-width:1.5}
+.b{fill:#8a8a8a;fill-opacity:.12;stroke:#3a3a3a;stroke-width:1.5}
+</style>
+<rect x="0" y="0" width="720" height="330" fill="#f7f7f5" rx="8"/>
+<text class="h" x="20" y="30">Volcano alert levels</text>
+<text class="t" x="20" y="56">Argentina: SEGEMAR / OAVV (colours)</text>
+<rect class="o" x="20" y="66" width="70" height="40" fill="#d93a2b"/><text class="k" x="55" y="91" text-anchor="middle">RED</text>
+<text class="s" x="100" y="83">Major eruption imminent or under way</text><text class="s" x="100" y="98">Report daily or hourly</text>
+<rect class="o" x="20" y="112" width="70" height="40" fill="#f08c2b"/><text class="k" x="55" y="137" text-anchor="middle">ORANGE</text>
+<text class="s" x="100" y="129">Probable major eruption</text><text class="s" x="100" y="144">Report daily</text>
+<rect class="o" x="20" y="158" width="70" height="40" fill="#f2d33a"/><text class="k" x="55" y="183" text-anchor="middle">YELLOW</text>
+<text class="s" x="100" y="175">Change in activity; unstable</text><text class="s" x="100" y="190">Report every two weeks</text>
+<rect class="o" x="20" y="204" width="70" height="40" fill="#4caf50"/><text class="k" x="55" y="229" text-anchor="middle">GREEN</text>
+<text class="s" x="100" y="221">Active, stable; no immediate risk</text><text class="s" x="100" y="236">Report monthly</text>
+<text class="t" x="390" y="56">Chile: SERNAGEOMIN states (since 28 Oct 2026)</text>
+<rect class="b" x="390" y="66" width="60" height="28"/><text class="k" x="420" y="85" text-anchor="middle">EAV 5</text><text class="s" x="460" y="84">major eruption</text>
+<rect class="b" x="390" y="98" width="60" height="28"/><text class="k" x="420" y="117" text-anchor="middle">EAV 4</text><text class="s" x="460" y="116">moderate eruption</text>
+<rect class="b" x="390" y="130" width="60" height="28"/><text class="k" x="420" y="149" text-anchor="middle">EAV 3</text><text class="s" x="460" y="148">minor eruption</text>
+<rect class="b" x="390" y="162" width="60" height="28"/><text class="k" x="420" y="181" text-anchor="middle">EAV 2</text><text class="s" x="460" y="180">major instability</text>
+<rect class="b" x="390" y="194" width="60" height="28"/><text class="k" x="420" y="213" text-anchor="middle">EAV 1</text><text class="s" x="460" y="212">minor instability</text>
+<rect class="b" x="390" y="226" width="60" height="28"/><text class="k" x="420" y="245" text-anchor="middle">EAV 0</text><text class="s" x="460" y="244">base state</text>
+<text class="s" x="390" y="276">Public alerts and evacuations in Chile: SENAPRED</text>
+<text class="s" x="390" y="291">territorial alerts green, yellow, red.</text>
+<text class="s" x="20" y="276">Follow Protección Civil instructions at every level.</text>
+<text class="s" x="20" y="316">Sources: SEGEMAR OAVV semáforo PDF; SERNAGEOMIN, 28 October 2026.</text>
+</svg>

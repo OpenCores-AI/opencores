@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 225" width="660" height="225" role="img" aria-labelledby="t d">
+<title id="t">Water disinfection steps</title>
+<desc id="d">Four steps: clear cloudy water by settling and filtering, then boil for 1 minute (3 at altitude) or add unscented household chlorine bleach from the table and wait 30 minutes (bleach can disinfect drinking water, but it does not remove chemicals), then store in a clean covered container.</desc>
+<style>
+.i{stroke:#3a3a3a;fill:none;stroke-width:2}
+.f{fill:#3a3a3a}
+.t{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:14px}
+.s{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:11px}
+.h{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:17px;font-weight:bold}
+.b{fill:#8a8a8a;fill-opacity:.12;stroke:#3a3a3a;stroke-width:2}
+.w{stroke:#b00020;fill:none;stroke-width:2}
+.wt{fill:#b00020;font-family:Helvetica,Arial,sans-serif;font-size:12px;font-weight:bold}
+</style>
+<rect x="0" y="0" width="660" height="225" fill="#f7f7f5" rx="8"/>
+<text class="h" x="20" y="30" text-anchor="start">Making water safer: steps</text><rect class="b" x="20" y="60" width="140" height="100" rx="6"/><text class="t" x="90" y="90" text-anchor="middle">1. Clear it</text><text class="s" x="90" y="118" text-anchor="middle">settle, then filter cloudy</text><text class="s" x="90" y="134" text-anchor="middle">water through cloth</text><line class="i" x1="160" y1="110" x2="180" y2="110"/><polyline class="i" points="171.9,113.9 180,110 171.9,106.1"/><rect class="b" x="180" y="60" width="140" height="100" rx="6"/><text class="t" x="250" y="90" text-anchor="middle">2a. Boil</text><text class="s" x="250" y="118" text-anchor="middle">rolling boil 1 minute;</text><text class="s" x="250" y="134" text-anchor="middle">3 minutes at altitude</text><line class="i" x1="320" y1="110" x2="340" y2="110"/><polyline class="i" points="331.9,113.9 340,110 331.9,106.1"/><rect class="b" x="340" y="60" width="140" height="100" rx="6"/><text class="t" x="410" y="90" text-anchor="middle">2b. Or bleach</text><text class="s" x="410" y="118" text-anchor="middle">unscented: see table;</text><text class="s" x="410" y="134" text-anchor="middle">stir, wait 30 minutes</text><line class="i" x1="480" y1="110" x2="500" y2="110"/><polyline class="i" points="491.9,113.9 500,110 491.9,106.1"/><rect class="b" x="500" y="60" width="140" height="100" rx="6"/><text class="t" x="570" y="90" text-anchor="middle">3. Store</text><text class="s" x="570" y="118" text-anchor="middle">clean, sanitized container</text><text class="s" x="570" y="134" text-anchor="middle">with a tight cover</text><text class="wt" x="20" y="190" text-anchor="start">Boiling or bleach does not remove fuel, toxic chemicals, heavy metals or salts: use another water source.</text><text class="s" x="20" y="210" text-anchor="start">Altitude thresholds differ: CDC above 6,500 ft (about 1,980 m); EPA above 5,000 ft. See water files.</text>
+</svg>

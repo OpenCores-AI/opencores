@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 325" width="660" height="325" role="img" aria-labelledby="t d">
+<title id="t">Métodos de la sombra y del reloj</title>
+<desc id="d">Izquierda: un palo con dos marcas de la punta de la sombra, la primera al oeste y la segunda al este, con 10 a 15 minutos de diferencia. Derecha: un reloj de agujas con la aguja horaria hacia el sol; la línea a mitad de camino hacia las 12 apunta al sur en el hemisferio norte.</desc>
+<style>
+.i{stroke:#3a3a3a;fill:none;stroke-width:2}
+.f{fill:#3a3a3a}
+.t{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:14px}
+.s{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:11px}
+.h{fill:#2a2a2a;font-family:Helvetica,Arial,sans-serif;font-size:17px;font-weight:bold}
+.b{fill:#8a8a8a;fill-opacity:.12;stroke:#3a3a3a;stroke-width:2}
+.w{stroke:#b00020;fill:none;stroke-width:2}
+.wt{fill:#b00020;font-family:Helvetica,Arial,sans-serif;font-size:12px;font-weight:bold}
+</style>
+<rect x="0" y="0" width="660" height="325" fill="#f7f7f5" rx="8"/>
+<text class="h" x="20" y="30" text-anchor="start">Orientarse sin brújula: método de la sombra y del reloj</text><line class="i" x1="145" y1="160" x2="145" y2="95"/><text class="s" x="152" y="105" text-anchor="start">palo</text><line class="i" x1="145" y1="160" x2="80" y2="200" stroke-dasharray="3 3"/><line class="i" x1="145" y1="160" x2="210" y2="200" stroke-dasharray="3 3"/><text class="s" x="152" y="150" text-anchor="start">sombras</text><circle class="f" cx="80" cy="200" r="5"/><circle class="f" cx="210" cy="200" r="5"/><line class="i" x1="40" y1="200" x2="250" y2="200"/><text class="s" x="80" y="222" text-anchor="middle">1.ª marca = O</text><text class="s" x="210" y="222" text-anchor="middle">2.ª marca = E</text><line class="i" x1="275" y1="215" x2="275" y2="140"/><polyline class="i" points="278.9,148.1 275,140 271.1,148.1"/><text class="t" x="282" y="140" text-anchor="start">N</text><text class="s" x="240" y="240" text-anchor="start">O a tu izquierda: N al frente</text><text class="s" x="20" y="270" text-anchor="start">Esperar 10-15 min entre marcas. Igual en ambos hemisferios.</text><circle class="i" cx="470" cy="165" r="70"/><text class="s" x="470" y="111" text-anchor="middle">12</text><text class="s" x="532" y="205" text-anchor="start">aguja horaria</text><text class="s" x="532" y="219" text-anchor="start">hacia el sol</text><line class="i" x1="470" y1="165" x2="526.4" y2="185.5"/><line class="w" x1="412.7" y1="205.2" x2="527.3" y2="124.8" stroke-dasharray="5 4"/><text class="wt" x="537.1704676316973" y="117.96673221921422" text-anchor="middle">S</text><text class="wt" x="401.19122827972467" y="221.1804206534879" text-anchor="middle">N</text><text class="s" x="330" y="265" text-anchor="start">Hemisferio norte: aguja horaria hacia el sol;</text><text class="s" x="330" y="280" text-anchor="start">el sur está a mitad de camino entre ella y las 12.</text><text class="s" x="330" y="298" text-anchor="start">Hemisferio sur: 12 hacia el sol; norte a mitad de camino.</text><text class="wt" x="330" y="314" text-anchor="start">Solo aproximado (Ejército EE. UU., NRCan).</text>
+</svg>

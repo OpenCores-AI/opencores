@@ -1,0 +1,49 @@
+{
+  "_comment": "The one place that names the model files. Read by install.sh and bin/opencores (through scripts/models.mjs) and by the app (lib/server/models.ts). Download URL: <host>/<namespace>/<repo>/resolve/main/<file>; the namespace (Hugging Face user or organisation) can be overridden with OPENCORES_HF_NAMESPACE. Sizes in GB (10^9 bytes); resident memory in MiB of llama-server with the app's settings. ramClass: the installer picks Core-1 when the computer has 16 GiB of memory or more, Core-1 mini otherwise. Entries marked previousDefault (the earlier 4-bit Q4_K_M files) are not published for download: they are only recognised on disk so that Settings and `opencores model upgrade` can offer the current default.",
+  "host": "https://huggingface.co",
+  "namespace": "dtrejopizzo",
+  "families": [
+    {
+      "id": "Core-1-mini",
+      "label": "Core-1 mini (4B)",
+      "repo": "Core-1-mini-GGUF",
+      "ramClass": "small",
+      "default": "Core-1-mini-Q5_K_M.gguf",
+      "mmproj": "mmproj-Core-1-mini-f16.gguf",
+      "files": [
+        { "file": "Core-1-mini-Q5_K_M.gguf", "sizeGb": 3.09, "residentMib": 3995, "note": "default; fits 8 GB" },
+        { "file": "Core-1-mini-Q6_K.gguf", "sizeGb": 3.46, "residentMib": 4351, "note": "higher quality; tight on 8 GB" },
+        { "file": "Core-1-mini-Q8_0.gguf", "sizeGb": 4.48, "residentMib": 5312, "note": "16 GB machines" },
+        { "file": "Core-1-mini-Q4_K_M.gguf", "sizeGb": 2.74, "residentMib": 3653, "note": "earlier default; no longer recommended", "previousDefault": true }
+      ]
+    },
+    {
+      "id": "Core-1",
+      "label": "Core-1 (9B)",
+      "repo": "Core-1-GGUF",
+      "ramClass": "large",
+      "default": "Core-1-Q6_K.gguf",
+      "mmproj": "mmproj-Core-1-f16.gguf",
+      "files": [
+        { "file": "Core-1-Q6_K.gguf", "sizeGb": 7.36, "residentMib": 8063, "note": "default; 16 GB" },
+        { "file": "Core-1-Q5_K_M.gguf", "sizeGb": 6.49, "residentMib": 7239, "note": "smaller; small losses" },
+        { "file": "Core-1-Q4_K_M.gguf", "sizeGb": 5.68, "residentMib": 6463, "note": "smallest; earlier default, loses on maths", "previousDefault": true },
+        { "file": "Core-1-Q8_0.gguf", "sizeGb": 9.53, "residentMib": 10125, "note": "closest to full precision; tight at 16 GB" }
+      ]
+    }
+  ],
+  "smallMachine": {
+    "_comment": "llama-server options on machines with less than 16 GiB (see scripts/models.mjs serveArgs).",
+    "belowGib": 16,
+    "cacheRamMib": 412,
+    "parallel": 2,
+    "ctxCheckpoints": 3,
+    "keepIdleSlots": true
+  },
+  "mathsLong": {
+    "_comment": "Maths reasoning 'long': a 16,384-token thinking budget needs a larger context. From fullFromGib the model server starts with at least `context` when the setting is long; below it the context stays and the budget is capped to what fits (no extra memory).",
+    "budget": 16384,
+    "context": 24576,
+    "fullFromGib": 16
+  }
+}

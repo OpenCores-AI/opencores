@@ -1,0 +1,8 @@
+# Adapter conversion to GGUF for llama-server: llama.cpp's convert_lora_to_gguf.py.
+# `learn setup` downloads the llama.cpp source of exactly the app's llama-server build (from
+# $OPENCORES_HOME/bin/llama-build.json, written by install.sh, or `llama-server --version`), keeps the
+# converter scripts, conversion/ and gguf-py/, and installs gguf-py into the training environment, which
+# already has torch, transformers and safetensors. llama.cpp's own requirements file for the converter is
+# NOT installed: it pins a CPU build of torch and transformers 4.57, which would replace the training packages.
+# Measured with b12420: transformers 5.23 works for these adapters. After conversion, tensors the base
+# model's converter fused (attn_qkv_gate) are fused in the adapter too (trainers/lora_gguf_fuse.py).
