@@ -80,6 +80,40 @@ wait_for() {
   return 1
 }
 
+# Memory the system can still give without heavy swapping, in MiB (0 when it cannot be read).
+mem_avail_mib() {
+  # A fixed value for the tests.
+  if [ -n "${OPENCORES_TEST_AVAIL_MIB:-}" ]; then echo "$OPENCORES_TEST_AVAIL_MIB"; return 0; fi
+  case "$(uname -s)" in
+    Darwin)
+      pct="$(memory_pressure 2>/dev/null | sed -n 's/.*free percentage: *\([0-9][0-9]*\)%.*/\1/p' | tail -1)"
+      total="$(sysctl -n hw.memsize 2>/dev/null || echo 0)"
+      if [ -n "$pct" ] && [ "$total" -gt 0 ] 2>/dev/null; then echo $((total / 1048576 * pct / 100)); else echo 0; fi
+      ;;
+    *)
+      awk '/^MemAvailable:/ { print int($2 / 1024); found = 1 } END { if (!found) print 0 }' /proc/meminfo 2>/dev/null || echo 0
+      ;;
+  esac
+}
+
+# Stops the model server if macOS reports critical memory pressure, before the computer stops
+# responding. A stopped model server is an error message in the app; a frozen computer is not
+# acceptable.
+mem_watchdog() {
+  [ "$(uname -s)" = "Darwin" ] || return 0
+  wd_pid="$1"
+  nohup sh -c '
+    while kill -0 "$0" 2>/dev/null; do
+      level="$(sysctl -n kern.memorystatus_vm_pressure_level 2>/dev/null || echo 1)"
+      if [ "$level" -ge 4 ] 2>/dev/null; then
+        kill "$0" 2>/dev/null
+        echo "opencores: model server stopped because the computer ran out of memory (close other apps, then run: opencores start)" >>"$1"
+        exit 0
+      fi
+      sleep 2
+    done' "$wd_pid" "$MODEL_LOG" >/dev/null 2>&1 &
+}
+
 start_model() {
   if is_running "$MODEL_PID"; then
     msg cli.modelAlready
@@ -111,10 +145,34 @@ start_model() {
   # Below 16 GiB of memory: cap the prompt cache and the context checkpoints, two slots sharing
   # one unified context (scripts/models.mjs serveArgs explains the values). Nothing at 16 GiB+.
   mem_args="$(node "$ROOT/scripts/models.mjs" serve-args "$llama" 2>/dev/null | tr '\n' ' ' || true)"
+  # Memory check before loading. On Apple silicon the model is held in memory that cannot be swapped
+  # out, so loading it without enough free memory freezes the whole computer. Needed: the model file,
+  # the context (32 KiB per token) and working room.
+  low_args=""
+  rm -f "$OC_HOME/low-memory"
+  if [ "${OPENCORES_SKIP_MEMORY_CHECK:-}" != "1" ]; then
+    avail="$(mem_avail_mib)"
+    model_mib="$(($(wc -c <"$model") / 1048576))"
+    need="$((model_mib + ctx * 32 / 1024 + 400))"
+    if [ "$avail" -gt 0 ] 2>/dev/null && [ "$avail" -lt "$need" ]; then
+      # Refuse below 1.5 GB free, or when the model file is more than twice the free memory.
+      if [ "$avail" -lt 1500 ] || [ "$((avail * 2))" -lt "$model_mib" ]; then
+        msg cli.memRefuse "$need" "$avail" >&2
+        return 0
+      fi
+      # Low-memory mode: the model stays on the processor, where its file can be paged out by the
+      # system instead of being pinned, with a smaller context and one request at a time. Slower.
+      [ "$ctx" -gt 8192 ] && ctx=8192
+      low_args="-ngl 0 --parallel 1"
+      : >"$OC_HOME/low-memory"
+      msg cli.memLow "$need" "$avail"
+    fi
+  fi
   # shellcheck disable=SC2086
   nohup "$llama" -m "$model" --host 127.0.0.1 --port "$MODEL_PORT" --jinja -c "$ctx" --alias "$name" \
-    $mem_args "$@" ${OPENCORES_LLAMA_ARGS:-} >"$MODEL_LOG" 2>&1 &
+    $mem_args $low_args "$@" ${OPENCORES_LLAMA_ARGS:-} >"$MODEL_LOG" 2>&1 &
   echo $! >"$MODEL_PID"
+  mem_watchdog "$(cat "$MODEL_PID")"
   msg cli.modelStarting "http://127.0.0.1:$MODEL_PORT"
 }
 

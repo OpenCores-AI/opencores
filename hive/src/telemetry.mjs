@@ -9,6 +9,21 @@ import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
 import { signObject } from './identity.mjs'
+import { execFileSync } from 'node:child_process'
+
+/** True when the model was started in low-memory mode or macOS reports memory pressure. */
+function memoryIsShort () {
+  try {
+    const home = process.env.OPENCORES_HOME || path.join(os.homedir(), '.opencores')
+    if (fs.existsSync(path.join(home, 'low-memory'))) return true
+    if (process.platform === 'darwin') {
+      const level = Number(execFileSync('sysctl', ['-n', 'kern.memorystatus_vm_pressure_level'], { timeout: 2000 }).toString().trim())
+      return level >= 2
+    }
+  } catch {}
+  return false
+}
+
 
 export const HEARTBEAT_EVERY_MS = 5 * 60_000
 const BENCH_MAX_AGE_MS = 24 * 3600_000
@@ -110,6 +125,7 @@ export class Telemetry {
     if (cfg.telemetry.benchmark === false && !force) return
     if (!force && Date.now() - this.perf.ts < BENCH_MAX_AGE_MS && this.perf.tokPerSec != null) return
     if (this.hive.activeJobs > 0 || this.hive.userBusy()) return // never compete with real work
+    if (!force && memoryIsShort()) return // a benchmark must never push a small computer into swapping
     try {
       const started = Date.now()
       const res = await fetch(`${cfg.modelBaseUrl}/chat/completions`, {

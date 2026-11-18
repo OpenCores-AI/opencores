@@ -534,6 +534,8 @@
   "cli.modelAlready": "El servidor del modelo ya está en ejecución.",
   "cli.modelNone": "No hay ningún archivo de modelo configurado, así que no se inició el servidor del modelo.",
   "cli.modelMissing": "No se encontró llama-server. Ejecutá ./install.sh de nuevo.",
+  "cli.memLow": "No hay memoria libre suficiente para correr el modelo a velocidad completa (necesita unos %s MB, hay %s MB libres). Se inicia en modo de poca memoria: respuestas más lentas y contexto más corto. Cerrá otras apps y ejecutá `opencores stop` y después `opencores start` para la velocidad completa.",
+  "cli.memRefuse": "El modelo no se inició: necesita unos %s MB de memoria libre y solo hay %s MB. Cargarlo ahora podría congelar esta computadora. Cerrá otras apps y ejecutá `opencores start` de nuevo.",
   "cli.withoutModel": "Iniciando la app sin el servidor del modelo.",
   "cli.stopped": "Detenido: %s",
   "cli.notRunning": "No está en ejecución: %s",

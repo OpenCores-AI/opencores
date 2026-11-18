@@ -534,6 +534,8 @@
   "cli.modelAlready": "Model server is already running.",
   "cli.modelNone": "No model file is configured, so the model server was not started.",
   "cli.modelMissing": "llama-server was not found. Run ./install.sh again.",
+  "cli.memLow": "Not enough free memory to run the model at full speed (needs about %s MB, %s MB free). Starting in low-memory mode: slower answers and a shorter context. Close other apps, then run `opencores stop` and `opencores start` for full speed.",
+  "cli.memRefuse": "The model was not started: it needs about %s MB of free memory and only %s MB are free. Loading it now could freeze this computer. Close other apps and run `opencores start` again.",
   "cli.withoutModel": "Starting the app without the model server.",
   "cli.stopped": "Stopped: %s",
   "cli.notRunning": "Not running: %s",
