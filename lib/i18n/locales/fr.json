@@ -1058,7 +1058,7 @@
   "contribute.forgotten": "C'est fait. La contribution est désactivée et la suppression a été demandée.",
   "contribute.forgetPending": "La contribution est désactivée. Le serveur n'a pas pu être joint, donc la demande de suppression sera envoyée automatiquement.",
   "contribute.askTitle": "Aider à améliorer les modèles Core ?",
-  "contribute.askBody": "Pendant qu'il apprend, Core écrit des exercices d'entraînement et les vérifie lui-même. Tu peux laisser cet ordinateur envoyer ces exercices vérifiés au projet OpenCores, pour aider à entraîner les prochaines versions des modèles.\n\nCe qui est envoyé : des exercices, tests et solutions que Core a créés lui-même, et le modèle qui les a créés. Jamais envoyé : tes conversations, fichiers, code, bibliothèque, ni rien sur la façon dont tu utilises l'app. Pas de compte, pas d'e-mail.\n\nC'est désactivé tant que tu ne dis pas oui.",
+  "contribute.askBody": "Quand Core s’entraîne, il écrit des exercices de programmation et les vérifie lui-même. Si vous acceptez, cet ordinateur envoie ces exercices vérifiés au projet OpenCores, pour entraîner de meilleurs modèles. Ce ne sont pas vos données : vos conversations, vos fichiers et votre code ne sont jamais envoyés, ni rien sur votre façon d’utiliser l’application, et il n’y a ni compte ni e-mail. Vous pouvez désactiver cet envoi à tout moment sur la page Apprentissage.",
   "contribute.askYes": "Oui, envoyer les exercices vérifiés",
   "contribute.askNo": "Non",
   "contribute.askLater": "Tu peux changer ce choix, voir ce qui serait envoyé ou supprimer ce qui a été envoyé à tout moment sur la page Apprentissage.",

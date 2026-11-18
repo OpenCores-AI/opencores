@@ -1058,7 +1058,7 @@
   "contribute.forgotten": "Pronto. A contribuição está desligada e a exclusão foi pedida.",
   "contribute.forgetPending": "A contribuição está desligada. Não foi possível acessar o servidor, então o pedido de exclusão será enviado automaticamente.",
   "contribute.askTitle": "Ajudar a melhorar os modelos Core?",
-  "contribute.askBody": "Enquanto aprende, o Core escreve exercícios de prática e os verifica sozinho. Você pode deixar este computador enviar esses exercícios verificados ao projeto OpenCores, para ajudar a treinar as próximas versões dos modelos.\n\nO que é enviado: exercícios, testes e soluções que o próprio Core criou, e qual modelo os criou. Nunca é enviado: seus chats, arquivos, código, biblioteca, nem nada sobre como você usa o app. Sem conta, sem e-mail.\n\nFica desligado a menos que você diga sim.",
+  "contribute.askBody": "Quando o Core pratica, ele escreve exercícios de programação e os verifica sozinho. Se você aceitar, este computador envia esses exercícios verificados ao projeto OpenCores, para treinar modelos melhores. Não são dados seus: seus chats, arquivos e código nunca são enviados, nem nada sobre como você usa o app, e não é preciso conta nem e-mail. Você pode desligar isso quando quiser na página Aprendizado.",
   "contribute.askYes": "Sim, enviar exercícios verificados",
   "contribute.askNo": "Não",
   "contribute.askLater": "Você pode mudar isso, ver o que seria enviado ou excluir o que foi enviado a qualquer momento na página Aprendizado.",

@@ -1058,7 +1058,7 @@
   "contribute.forgotten": "Done. Contribution is off and deletion was requested.",
   "contribute.forgetPending": "Contribution is off. The server could not be reached, so the deletion request will be sent automatically.",
   "contribute.askTitle": "Help improve the Core models?",
-  "contribute.askBody": "While it learns, Core writes practice exercises and checks them by itself. You can let this computer send those checked exercises to the OpenCores project, to help train the next versions of the models.\n\nWhat is sent: exercises, tests and solutions that Core made itself, and which model made them. Never sent: your chats, files, code, library, or anything about how you use the app. No account, no email.\n\nIt stays off unless you say yes.",
+  "contribute.askBody": "When Core practises, it writes programming exercises and checks them by itself. If you agree, this computer sends those checked exercises to the OpenCores project, to train better models. They are not your data: your chats, files and code are never sent, nor anything about how you use the app, and there is no account or e-mail. You can turn it off at any time on the Learning page.",
   "contribute.askYes": "Yes, send checked exercises",
   "contribute.askNo": "No",
   "contribute.askLater": "You can change this, see what would be sent, or delete what was sent at any time on the Learning page.",

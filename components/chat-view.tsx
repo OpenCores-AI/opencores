@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import { ContributeAsk } from "@/components/contribute-ask";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { ArrowUp, BookOpen, Brain, Shapes, Check, ChevronDown, Clock, Copy, FileText, Globe, RefreshCw, Search, Sparkles, Square, Terminal, Users } from "lucide-react";
@@ -402,6 +403,7 @@ export function ChatView({ chatId, projectId = null }: { chatId: string | null; 
 
   return (
     <div className="flex h-full flex-col">
+      <ContributeAsk ready={!live && last?.role === "assistant" && messages.filter((m) => m.role === "user").length >= 2} />
       <header className="flex min-h-12 shrink-0 flex-wrap items-center gap-x-2 gap-y-1 border-b px-4 py-1.5 text-sm">
         <span className="truncate font-medium" data-chat-title>{chat?.title || t("chat.new")}</span>
         {project && (

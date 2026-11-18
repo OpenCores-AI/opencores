@@ -1058,7 +1058,7 @@
   "contribute.forgotten": "Selesai. Kontribusi dimatikan dan penghapusan sudah diminta.",
   "contribute.forgetPending": "Kontribusi dimatikan. Server tidak bisa dihubungi, jadi permintaan penghapusan akan dikirim secara otomatis.",
   "contribute.askTitle": "Bantu tingkatkan model Core?",
-  "contribute.askBody": "Selama belajar, Core menulis latihan soal dan memeriksanya sendiri. Kamu bisa mengizinkan komputer ini mengirim soal yang sudah diperiksa itu ke proyek OpenCores, untuk membantu melatih versi model berikutnya.\n\nYang dikirim: soal, tes, dan solusi yang dibuat sendiri oleh Core, serta model yang membuatnya. Tidak pernah dikirim: chat, file, kode, pustaka milikmu, atau apa pun tentang cara kamu memakai aplikasi. Tanpa akun, tanpa email.\n\nFitur ini tetap mati kecuali kamu bilang ya.",
+  "contribute.askBody": "Saat Core berlatih, ia menulis latihan pemrograman dan memeriksanya sendiri. Jika Anda setuju, komputer ini mengirim latihan yang sudah diperiksa itu ke proyek OpenCores, untuk melatih model yang lebih baik. Itu bukan data Anda: obrolan, berkas, dan kode Anda tidak pernah dikirim, begitu pula apa pun tentang cara Anda memakai aplikasi, dan tidak ada akun maupun email. Anda dapat mematikannya kapan saja di halaman Pembelajaran.",
   "contribute.askYes": "Ya, kirim soal yang sudah diperiksa",
   "contribute.askNo": "Tidak",
   "contribute.askLater": "Kamu bisa mengubah ini, melihat apa yang akan dikirim, atau menghapus yang sudah dikirim kapan saja di halaman Belajar.",

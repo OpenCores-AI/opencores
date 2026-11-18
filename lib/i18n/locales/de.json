@@ -1058,7 +1058,7 @@
   "contribute.forgotten": "Erledigt. Beitragen ist aus, und die Löschung wurde angefragt.",
   "contribute.forgetPending": "Beitragen ist aus. Der Server war nicht erreichbar, daher wird die Löschanfrage automatisch gesendet.",
   "contribute.askTitle": "Hilfst du, die Core-Modelle zu verbessern?",
-  "contribute.askBody": "Während Core lernt, schreibt es Übungsaufgaben und prüft sie selbst. Du kannst diesem Computer erlauben, diese geprüften Aufgaben an das OpenCores-Projekt zu senden, um beim Training der nächsten Versionen der Modelle zu helfen.\n\nWas gesendet wird: Aufgaben, Tests und Lösungen, die Core selbst erstellt hat, und welches Modell sie erstellt hat. Niemals gesendet: deine Chats, Dateien, Code, Bibliothek oder irgendetwas darüber, wie du die App nutzt. Kein Konto, keine E-Mail.\n\nEs bleibt aus, solange du nicht Ja sagst.",
+  "contribute.askBody": "Wenn Core übt, schreibt es Programmieraufgaben und prüft sie selbst. Wenn Sie zustimmen, sendet dieser Computer diese geprüften Aufgaben an das OpenCores-Projekt, um bessere Modelle zu trainieren. Es sind nicht Ihre Daten: Ihre Chats, Dateien und Ihr Code werden nie gesendet, auch nichts darüber, wie Sie die App nutzen, und es gibt weder Konto noch E-Mail. Sie können das jederzeit auf der Seite „Lernen“ ausschalten.",
   "contribute.askYes": "Ja, geprüfte Aufgaben senden",
   "contribute.askNo": "Nein",
   "contribute.askLater": "Du kannst das jederzeit auf der Seite Lernen ändern, ansehen, was gesendet würde, oder löschen, was gesendet wurde.",

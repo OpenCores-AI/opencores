@@ -1058,7 +1058,7 @@
   "contribute.forgotten": "Fatto. Il contributo è disattivato ed è stata richiesta l'eliminazione.",
   "contribute.forgetPending": "Il contributo è disattivato. Non è stato possibile raggiungere il server, quindi la richiesta di eliminazione verrà inviata automaticamente.",
   "contribute.askTitle": "Vuoi aiutare a migliorare i modelli Core?",
-  "contribute.askBody": "Mentre impara, Core scrive esercizi di pratica e li verifica da solo. Puoi permettere a questo computer di inviare questi esercizi verificati al progetto OpenCores, per aiutare ad addestrare le prossime versioni dei modelli.\n\nCosa viene inviato: esercizi, test e soluzioni creati da Core stesso, e quale modello li ha creati. Mai inviato: le tue chat, i file, il codice, la libreria, né nulla su come usi l'app. Nessun account, nessuna email.\n\nResta disattivato a meno che tu non dica di sì.",
+  "contribute.askBody": "Quando Core si esercita, scrive esercizi di programmazione e li verifica da solo. Se accetti, questo computer invia quegli esercizi verificati al progetto OpenCores, per addestrare modelli migliori. Non sono dati tuoi: le tue chat, i tuoi file e il tuo codice non vengono mai inviati, né nulla su come usi l’app, e non servono account né e-mail. Puoi disattivarlo quando vuoi nella pagina Apprendimento.",
   "contribute.askYes": "Sì, invia gli esercizi verificati",
   "contribute.askNo": "No",
   "contribute.askLater": "Puoi cambiare questa scelta, vedere cosa verrebbe inviato o eliminare ciò che è stato inviato in qualsiasi momento nella pagina Apprendimento.",

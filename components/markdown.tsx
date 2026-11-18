@@ -3,11 +3,14 @@
 import { memo, useState } from "react";
 import ReactMarkdown from "react-markdown";
 import rehypeHighlight from "rehype-highlight";
+import rehypeKatex from "rehype-katex";
 import remarkGfm from "remark-gfm";
+import remarkMath from "remark-math";
 import { useT } from "@/components/i18n";
 import { Mermaid } from "@/components/mermaid";
 import { PageFrame } from "@/components/page-frame";
 import type { PageType } from "@/lib/client";
+import { prepareMaths } from "@/lib/math-text";
 
 type HastNode = { type: string; value?: string; tagName?: string; properties?: { className?: unknown }; children?: HastNode[] };
 const hastText = (node: HastNode): string => (node.type === "text" ? node.value || "" : (node.children || []).map(hastText).join(""));
@@ -85,8 +88,9 @@ export const Markdown = memo(function Markdown({ text, onOpenPage, onSaveSkill, 
   return (
     <div className="md">
       <ReactMarkdown
-        remarkPlugins={[remarkGfm]}
-        rehypePlugins={[[rehypeHighlight, { detect: false }]]}
+        remarkPlugins={[remarkGfm, remarkMath]}
+        // Formulas ($...$, $$...$$, \\(...\\), \\[...\\]) are drawn with KaTeX; a formula it cannot read is shown as written.
+        rehypePlugins={[[rehypeKatex, { throwOnError: false, strict: "ignore" }], [rehypeHighlight, { detect: false }]]}
         components={{
           a: ({ children, href }) => (
             <a href={href} target="_blank" rel="noreferrer noopener">
@@ -120,7 +124,7 @@ export const Markdown = memo(function Markdown({ text, onOpenPage, onSaveSkill, 
           },
         }}
       >
-        {text}
+        {prepareMaths(text)}
       </ReactMarkdown>
     </div>
   );

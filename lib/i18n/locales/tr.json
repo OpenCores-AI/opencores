@@ -1058,7 +1058,7 @@
   "contribute.forgotten": "Tamam. Katkı kapalı ve silme istendi.",
   "contribute.forgetPending": "Katkı kapalı. Sunucuya ulaşılamadı, bu yüzden silme isteği otomatik olarak gönderilecek.",
   "contribute.askTitle": "Core modellerini geliştirmeye yardım etmek ister misin?",
-  "contribute.askBody": "Core öğrenirken alıştırmalar yazar ve bunları kendi kontrol eder. Bu bilgisayarın, kontrol edilmiş bu alıştırmaları modellerin sonraki sürümlerinin eğitimine yardım etmek için OpenCores projesine göndermesine izin verebilirsin.\n\nGönderilenler: Core'un kendi oluşturduğu alıştırmalar, testler ve çözümler ile bunları hangi modelin oluşturduğu. Asla gönderilmeyenler: sohbetlerin, dosyaların, kodun, kütüphanen ya da uygulamayı nasıl kullandığına dair hiçbir şey. Hesap yok, e-posta yok.\n\nEvet demedikçe kapalı kalır.",
+  "contribute.askBody": "Core pratik yaparken programlama alıştırmaları yazar ve bunları kendisi denetler. Kabul ederseniz bu bilgisayar, daha iyi modeller eğitmek için bu denetlenmiş alıştırmaları OpenCores projesine gönderir. Bunlar sizin verileriniz değildir: sohbetleriniz, dosyalarınız ve kodunuz asla gönderilmez, uygulamayı nasıl kullandığınıza dair hiçbir şey de gönderilmez; hesap ya da e-posta gerekmez. Bunu Öğrenme sayfasından istediğiniz zaman kapatabilirsiniz.",
   "contribute.askYes": "Evet, kontrol edilmiş alıştırmaları gönder",
   "contribute.askNo": "Hayır",
   "contribute.askLater": "Bunu değiştirmeyi, neyin gönderileceğini görmeyi veya gönderilenleri silmeyi istediğin zaman Öğrenme sayfasından yapabilirsin.",

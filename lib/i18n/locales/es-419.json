@@ -1058,7 +1058,7 @@
   "contribute.forgotten": "Listo. La contribución está apagada y se pidió el borrado.",
   "contribute.forgetPending": "La contribución está apagada. No se pudo llegar al servidor, así que el pedido de borrado se enviará automáticamente.",
   "contribute.askTitle": "¿Ayudar a mejorar los modelos Core?",
-  "contribute.askBody": "Mientras aprende, Core escribe ejercicios de práctica y los comprueba por sí mismo. Puedes dejar que esta computadora envíe esos ejercicios comprobados al proyecto OpenCores, para ayudar a entrenar las próximas versiones de los modelos.\n\nQué se envía: ejercicios, pruebas y soluciones que hizo Core, y qué modelo los hizo. Nunca se envía: tus chats, archivos, código, biblioteca, ni nada sobre cómo usas la app. Sin cuenta, sin correo.\n\nQueda apagado salvo que digas que sí.",
+  "contribute.askBody": "Cuando Core practica, escribe ejercicios de programación y los verifica por sí mismo. Si aceptás, esta computadora envía esos ejercicios verificados al proyecto OpenCores, para entrenar mejores modelos. No son datos tuyos: nunca se envían tus chats, archivos ni código, ni nada sobre cómo usás la app, y no hace falta cuenta ni correo. Podés apagarlo cuando quieras en la página Aprendizaje.",
   "contribute.askYes": "Sí, enviar ejercicios comprobados",
   "contribute.askNo": "No",
   "contribute.askLater": "Puedes cambiarlo, ver qué se enviaría o borrar lo que se envió cuando quieras, en la página Aprendizaje.",

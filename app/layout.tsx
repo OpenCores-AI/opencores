@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { cookies } from "next/headers";
 import "./globals.css";
+import "katex/dist/katex.min.css";
 import { AppShell } from "@/components/app-shell";
 import { I18nProvider } from "@/components/i18n";
 import { UnlockScreen } from "@/components/unlock-screen";
