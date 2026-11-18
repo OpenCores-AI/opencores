@@ -102,16 +102,25 @@ mem_avail_mib() {
 mem_watchdog() {
   [ "$(uname -s)" = "Darwin" ] || return 0
   wd_pid="$1"
+  wd_low="$2"
   nohup sh -c '
     while kill -0 "$0" 2>/dev/null; do
       level="$(sysctl -n kern.memorystatus_vm_pressure_level 2>/dev/null || echo 1)"
       if [ "$level" -ge 4 ] 2>/dev/null; then
         kill "$0" 2>/dev/null
-        echo "opencores: model server stopped because the computer ran out of memory (close other apps, then run: opencores start)" >>"$1"
+        if [ "$2" = "1" ]; then
+          echo "opencores: model server stopped because the computer ran out of memory (close other apps, then run: opencores start)" >>"$1"
+        else
+          # It was running at full speed: wait for the memory to be released and try the low-memory mode once.
+          sleep 8
+          rm -f "$4"
+          OPENCORES_LOW_MEMORY=1 sh "$3" model start >/dev/null 2>&1
+          echo "opencores: restarted in low-memory mode after the computer ran out of memory" >>"$1"
+        fi
         exit 0
       fi
       sleep 2
-    done' "$wd_pid" "$MODEL_LOG" >/dev/null 2>&1 &
+    done' "$wd_pid" "$MODEL_LOG" "$wd_low" "$ROOT/bin/opencores" "$MODEL_PID" >/dev/null 2>&1 &
 }
 
 start_model() {
@@ -154,9 +163,12 @@ start_model() {
     avail="$(mem_avail_mib)"
     model_mib="$(($(wc -c <"$model") / 1048576))"
     need="$((model_mib + ctx * 32 / 1024 + 400))"
-    if [ "$avail" -gt 0 ] 2>/dev/null && [ "$avail" -lt "$need" ]; then
+    # Full speed only when about 1.5 GB would still be free for everything else after loading.
+    full="$((need + 1500))"
+    force_low="${OPENCORES_LOW_MEMORY:-}"
+    if [ "$force_low" = "1" ] || { [ "$avail" -gt 0 ] 2>/dev/null && [ "$avail" -lt "$full" ]; }; then
       # Refuse below 1.5 GB free, or when the model file is more than twice the free memory.
-      if [ "$avail" -lt 1500 ] || [ "$((avail * 2))" -lt "$model_mib" ]; then
+      if [ "$avail" -gt 0 ] && { [ "$avail" -lt 1500 ] || [ "$((avail * 2))" -lt "$model_mib" ]; }; then
         msg cli.memRefuse "$need" "$avail" >&2
         return 0
       fi
@@ -165,14 +177,14 @@ start_model() {
       [ "$ctx" -gt 8192 ] && ctx=8192
       low_args="-ngl 0 --parallel 1"
       : >"$OC_HOME/low-memory"
-      msg cli.memLow "$need" "$avail"
+      msg cli.memLow "$full" "$avail"
     fi
   fi
   # shellcheck disable=SC2086
   nohup "$llama" -m "$model" --host 127.0.0.1 --port "$MODEL_PORT" --jinja -c "$ctx" --alias "$name" \
     $mem_args $low_args "$@" ${OPENCORES_LLAMA_ARGS:-} >"$MODEL_LOG" 2>&1 &
   echo $! >"$MODEL_PID"
-  mem_watchdog "$(cat "$MODEL_PID")"
+  mem_watchdog "$(cat "$MODEL_PID")" "$([ -n "$low_args" ] && echo 1 || echo 0)"
   msg cli.modelStarting "http://127.0.0.1:$MODEL_PORT"
 }
 
