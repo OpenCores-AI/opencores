@@ -859,20 +859,13 @@ try {
     assert.equal(JSON.parse(fs.readFileSync(cfgPath, "utf8")).learn.asked, true);
   });
 
-  await test("contribution: asked once after the learning question; No keeps it off; the Learning page shows the preview", async () => {
+  await test("contribution: not asked at start and off until the switch on the Learning page; the Learning page shows the preview", async () => {
     const file = path.join(env.home, "contribute", "settings.json");
     fs.writeFileSync(file, JSON.stringify({}));
     await go("/");
-    await page.waitForSelector("[data-contribute-ask]");
-    assert.match(await page.$eval("[data-contribute-explain]", (el) => el.innerText), /Never sent/);
-    await shot("contribute-ask");
-    await page.click("[data-contribute-no]");
-    await until(() => !document.querySelector("[data-contribute-ask]"));
-    await go("/");
     await sleep(500);
-    assert.equal(await page.$("[data-contribute-ask]"), null, "not asked again");
-    const saved = JSON.parse(fs.readFileSync(file, "utf8"));
-    assert.deepEqual([saved.asked, saved.on, saved.tier2], [true, false, false]);
+    assert.equal(await page.$("[data-contribute-ask]"), null, "no question at start");
+    assert.notEqual(JSON.parse(fs.readFileSync(file, "utf8")).on, true, "sending stays off");
     await go("/learn");
     await page.waitForSelector('[data-section="contribute"]');
     await page.click("[data-contribute-switch]");

@@ -6,7 +6,6 @@ import { BatteryLow, Menu, X } from "lucide-react";
 import { useT } from "@/components/i18n";
 import { DisclaimerDialog } from "@/components/disclaimer";
 import { LearnAsk } from "@/components/learn-ask";
-import { ContributeAsk } from "@/components/contribute-ask";
 import { Sidebar } from "@/components/sidebar";
 import { UpdatePopup } from "@/components/update-popup";
 import { api, store, type Chat, type Project, type TaskBrief } from "@/lib/client";
@@ -306,7 +305,6 @@ export function AppShell({ children, disclaimerNeeded = false }: { children: Rea
         <UpdatePopup onHiveEvent={onHiveEvent} />
         {needDisclaimer && <DisclaimerDialog onAccepted={() => setNeedDisclaimer(false)} />}
         {!needDisclaimer && state.loaded && !state.learnAsked && <LearnAsk onAnswered={refresh} />}
-        {!needDisclaimer && state.loaded && state.learnAsked && <ContributeAsk />}
       </div>
     </Ctx.Provider>
   );
